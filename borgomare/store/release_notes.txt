@@ -1,0 +1,48 @@
+<en-US>
+Welcome to Borgomare! Merge items, rebuild the seaside village and solve the mystery of the dark lighthouse.
+</en-US>
+<it-IT>
+Benvenuto a Borgomare! Unisci gli oggetti, ricostruisci il borgo di mare e risolvi il mistero del faro spento.
+</it-IT>
+<es-ES>
+¡Bienvenido a Borgomare! Une objetos, reconstruye el pueblo junto al mar y resuelve el misterio del faro apagado.
+</es-ES>
+<fr-FR>
+Bienvenue à Borgomare ! Fusionnez des objets, rebâtissez le village au bord de la mer et percez le mystère du phare éteint.
+</fr-FR>
+<de-DE>
+Willkommen in Borgomare! Kombiniere Gegenstände, baue das Dorf am Meer wieder auf und löse das Rätsel des dunklen Leuchtturms.
+</de-DE>
+<pt-BR>
+Bem-vindo a Borgomare! Junte itens, reconstrua a vila à beira-mar e desvende o mistério do farol apagado.
+</pt-BR>
+<ru-RU>
+Добро пожаловать в Borgomare! Объединяйте предметы, восстанавливайте приморский городок и раскройте тайну погасшего маяка.
+</ru-RU>
+<tr-TR>
+Borgomare'ye hoş geldiniz! Eşyaları birleştirin, sahil köyünü yeniden kurun ve sönük deniz fenerinin gizemini çözün.
+</tr-TR>
+<pl-PL>
+Witaj w Borgomare! Łącz przedmioty, odbudowuj nadmorskie miasteczko i rozwiąż zagadkę zgaszonej latarni.
+</pl-PL>
+<nl-NL>
+Welkom bij Borgomare! Voeg voorwerpen samen, herbouw het kustdorp en los het mysterie van de donkere vuurtoren op.
+</nl-NL>
+<uk>
+Ласкаво просимо до Borgomare! Поєднуйте предмети, відбудовуйте приморське містечко та розкрийте таємницю згаслого маяка.
+</uk>
+<id>
+Selamat datang di Borgomare! Gabungkan item, bangun kembali desa tepi laut, dan pecahkan misteri mercusuar yang padam.
+</id>
+<vi>
+Chào mừng đến với Borgomare! Ghép vật phẩm, xây lại làng biển và giải bí ẩn ngọn hải đăng tắt đèn.
+</vi>
+<ja-JP>
+Borgomareへようこそ。アイテムを合成して海辺の村を再建し、消えた灯台の謎を解きましょう。
+</ja-JP>
+<ko-KR>
+Borgomare에 오신 것을 환영합니다! 아이템을 합쳐 해안 마을을 다시 세우고 꺼진 등대의 수수께끼를 풀어 보세요.
+</ko-KR>
+<zh-CN>
+欢迎来到Borgomare!合成物品,重建海边村庄,解开灯塔熄灭之谜。
+</zh-CN>
