@@ -1,0 +1,48 @@
+<en-US>
+First release of Mazzetto: Briscola, Scopa and Tressette with Italian cards, three levels of fair opponents and play with friends on one phone, on the same Wi-Fi or on phones close by.
+</en-US>
+<it-IT>
+Prima versione di Mazzetto: Briscola, Scopa e Tressette con le carte italiane, tre livelli di avversari onesti e partite con gli amici su un telefono, sulla stessa Wi-Fi o con i telefoni vicini.
+</it-IT>
+<nl-NL>
+Eerste versie van Mazzetto: Briscola, Scopa en Tressette met Italiaanse kaarten, drie niveaus eerlijke tegenstanders en spelen met vrienden op één telefoon, via dezelfde wifi of met telefoons dichtbij.
+</nl-NL>
+<uk>
+Перша версія Mazzetto: Briscola, Scopa і Tressette з італійськими картами, три рівні чесних суперників та гра з друзями на одному телефоні, через одну мережу Wi-Fi або на телефонах поруч.
+</uk>
+<id>
+Rilis pertama Mazzetto: Briscola, Scopa, dan Tressette dengan kartu Italia, tiga tingkat lawan yang adil, dan bermain bersama teman dengan satu ponsel, Wi-Fi yang sama, atau ponsel yang berdekatan.
+</id>
+<vi>
+Phiên bản đầu tiên của Mazzetto: Briscola, Scopa và Tressette với bài Ý, ba cấp độ đối thủ công bằng và chơi cùng bạn bè trên một điện thoại, cùng Wi-Fi hoặc bằng các điện thoại ở gần.
+</vi>
+<ja-JP>
+Mazzetto の初回リリース。イタリアのカードで遊ぶ Briscola、Scopa、Tressette、3段階の公平な対戦相手、1台のスマホ・同じWi-Fi・近くのスマホで友達と遊べる機能を搭載。
+</ja-JP>
+<ko-KR>
+Mazzetto 첫 출시: 이탈리아 카드로 즐기는 Briscola, Scopa, Tressette, 세 단계의 공정한 상대, 한 대의 휴대폰, 같은 Wi-Fi 또는 가까운 휴대폰으로 친구와 함께 플레이.
+</ko-KR>
+<zh-CN>
+Mazzetto 首个版本：用意大利纸牌玩 Briscola、Scopa 和 Tressette，三档公平的对手，可用一部手机、同一 Wi-Fi 或附近的手机与朋友同玩。
+</zh-CN>
+<es-ES>
+Primera versión de Mazzetto: Briscola, Scopa y Tressette con cartas italianas, tres niveles de rivales justos y partidas con amigos en un móvil, con la misma Wi-Fi o con móviles cercanos.
+</es-ES>
+<fr-FR>
+Première version de Mazzetto : Briscola, Scopa et Tressette aux cartes italiennes, trois niveaux d'adversaires loyaux et parties entre amis sur un téléphone, en Wi-Fi commun ou avec des téléphones proches.
+</fr-FR>
+<de-DE>
+Erste Version von Mazzetto: Briscola, Scopa und Tressette mit italienischen Karten, drei Stufen fairer Gegner und Spiele mit Freunden auf einem Handy, im selben WLAN oder mit Handys in der Nähe.
+</de-DE>
+<pt-BR>
+Primeira versão do Mazzetto: Briscola, Scopa e Tressette com cartas italianas, três níveis de adversários justos e partidas com amigos em um celular, no mesmo Wi-Fi ou com celulares por perto.
+</pt-BR>
+<ru-RU>
+Первая версия Mazzetto: Briscola, Scopa и Tressette с итальянскими картами, три уровня честных соперников и игра с друзьями на одном телефоне, в одной сети Wi-Fi или на телефонах рядом.
+</ru-RU>
+<tr-TR>
+Mazzetto'nun ilk sürümü: İtalyan kartlarıyla Briscola, Scopa ve Tressette, üç seviye adil rakip ve arkadaşlarla tek telefonda, aynı Wi-Fi'de veya yakındaki telefonlarla oyun.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Mazzetto: Briscola, Scopa i Tressette włoskimi kartami, trzy poziomy uczciwych przeciwników i gra ze znajomymi na jednym telefonie, w tej samej sieci Wi-Fi lub na pobliskich telefonach.
+</pl-PL>
