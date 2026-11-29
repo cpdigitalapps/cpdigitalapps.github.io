@@ -1,0 +1,48 @@
+<en-US>
+Welcome to Dadopoli! Roll fair dice, build the monuments of 10 famous cities, collect stickers in seasonal albums and beat four friendly rivals. Daily missions, a 7-day gift, a memory minigame, weekly ranking and festive events. No purchases, play offline, 16 languages.
+</en-US>
+<it-IT>
+Benvenuto in Dadopoli! Tira dadi onesti, costruisci i monumenti di 10 città famose, colleziona figurine negli album a stagioni e batti quattro rivali simpatici. Missioni del giorno, regalo di 7 giorni, minigioco Memoria, classifica della settimana ed eventi delle feste. Niente acquisti, si gioca offline, 16 lingue.
+</it-IT>
+<es-ES>
+¡Bienvenido a Dadopoli! Tira dados justos, construye los monumentos de 10 ciudades famosas, colecciona cromos en álbumes por temporadas y vence a cuatro rivales simpáticos. Misiones diarias, regalo de 7 días, minijuego de memoria, clasificación semanal y eventos festivos. Sin compras, juega sin conexión, 16 idiomas.
+</es-ES>
+<fr-FR>
+Bienvenue dans Dadopoli ! Lance des dés honnêtes, bâtis les monuments de 10 villes célèbres, collectionne des vignettes dans des albums de saison et bats quatre rivaux sympathiques. Missions du jour, cadeau sur 7 jours, mini-jeu de mémoire, classement hebdomadaire et événements festifs. Aucun achat, jeu hors ligne, 16 langues.
+</fr-FR>
+<de-DE>
+Willkommen bei Dadopoli! Würfle fair, baue die Wahrzeichen von 10 berühmten Städten, sammle Sticker in Saisonalben und besiege vier nette Rivalen. Tagesmissionen, ein 7-Tage-Geschenk, ein Memory-Minispiel, Wochenrangliste und Festevents. Keine Käufe, offline spielbar, 16 Sprachen.
+</de-DE>
+<pt-BR>
+Bem-vindo ao Dadopoli! Jogue dados justos, construa os monumentos de 10 cidades famosas, junte figurinhas em álbuns por temporada e vença quatro rivais simpáticos. Missões diárias, presente de 7 dias, minijogo da memória, ranking semanal e eventos festivos. Sem compras, jogue offline, 16 idiomas.
+</pt-BR>
+<ru-RU>
+Добро пожаловать в Dadopoli! Бросай честные кубики, строй памятники 10 знаменитых городов, собирай наклейки в сезонных альбомах и побеждай четырех добродушных соперников. Ежедневные задания, подарок на 7 дней, мини-игра на память, недельный рейтинг и праздничные события. Без покупок, играй без интернета, 16 языков.
+</ru-RU>
+<tr-TR>
+Dadopoli'ye hoş geldin! Adil zarlar at, 10 ünlü şehrin anıtlarını inşa et, sezonluk albümlerde çıkartma topla ve dört sevimli rakibi yen. Günlük görevler, 7 günlük hediye, hafıza mini oyunu, haftalık sıralama ve bayram etkinlikleri. Satın alma yok, çevrimdışı oyna, 16 dil.
+</tr-TR>
+<pl-PL>
+Witaj w Dadopoli! Rzucaj uczciwymi kośćmi, buduj zabytki 10 słynnych miast, zbieraj naklejki w sezonowych albumach i pokonaj czterech miłych rywali. Codzienne misje, prezent na 7 dni, minigra memory, tygodniowy ranking i wydarzenia świąteczne. Bez zakupów, gra offline, 16 języków.
+</pl-PL>
+<nl-NL>
+Welkom bij Dadopoli! Gooi eerlijke dobbelstenen, bouw de monumenten van 10 beroemde steden, verzamel stickers in seizoensalbums en versla vier vriendelijke rivalen. Dagelijkse missies, een cadeau voor 7 dagen, een memoryminigame, weekranglijst en feestevenementen. Geen aankopen, offline spelen, 16 talen.
+</nl-NL>
+<uk>
+Ласкаво просимо до Dadopoli! Кидай чесні кубики, будуй пам'ятки 10 відомих міст, збирай наліпки в сезонних альбомах і перемагай чотирьох добродушних суперників. Щоденні завдання, подарунок на 7 днів, міні-гра на пам'ять, тижневий рейтинг і святкові події. Без покупок, грай без інтернету, 16 мов.
+</uk>
+<id>
+Selamat datang di Dadopoli! Lempar dadu adil, bangun monumen 10 kota terkenal, kumpulkan stiker di album musiman, dan kalahkan empat rival yang ramah. Misi harian, hadiah 7 hari, minigame memori, peringkat mingguan, dan acara perayaan. Tanpa pembelian, main offline, 16 bahasa.
+</id>
+<vi>
+Chào mừng đến với Dadopoli! Tung xúc xắc công bằng, xây công trình của 10 thành phố nổi tiếng, sưu tầm hình dán trong album theo mùa và đánh bại bốn đối thủ dễ thương. Nhiệm vụ hằng ngày, quà 7 ngày, trò chơi ghi nhớ, bảng xếp hạng tuần và sự kiện lễ hội. Không mua hàng, chơi offline, 16 ngôn ngữ.
+</vi>
+<ja-JP>
+Dadopoliへようこそ！公平なサイコロを振って、有名な10都市のモニュメントを建て、シーズン制アルバムでシールを集め、4人の愉快なライバルに勝とう。毎日のミッション、7日間のプレゼント、メモリーミニゲーム、週間ランキング、お祝いイベント。課金なし、オフラインで遊べる、16言語対応。
+</ja-JP>
+<ko-KR>
+Dadopoli에 오신 것을 환영합니다! 공정한 주사위를 굴려 유명한 10개 도시의 기념물을 짓고, 시즌 앨범에 스티커를 모으고, 유쾌한 라이벌 넷을 이기세요. 매일 미션, 7일 선물, 기억력 미니게임, 주간 랭킹, 축제 이벤트. 결제 없음, 오프라인 플레이, 16개 언어.
+</ko-KR>
+<zh-CN>
+欢迎来到 Dadopoli！掷公平的骰子，建造 10 座著名城市的地标，在赛季贴纸册中收集贴纸，击败四位友好的对手。每日任务、7 天礼物、记忆小游戏、每周排行榜和节日活动。无需购买，离线可玩，支持 16 种语言。
+</zh-CN>
