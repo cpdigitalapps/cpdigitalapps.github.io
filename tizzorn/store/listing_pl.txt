@@ -1,0 +1,38 @@
+## TITLE
+Tizzorn: Pikselowe RPG Idle
+## SHORT
+Pikselowe RPG idle: bohater walczy sam, ulepszaj ostrza i sojuszników, offline
+## FULL
+Tizzorn to relaksująca gra RPG idle w ręcznie rysowanej grafice pikselowej. Twój mały bohater biegnie i walczy sam, nawet gdy nie grasz. Ty decydujesz, jak uczynić go silniejszym.
+
+JAK GRAĆ
+• Bohater atakuje sam: dotknij walki, aby zadać dodatkowe ciosy.
+• Pokonuj potwory, zbieraj złoto i wydawaj je na Siłę, Witalność, Cios krytyczny i Łowcę skarbów.
+• Co 10 etapów czeka na ciebie boss: pokonaj go w 30 sekund, aby iść dalej.
+• Kupuj 15 ostrzy, każde silniejsze od poprzedniego, po stałej cenie. Bez skrzyń i bez losowania.
+• Odblokuj 3 umiejętności: Podwójne cięcie, Krąg ognia i Drugi oddech.
+• Potwory przychodzą w grupach: uważaj na Czempionów i złap goblina ze skarbem, zanim ucieknie!
+
+HISTORIA DO ŚLEDZENIA
+Wielkie Palenisko zgasło, a popiół opada na każdą krainę. Pomóż Tizzo, małemu kowalowi z żarem w ostrzu, i mądrej sowie Mirrze odzyskać dziesięć Iskier skradzionych przez Króla Popiołu. W każdej krainie czeka nowy rozdział!
+
+SOJUSZNICY
+Sześciu uroczych towarzyszy dołącza do walki: lisi zwiadowca, sowa wieszczka, kamienny golem, wiedźma z żywopłotu, żarowy kot i duch mrozu. Każdy dodaje część twoich obrażeń i rośnie razem z ulepszeniami.
+
+DZIESIĘĆ KRAIN
+Podróżuj przez lasy, mroźne przełęcze, grzybowe bagna, kościane wydmy, koralowe brzegi, mechaniczne ruiny, niebiańskie wyspy, kryształowe jaskinie aż po Smoczy Szczyt, każda kraina ma swoje potwory, swojego bossa i swoją muzykę.
+
+ODRODZENIE
+Utknąłeś? Zacznij od etapu 1 i zdobądź Dusze. Dusze zostają na zawsze i zwiększają obrażenia, życie i złoto, więc każda nowa wyprawa idzie dalej i szybciej.
+
+ZAROBKI OFFLINE
+Zamknij grę i wróć później: bohater walczy dalej do 8 godzin, a złoto na ciebie czeka.
+
+UCZCIWIE I ZA DARMO
+• Za darmo, bez żadnych zakupów w aplikacji.
+• Reklamy: mały baner i czasem reklama po bossie lub Odrodzeniu, nigdy w trakcie walki.
+• Filmy zawsze są twoim wyborem: obejrzyj jeden, aby podwoić złoto offline.
+• Gra działa offline, bez konta.
+• 16 języków.
+
+Stworzone przez małe niezależne studio. Miłej zabawy, bohaterze!
