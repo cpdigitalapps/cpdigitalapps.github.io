@@ -1,0 +1,48 @@
+<en-US>
+First release: 600 levels in 40 chapters, 3D sweets, special sweets and super combos, caramel, chocolate bars, cherries and ice, plus hammer, shuffle and +5 moves. Rebuild 6 pastry shops with your stars. No lives, no waiting, works offline, 16 languages. Have fun!
+</en-US>
+<it-IT>
+Prima versione: 600 livelli in 40 capitoli, dolci in 3D, dolci speciali e super combo, caramello, tavolette di cioccolato, ciliegie e ghiaccio, più martello, rimescola e +5 mosse. Ricostruisci 6 pasticcerie con le tue stelle. Niente vite, niente attese, funziona offline, 16 lingue. Buon divertimento!
+</it-IT>
+<es-ES>
+Primera versión: 600 niveles en 40 capítulos, dulces en 3D, dulces especiales y súper combos, caramelo, tabletas de chocolate, cerezas y hielo, más martillo, mezclar y +5 movimientos. Reconstruye 6 pastelerías con tus estrellas. Sin vidas, sin esperas, funciona sin conexión, 16 idiomas. ¡A disfrutar!
+</es-ES>
+<fr-FR>
+Première version : 600 niveaux en 40 chapitres, bonbons en 3D, bonbons spéciaux et super combos, caramel, tablettes de chocolat, cerises et glace, plus marteau, mélange et +5 coups. Rebâtis 6 pâtisseries avec tes étoiles. Pas de vies, pas d'attente, fonctionne hors ligne, 16 langues. Amuse-toi bien !
+</fr-FR>
+<de-DE>
+Erste Version: 600 Level in 40 Kapiteln, Leckereien in 3D, Spezial-Leckereien und Superkombos, Karamell, Schokoladentafeln, Kirschen und Eis, dazu Hammer, Mischen und +5 Züge. Baue 6 Konditoreien mit deinen Sternen wieder auf. Keine Leben, kein Warten, funktioniert offline, 16 Sprachen. Viel Spaß!
+</de-DE>
+<pt-BR>
+Primeira versão: 600 fases em 40 capítulos, doces em 3D, doces especiais e supercombos, caramelo, barras de chocolate, cerejas e gelo, mais martelo, embaralhar e +5 jogadas. Reconstrua 6 confeitarias com suas estrelas. Sem vidas, sem espera, funciona offline, 16 idiomas. Divirta-se!
+</pt-BR>
+<ru-RU>
+Первая версия: 600 уровней в 40 главах, сладости в 3D, особые сладости и суперкомбо, карамель, плитки шоколада, вишни и лёд, а также молоток, перемешивание и +5 ходов. Отстрой 6 кондитерских за свои звёзды. Без жизней и ожидания, работает офлайн, 16 языков. Приятной игры!
+</ru-RU>
+<tr-TR>
+İlk sürüm: 40 bölümde 600 seviye, 3D şekerler, özel şekerler ve süper kombolar, karamel, çikolata tabletleri, kirazlar ve buz, ayrıca çekiç, karıştırma ve +5 hamle. Yıldızlarınla 6 pastaneyi yeniden kur. Can yok, bekleme yok, çevrimdışı çalışır, 16 dil. İyi eğlenceler!
+</tr-TR>
+<pl-PL>
+Pierwsza wersja: 600 poziomów w 40 rozdziałach, cukierki w 3D, specjalne cukierki i superkomba, karmel, tabliczki czekolady, wiśnie i lód, a do tego młotek, tasowanie i +5 ruchów. Odbuduj 6 cukierni za zdobyte gwiazdki. Bez żyć i czekania, działa offline, 16 języków. Miłej zabawy!
+</pl-PL>
+<nl-NL>
+Eerste versie: 600 levels in 40 hoofdstukken, 3D-snoepjes, speciale snoepjes en supercombo's, karamel, chocoladerepen, kersen en ijs, plus hamer, schudden en +5 zetten. Bouw 6 banketbakkerijen op met je sterren. Geen levens, geen wachten, werkt offline, 16 talen. Veel plezier!
+</nl-NL>
+<uk>
+Перша версія: 600 рівнів у 40 розділах, цукерки в 3D, особливі цукерки й суперкомбо, карамель, плитки шоколаду, вишні та лід, а також молоток, перемішування і +5 ходів. Відбудуй 6 кондитерських за свої зірки. Без життів і очікування, працює офлайн, 16 мов. Приємної гри!
+</uk>
+<id>
+Versi pertama: 600 level dalam 40 bab, permen 3D, permen spesial dan super kombo, karamel, batang cokelat, ceri, dan es, plus palu, acak, dan +5 langkah. Bangun kembali 6 toko kue dengan bintangmu. Tanpa nyawa, tanpa menunggu, berjalan offline, 16 bahasa. Selamat bersenang-senang!
+</id>
+<vi>
+Phiên bản đầu tiên: 600 màn trong 40 chương, kẹo 3D, kẹo đặc biệt và siêu combo, caramel, thanh sô-cô-la, anh đào và băng, cùng búa, xáo trộn và +5 lượt. Xây lại 6 tiệm bánh bằng số sao của bạn. Không giới hạn mạng, không chờ đợi, chạy offline, 16 ngôn ngữ. Chúc bạn vui!
+</vi>
+<ja-JP>
+最初のバージョン：40章・600レベル、3Dスイーツ、特別なスイーツとスーパーコンボ、キャラメル、板チョコ、さくらんぼ、氷、そしてハンマー、シャッフル、+5手。集めた星で6つのパティスリーを再建しよう。ライフなし、待ち時間なし、オフラインで動作、16言語対応。お楽しみください！
+</ja-JP>
+<ko-KR>
+첫 버전: 40개 챕터 600개 레벨, 3D 디저트, 특별한 디저트와 슈퍼 콤보, 카라멜, 초콜릿 바, 체리, 얼음, 그리고 망치, 섞기, 이동 +5. 별로 제과점 6곳을 다시 세워 보세요. 목숨 없음, 기다림 없음, 오프라인 작동, 16개 언어. 즐거운 시간 보내세요!
+</ko-KR>
+<zh-CN>
+首个版本：40 章共 600 个关卡，3D 甜点，特殊甜点与超级连击，焦糖、巧克力块、樱桃和冰块，以及锤子、洗牌和 +5 步。用你的星星重建 6 家甜品店。无体力限制，无需等待，可离线运行，支持 16 种语言。祝你玩得开心！
+</zh-CN>
