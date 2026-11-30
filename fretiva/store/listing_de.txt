@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Gitarre & Stimmgerät
+
+SHORT DESCRIPTION (max 80)
+Gitarre lernen ab null, kostenlos: Stimmgerät, Akkorde, Lieder, auch offline
+
+FULL DESCRIPTION (max 4000)
+Lerne Gitarre von Grund auf, zehn Minuten am Tag. Fretiva ist ein echter Gitarrenkurs, kostenlos und offline, mit Stimmgerät, einer Akkordbibliothek mit Klang, Liedern und Übungen in einer schlanken App.
+
+EIN KURS VON NULL AN
+35 kurze Lektionen in 7 Einheiten, in einer klaren Reihenfolge: die Teile der Gitarre, die richtige Haltung, Stimmen, Akkorddiagramme und Tabulaturen lesen, deine ersten Akkorde (Em, Am, E, A, D, G, C, Dm), Zählen und Anschlag, deine ersten Lieder, der Kapodaster, Melodien, Fingerpicking und Wechselbass, Powerchords, Septakkorde, der 12-Takte-Blues, Barré-Akkorde und die Pentatonik. Jede Lektion erklärt mit Zeichnungen, dann hörst du zu und spielst mit.
+
+EIN STIMMGERÄT, DAS SOFORT BEREIT IST
+Schlag eine Saite an und die Nadel zeigt dir, ob sie zu tief, zu hoch oder gestimmt ist. 9 Stimmungen kostenlos: Standard, Halbton tiefer, Ganzton tiefer, Drop D, Drop C, DADGAD, Open G, Open D und Open E. Kammerton von 430 bis 446 Hz. Tippe auf eine Saite, um ihren Ton zu hören und nach Gehör zu stimmen. Das Mikrofon hört nur zu: Nichts wird aufgenommen oder irgendwohin gesendet.
+
+204 AKKORDE MIT KLANG
+Alle Tonarten und 17 Akkordtypen: Dur, Moll, 7, m7, maj7, sus2, sus4, Powerchords, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 und aug. Für jeden Akkord mehrere Lagen auf dem Hals, mit Fingernummern, Barré, leeren und gedämpften Saiten, den Noten und dem Klang, angeschlagen oder Ton für Ton.
+
+LIEDER, DIE NIE VERSCHWINDEN
+22 traditionelle und gemeinfreie Lieder mit einfachen Akkorden über dem Text: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday und mehr. Transponiere die Tonart, wähle die Textgröße und lass die Seite von selbst scrollen.
+
+ÜBEN, DAS WIRKLICH WEITERBRINGT
+- Wechsel in einer Minute: Wechsle zwischen zwei Akkorden und brich deinen Rekord
+- Anschlag: 8 Schlagmuster mit Pfeilen, die im Takt aufleuchten, und eine Gitarre, die mit dir spielt
+- Noten auf dem Hals: ein schnelles Spiel, um zu lernen, wo jede Note liegt
+- Tonleitern: Moll- und Dur-Pentatonik in 5 Boxen, Blues, Dur- und Moll-Tonleiter über den ganzen Hals
+- Gehörbildung: Dur oder Moll?
+
+EIN METRONOM
+Tempo tippen, 2 bis 7 Schläge pro Takt, Unterteilungen und eine starke Eins.
+
+FÜR DICH GEMACHT
+- Notennamen, wie du sie kennst: C D E, Do Re Mi oder das deutsche System mit H
+- Linkshänder-Modus: Diagramme und Hals aus der anderen Sicht
+- Drei Gitarrenklänge: akustisch, klassisch und elektrisch
+- Tage in Folge und Übungsminuten
+- 16 Sprachen
+- Funktioniert offline, ohne Konto, ohne Abo
+- Ein Lied des Tages und eine optionale tägliche Erinnerung, nur an den Tagen, an denen du noch nicht gespielt hast
+
+Fretiva ist kostenlos und wird durch Werbung finanziert. Werbung erscheint nie im Stimmgerät, in den Lektionen, in den Liedern oder während du spielst. Du kannst dir ein kurzes Video ansehen, um die Werbung für 30 Minuten auszuschalten.
+
+RELEASE NOTES (max 500)
+Neu in Fretiva 1.1.0: ein Lied des Tages auf dem Startbildschirm, 8 neue Lieder (insgesamt 22) und eine neue Einheit mit 3 Lektionen, um ganze Lieder zu spielen. Eine optionale tägliche Erinnerung kommt nur an den Tagen, an denen du noch nicht gespielt hast, und wenn du einen Tag verpasst, kannst du deine Tage in Folge retten. Danke, dass du mit Fretiva lernst!

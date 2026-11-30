@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Gitaar Leren & Tuner
+
+SHORT DESCRIPTION (max 80)
+Gratis gitaarles voor beginners, stemapparaat, akkoorden en liedjes, offline
+
+FULL DESCRIPTION (max 4000)
+Leer gitaar spelen vanaf nul, tien minuten per dag. Fretiva is een echte gitaarcursus, gratis en offline, met een stemapparaat, een akkoordenbibliotheek met geluid, liedjes en oefeningen in één lichte app.
+
+EEN CURSUS VANAF NUL
+35 korte lessen in 7 delen, in een duidelijke volgorde: de onderdelen van de gitaar, hoe je hem vasthoudt, stemmen, akkoorddiagrammen en tabulatuur lezen, je eerste akkoorden (Em, Am, E, A, D, G, C, Dm), tellen en aanslaan, je eerste liedjes, de capo, melodieën, fingerpicking en wisselbas, powerchords, septime-akkoorden, de twaalfmaats blues, barré-akkoorden en de pentatonische toonladder. Elke les legt het uit met tekeningen, daarna luister je en speel je mee.
+
+EEN STEMAPPARAAT DAT METEEN OPENT
+Speel een snaar en de naald laat zien of hij te laag, te hoog of gestemd is. 9 stemmingen gratis: standaard, halve toon lager, hele toon lager, Drop D, Drop C, DADGAD, open G, open D en open E. Stemtoon van 430 tot 446 Hz. Tik op een snaar om zijn toon te horen en op het gehoor te stemmen. De microfoon luistert alleen: er wordt niets opgenomen of verstuurd.
+
+204 AKKOORDEN MET GELUID
+Alle toonsoorten en 17 akkoordtypen: majeur, mineur, 7, m7, maj7, sus2, sus4, powerchords, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 en aug. Meerdere posities op de hals voor elk akkoord, met de vingernummers, de barré, de open en gedempte snaren, de noten, en het geluid aangeslagen of noot voor noot.
+
+LIEDJES DIE NOOIT VERDWIJNEN
+22 traditionele liedjes en liedjes van het publieke domein met makkelijke akkoorden boven de tekst: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday en meer. Transponeer de toonsoort, kies de tekstgrootte en laat de pagina vanzelf scrollen.
+
+OEFENEN DAT VERSCHIL MAAKT
+- Wissels in één minuut: wissel tussen twee akkoorden en verbeter je record
+- Ritme: 8 patronen met pijlen die in de maat oplichten en een gitaar die met je meespeelt
+- Noten op de hals: een snel spel om te leren waar elke noot ligt
+- Toonladders: mineur en majeur pentatoniek in 5 posities, blues, majeur- en mineurladder over de hele hals
+- Gehoortraining: majeur of mineur?
+
+EEN METRONOOM
+Tik het tempo, 2 tot 7 tellen per maat, onderverdelingen en een sterke eerste tel.
+
+GEMAAKT VOOR JOU
+- Notennamen zoals jij ze kent: C D E, Do Re Mi of het Duitse systeem met H
+- Linkshandige modus: diagrammen en hals gezien vanaf de andere kant
+- Drie gitaargeluiden: akoestisch, klassiek en elektrisch
+- Dagen achter elkaar en minuten oefening
+- 16 talen
+- Werkt offline, geen account, geen abonnement
+- Een liedje van de dag en een optionele dagelijkse herinnering, alleen op dagen dat je nog niet hebt gespeeld
+
+Fretiva is gratis en wordt gefinancierd door advertenties. Advertenties verschijnen nooit in het stemapparaat, in de lessen, in de liedjes of terwijl je speelt. Je kunt een korte video bekijken om 30 minuten geen advertenties te zien.
+
+RELEASE NOTES (max 500)
+Nieuw in Fretiva 1.1.0: een liedje van de dag op het startscherm, 8 nieuwe liedjes (22 in totaal) en een nieuw deel met 3 lessen om hele liedjes te spelen. Een optionele dagelijkse herinnering komt alleen op dagen dat je nog niet hebt gespeeld, en als je een dag mist, kun je je dagen achter elkaar redden. Bedankt dat je leert met Fretiva!

@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Learn Guitar & Tuner
+
+SHORT DESCRIPTION (max 80)
+Free guitar lessons from zero, tuner, chords and songs, works offline
+
+FULL DESCRIPTION (max 4000)
+Learn to play the guitar from zero, ten minutes a day. Fretiva is a real guitar course, free and offline, with a tuner, a chord library with sound, songs and exercises in one light app.
+
+A COURSE FROM ZERO
+35 short lessons in 7 units, in a clear order: the parts of the guitar, how to hold it, tuning, reading chord diagrams and tabs, your first chords (Em, Am, E, A, D, G, C, Dm), counting and strumming, your first songs, the capo, melodies, fingerpicking and alternating bass, power chords, seventh chords, the 12-bar blues, barre chords and the pentatonic scale. Every lesson explains with drawings, then you listen and play along.
+
+A TUNER THAT OPENS AT ONCE
+Play a string and the needle tells you if it is low, high or in tune. 9 tunings for free: standard, half step down, whole step down, Drop D, Drop C, DADGAD, open G, open D and open E. Reference pitch from 430 to 446 Hz. Touch a string to hear its note and tune by ear. The microphone only listens: nothing is recorded or sent anywhere.
+
+204 CHORDS WITH SOUND
+Every key and 17 chord types: major, minor, 7, m7, maj7, sus2, sus4, power chords, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 and aug. Several positions on the neck for each chord, with the finger numbers, the barre, the open and muted strings, the notes, and the sound strummed or note by note.
+
+SONGS THAT NEVER DISAPPEAR
+22 traditional and public domain songs with easy chords over the words: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday and more. Transpose the key, choose the text size and let the page scroll by itself.
+
+PRACTICE THAT MAKES THE DIFFERENCE
+- One-minute changes: switch between two chords and beat your record
+- Strumming: 8 patterns with arrows that light up in time and a guitar that plays with you
+- Notes on the neck: a quick game to learn where every note is
+- Scales: minor and major pentatonic in 5 boxes, blues, major and minor scale on the whole neck
+- Ear training: major or minor?
+
+A METRONOME
+Tap tempo, 2 to 7 beats in a bar, subdivisions and a strong first beat.
+
+MADE FOR YOU
+- Note names as you know them: C D E, Do Re Mi or the German system with H
+- Left-handed mode: diagrams and neck seen from the other side
+- Three guitar sounds: acoustic, classical and electric
+- Days in a row and minutes of practice
+- 16 languages
+- Works offline, no account, no subscription
+- A song of the day and an optional daily reminder, only on the days you haven't played yet
+
+Fretiva is free and is supported by ads. Ads never appear in the tuner, in the lessons, in the songs or while you are playing. You can watch a short video to remove ads for 30 minutes.
+
+RELEASE NOTES (max 500)
+New in Fretiva 1.1.0: a song of the day on the home screen, 8 new songs (22 in all) and a new unit with 3 lessons to play whole songs. An optional daily reminder arrives only on the days you haven't played yet, and if you miss a day you can save your streak. Thank you for learning with Fretiva!

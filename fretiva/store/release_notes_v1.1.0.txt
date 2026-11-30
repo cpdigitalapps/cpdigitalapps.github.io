@@ -1,0 +1,48 @@
+<en-US>
+New in Fretiva 1.1.0: a song of the day on the home screen, 8 new songs (22 in all) and a new unit with 3 lessons to play whole songs. An optional daily reminder arrives only on the days you haven't played yet, and if you miss a day you can save your streak. Thank you for learning with Fretiva!
+</en-US>
+<it-IT>
+Novità di Fretiva 1.1.0: una canzone del giorno nella schermata principale, 8 canzoni nuove (22 in tutto) e una nuova parte con 3 lezioni per suonare canzoni intere. Un promemoria facoltativo arriva solo nei giorni in cui non hai ancora suonato, e se salti un giorno puoi salvare la tua serie. Grazie di imparare con Fretiva!
+</it-IT>
+<es-ES>
+Novedades de Fretiva 1.1.0: una canción del día en la pantalla de inicio, 8 canciones nuevas (22 en total) y una unidad nueva con 3 lecciones para tocar canciones enteras. Un recordatorio diario opcional llega solo los días en que aún no has tocado, y si te saltas un día puedes salvar tu racha. ¡Gracias por aprender con Fretiva!
+</es-ES>
+<fr-FR>
+Nouveautés de Fretiva 1.1.0 : un morceau du jour sur l'écran d'accueil, 8 nouveaux morceaux (22 au total) et une nouvelle unité de 3 leçons pour jouer des morceaux entiers. Un rappel quotidien facultatif arrive seulement les jours où tu n'as pas encore joué, et si tu rates un jour, tu peux sauver ta série. Merci d'apprendre avec Fretiva !
+</fr-FR>
+<de-DE>
+Neu in Fretiva 1.1.0: ein Lied des Tages auf dem Startbildschirm, 8 neue Lieder (insgesamt 22) und eine neue Einheit mit 3 Lektionen, um ganze Lieder zu spielen. Eine optionale tägliche Erinnerung kommt nur an den Tagen, an denen du noch nicht gespielt hast, und wenn du einen Tag verpasst, kannst du deine Tage in Folge retten. Danke, dass du mit Fretiva lernst!
+</de-DE>
+<pt-BR>
+Novidades do Fretiva 1.1.0: uma música do dia na tela inicial, 8 músicas novas (22 no total) e uma unidade nova com 3 lições para tocar músicas inteiras. Um lembrete diário opcional chega só nos dias em que você ainda não tocou, e se perder um dia, você pode salvar seus dias seguidos. Obrigado por aprender com o Fretiva!
+</pt-BR>
+<ru-RU>
+Новое в Fretiva 1.1.0: песня дня на главном экране, 8 новых песен (всего 22) и новый раздел с 3 уроками, где можно играть песни целиком. Необязательное ежедневное напоминание приходит только в те дни, когда ты ещё не играл, а если пропустить день, можно спасти серию дней подряд. Спасибо, что учишься с Fretiva!
+</ru-RU>
+<tr-TR>
+Fretiva 1.1.0'da yeni: ana ekranda günün şarkısı, 8 yeni şarkı (toplam 22) ve şarkıların tamamını çalman için 3 dersten oluşan yeni bir ünite. İsteğe bağlı günlük hatırlatma sadece henüz çalmadığın günlerde gelir, bir günü kaçırırsan üst üste gün serini kurtarabilirsin. Fretiva ile öğrendiğin için teşekkürler!
+</tr-TR>
+<pl-PL>
+Nowości w Fretiva 1.1.0: piosenka dnia na ekranie głównym, 8 nowych piosenek (łącznie 22) i nowa jednostka z 3 lekcjami do grania całych piosenek. Opcjonalne codzienne przypomnienie przychodzi tylko w dni, w które jeszcze nie grałeś, a jeśli pominiesz dzień, możesz uratować swoje dni z rzędu. Dziękujemy, że uczysz się z Fretiva!
+</pl-PL>
+<nl-NL>
+Nieuw in Fretiva 1.1.0: een liedje van de dag op het startscherm, 8 nieuwe liedjes (22 in totaal) en een nieuw deel met 3 lessen om hele liedjes te spelen. Een optionele dagelijkse herinnering komt alleen op dagen dat je nog niet hebt gespeeld, en als je een dag mist, kun je je dagen achter elkaar redden. Bedankt dat je leert met Fretiva!
+</nl-NL>
+<uk>
+Нове у Fretiva 1.1.0: пісня дня на головному екрані, 8 нових пісень (усього 22) і новий розділ із 3 уроками, де можна грати пісні повністю. Необов'язкове щоденне нагадування приходить лише в ті дні, коли ти ще не грав, а якщо пропустити день, можна врятувати серію днів поспіль. Дякуємо, що вчишся з Fretiva!
+</uk>
+<id>
+Baru di Fretiva 1.1.0: lagu hari ini di layar utama, 8 lagu baru (total 22), dan satu unit baru berisi 3 pelajaran untuk memainkan lagu utuh. Pengingat harian opsional hanya datang di hari ketika kamu belum bermain, dan jika melewatkan satu hari, kamu bisa menyelamatkan hari berturut-turutmu. Terima kasih sudah belajar bersama Fretiva!
+</id>
+<vi>
+Mới trong Fretiva 1.1.0: bài hát của ngày ngay trên màn hình chính, 8 bài hát mới (tổng cộng 22) và một chương mới với 3 bài học để chơi trọn vẹn cả bài hát. Nhắc nhở hằng ngày tùy chọn chỉ đến vào những ngày bạn chưa chơi, và nếu lỡ một ngày, bạn có thể cứu chuỗi ngày liên tiếp. Cảm ơn bạn đã học cùng Fretiva!
+</vi>
+<ja-JP>
+Fretiva 1.1.0の新機能：ホーム画面に今日の1曲が登場。新曲8曲を追加して全22曲になり、曲を丸ごと弾ける3レッスンの新しいユニットもできました。毎日のリマインダー（任意）は、まだ弾いていない日にだけ届きます。1日お休みしても、連続日数を守ることができます。Fretivaで学んでいただき、ありがとうございます！
+</ja-JP>
+<ko-KR>
+Fretiva 1.1.0 새 소식: 홈 화면에 오늘의 노래가 생겼어요. 새 노래 8곡이 추가되어 총 22곡이 되었고, 노래를 통째로 연주하는 3개 레슨의 새 단원도 있어요. 선택형 매일 알림은 아직 연주하지 않은 날에만 도착하고, 하루를 놓쳐도 연속 연습 일수를 지킬 수 있어요. Fretiva와 함께 배워 주셔서 감사해요!
+</ko-KR>
+<zh-CN>
+Fretiva 1.1.0 新内容：主屏幕新增每日一曲，新增 8 首歌曲（共 22 首），还有包含 3 节课的新单元，可以完整弹奏整首歌曲。可选的每日提醒只在尚未练琴的日子送达，漏掉一天也可以挽回连续练习的天数。感谢使用 Fretiva 学习！
+</zh-CN>

@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Guitare et Accordeur
+
+SHORT DESCRIPTION (max 80)
+Cours de guitare gratuit, accordeur, accords et chansons, hors ligne
+
+FULL DESCRIPTION (max 4000)
+Apprends à jouer de la guitare à partir de zéro, dix minutes par jour. Fretiva est un vrai cours de guitare, gratuit et hors ligne, avec un accordeur, une bibliothèque d'accords avec le son, des chansons et des exercices dans une seule appli légère.
+
+UN COURS À PARTIR DE ZÉRO
+35 leçons courtes en 7 unités, dans un ordre clair : les parties de la guitare, comment la tenir, l'accordage, lire les diagrammes d'accords et les tablatures, tes premiers accords (Mim, Lam, Mi, La, Re, Sol, Do, Rem), compter et gratter, tes premières chansons, le capodastre, les mélodies, le fingerpicking et la basse alternée, les power chords, les accords de septième, le blues en 12 mesures, les accords barrés et la gamme pentatonique. Chaque leçon explique avec des dessins, puis tu écoutes et tu joues avec.
+
+UN ACCORDEUR QUI S'OUVRE TOUT DE SUITE
+Joue une corde et l'aiguille te dit si elle est trop grave, trop aiguë ou accordée. 9 accordages gratuits : standard, un demi-ton plus bas, un ton plus bas, Drop D (Re), Drop C (Do), DADGAD, ouvert en Sol, ouvert en Re et ouvert en Mi. Diapason de 430 à 446 Hz. Touche une corde pour entendre sa note et accorder à l'oreille. Le micro écoute seulement : rien n'est enregistré ni envoyé.
+
+204 ACCORDS AVEC LE SON
+Toutes les tonalités et 17 types d'accords : majeur, mineur, 7, m7, maj7, sus2, sus4, power chords, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 et aug. Plusieurs positions sur le manche pour chaque accord, avec les numéros de doigts, le barré, les cordes à vide et étouffées, les notes, et le son gratté ou note par note.
+
+DES CHANSONS QUI NE DISPARAISSENT JAMAIS
+22 chansons traditionnelles et du domaine public avec des accords faciles au-dessus des paroles : When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday et d'autres. Transpose la tonalité, choisis la taille du texte et laisse la page défiler toute seule.
+
+UN ENTRAÎNEMENT QUI FAIT LA DIFFÉRENCE
+- Changements en une minute : passe d'un accord à l'autre et bats ton record
+- Rythmique : 8 rythmes avec des flèches qui s'allument en rythme et une guitare qui joue avec toi
+- Notes sur le manche : un jeu rapide pour apprendre où se trouve chaque note
+- Gammes : pentatonique mineure et majeure en 5 positions, blues, gamme majeure et mineure sur tout le manche
+- Entraînement de l'oreille : majeur ou mineur ?
+
+UN MÉTRONOME
+Tap tempo, de 2 à 7 temps par mesure, subdivisions et premier temps fort.
+
+CONÇU POUR TOI
+- Les noms des notes comme tu les connais : C D E, Do Re Mi ou le système allemand avec H
+- Mode gaucher : diagrammes et manche vus de l'autre côté
+- Trois sons de guitare : acoustique, classique et électrique
+- Jours d'affilée et minutes de pratique
+- 16 langues
+- Fonctionne hors ligne, sans compte, sans abonnement
+- Un morceau du jour et un rappel quotidien facultatif, seulement les jours où tu n'as pas encore joué
+
+Fretiva est gratuite et financée par la publicité. Les pubs n'apparaissent jamais dans l'accordeur, dans les leçons, dans les chansons ni pendant que tu joues. Tu peux regarder une courte vidéo pour supprimer les pubs pendant 30 minutes.
+
+RELEASE NOTES (max 500)
+Nouveautés de Fretiva 1.1.0 : un morceau du jour sur l'écran d'accueil, 8 nouveaux morceaux (22 au total) et une nouvelle unité de 3 leçons pour jouer des morceaux entiers. Un rappel quotidien facultatif arrive seulement les jours où tu n'as pas encore joué, et si tu rates un jour, tu peux sauver ta série. Merci d'apprendre avec Fretiva !

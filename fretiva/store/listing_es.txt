@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Guitarra y Afinador
+
+SHORT DESCRIPTION (max 80)
+Lecciones de guitarra gratis desde cero, afinador, acordes y canciones, offline
+
+FULL DESCRIPTION (max 4000)
+Aprende a tocar la guitarra desde cero, diez minutos al día. Fretiva es un curso de guitarra de verdad, gratis y sin conexión, con afinador, biblioteca de acordes con sonido, canciones y ejercicios en una sola app ligera.
+
+UN CURSO DESDE CERO
+35 lecciones cortas en 7 unidades, en un orden claro: las partes de la guitarra, cómo sujetarla, cómo afinarla, leer diagramas de acordes y tablaturas, tus primeros acordes (Mim, Lam, Mi, La, Re, Sol, Do, Rem), contar y rasguear, tus primeras canciones, el capo, las melodías, el punteo con los dedos y el bajo alternado, los power chords, los acordes de séptima, el blues de 12 compases, los acordes con cejilla y la escala pentatónica. Cada lección explica con dibujos, y luego escuchas y tocas con la app.
+
+UN AFINADOR QUE SE ABRE AL INSTANTE
+Toca una cuerda y la aguja te dice si está baja, alta o afinada. 9 afinaciones gratis: estándar, medio tono abajo, un tono abajo, Drop D, Drop C, DADGAD, abierta en Sol, abierta en Re y abierta en Mi. Nota de referencia de 430 a 446 Hz. Toca una cuerda para oír su nota y afinar de oído. El micrófono solo escucha: no se graba ni se envía nada.
+
+204 ACORDES CON SONIDO
+Todas las tonalidades y 17 tipos de acorde: mayor, menor, 7, m7, maj7, sus2, sus4, power chords, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 y aug. Varias posiciones en el mástil para cada acorde, con los números de los dedos, la cejilla, las cuerdas al aire y las que no se tocan, las notas y el sonido, rasgueado o nota a nota.
+
+CANCIONES QUE NUNCA DESAPARECEN
+22 canciones tradicionales y de dominio público con acordes fáciles sobre la letra: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Santa Lucia, Jingle Bells, Happy Birthday y más. Cambia la tonalidad, elige el tamaño del texto y deja que la página se desplace sola.
+
+UNA PRÁCTICA QUE MARCA LA DIFERENCIA
+- Cambios en un minuto: pasa de un acorde a otro y supera tu récord
+- Rasgueo: 8 patrones con flechas que se iluminan a tiempo y una guitarra que toca contigo
+- Notas en el mástil: un juego rápido para aprender dónde está cada nota
+- Escalas: pentatónica menor y mayor en 5 posiciones, blues, escala mayor y menor en todo el mástil
+- Entrena el oído: ¿mayor o menor?
+
+UN METRÓNOMO
+Marca el tempo con el dedo, de 2 a 7 pulsos por compás, subdivisiones y primer pulso fuerte.
+
+HECHA PARA TI
+- Los nombres de las notas como los conoces: Do Re Mi, C D E o el sistema alemán con H
+- Modo zurdo: diagramas y mástil vistos desde el otro lado
+- Tres sonidos de guitarra: acústica, clásica y eléctrica
+- Días seguidos y minutos de práctica
+- 16 idiomas
+- Funciona sin conexión, sin cuenta y sin suscripción
+- Una canción del día y un recordatorio diario opcional, solo los días en que aún no has tocado
+
+Fretiva es gratis gracias a los anuncios. Los anuncios nunca aparecen en el afinador, en las lecciones, en las canciones ni mientras tocas. Puedes ver un vídeo corto para quitar los anuncios durante 30 minutos.
+
+RELEASE NOTES (max 500)
+Novedades de Fretiva 1.1.0: una canción del día en la pantalla de inicio, 8 canciones nuevas (22 en total) y una unidad nueva con 3 lecciones para tocar canciones enteras. Un recordatorio diario opcional llega solo los días en que aún no has tocado, y si te saltas un día puedes salvar tu racha. ¡Gracias por aprender con Fretiva!

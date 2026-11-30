@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Học Guitar & Lên Dây
+
+SHORT DESCRIPTION (max 80)
+Học guitar miễn phí từ con số 0, lên dây, hợp âm, bài hát, chơi không cần mạng
+
+FULL DESCRIPTION (max 4000)
+Học chơi guitar từ con số 0, mỗi ngày mười phút. Fretiva là một khóa học guitar thực thụ, miễn phí và dùng được không cần mạng, gồm máy lên dây, thư viện hợp âm có âm thanh, bài hát và bài tập, tất cả trong một ứng dụng nhẹ.
+
+KHÓA HỌC TỪ CON SỐ 0
+35 bài học ngắn trong 7 chương, theo một trình tự rõ ràng: các bộ phận của cây đàn, cách ôm đàn, lên dây, đọc sơ đồ hợp âm và tab, những hợp âm đầu tiên (Em, Am, E, A, D, G, C, Dm), đếm nhịp và quạt dây, những bài hát đầu tiên, capo, giai điệu, gảy ngón và bass luân phiên, power chord, hợp âm bảy, blues 12 ô nhịp, hợp âm barre và gam ngũ cung. Mỗi bài đều có hình vẽ giải thích, sau đó bạn nghe và chơi theo.
+
+MÁY LÊN DÂY MỞ LÀ DÙNG ĐƯỢC NGAY
+Gảy một dây, kim sẽ cho bạn biết dây đang thấp, cao hay đúng tông. 9 kiểu lên dây miễn phí: chuẩn, hạ nửa cung, hạ một cung, Drop D, Drop C, DADGAD, Open G, Open D và Open E. Cao độ chuẩn từ 430 đến 446 Hz. Chạm vào một dây để nghe nốt của nó và lên dây bằng tai. Micro chỉ lắng nghe: không có gì được ghi âm hay gửi đi đâu cả.
+
+204 HỢP ÂM CÓ ÂM THANH
+Mọi giọng và 17 loại hợp âm: trưởng, thứ, 7, m7, maj7, sus2, sus4, power chord, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 và aug. Mỗi hợp âm có nhiều vị trí trên cần đàn, kèm số ngón tay, barre, dây buông và dây không gảy, các nốt, và âm thanh khi quạt cả hợp âm hoặc gảy từng nốt.
+
+NHỮNG BÀI HÁT KHÔNG BAO GIỜ MẤT
+22 bài dân ca và bài hát thuộc phạm vi công cộng, với hợp âm dễ chơi nằm trên lời: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday và nhiều bài khác. Bạn có thể chuyển giọng, chọn cỡ chữ và để trang tự cuộn.
+
+LUYỆN TẬP TẠO NÊN KHÁC BIỆT
+- Chuyển hợp âm trong một phút: đổi qua lại giữa hai hợp âm và phá kỷ lục của chính bạn
+- Quạt dây: 8 điệu với các mũi tên sáng lên đúng nhịp và một cây đàn chơi cùng bạn
+- Các nốt trên cần đàn: trò chơi nhanh để học vị trí của từng nốt
+- Gam: ngũ cung thứ và trưởng trong 5 thế, gam blues, gam trưởng và thứ trên toàn bộ cần đàn
+- Luyện nghe: trưởng hay thứ?
+
+MÁY GÕ NHỊP
+Gõ theo nhịp để chọn tốc độ, từ 2 đến 7 phách mỗi ô nhịp, chia nhỏ phách và nhấn mạnh phách đầu.
+
+LÀM RA ĐỂ PHÙ HỢP VỚI BẠN
+- Tên nốt theo cách bạn quen: C D E, Đô Rê Mi hoặc kiểu Đức với H
+- Chế độ chơi tay trái: sơ đồ và cần đàn hiển thị theo chiều ngược lại
+- Ba âm thanh đàn: acoustic, classic và điện
+- Số ngày luyện tập liên tiếp và số phút đã luyện
+- 16 ngôn ngữ
+- Dùng được không cần mạng, không cần tài khoản, không cần đăng ký
+- Bài hát của ngày và nhắc nhở hằng ngày tùy chọn, chỉ vào những ngày bạn chưa chơi
+
+Fretiva miễn phí và được duy trì nhờ quảng cáo. Quảng cáo không bao giờ xuất hiện trong máy lên dây, trong các bài học, trong các bài hát hoặc khi bạn đang chơi. Bạn có thể xem một video ngắn để tắt quảng cáo trong 30 phút.
+
+RELEASE NOTES (max 500)
+Mới trong Fretiva 1.1.0: bài hát của ngày ngay trên màn hình chính, 8 bài hát mới (tổng cộng 22) và một chương mới với 3 bài học để chơi trọn vẹn cả bài hát. Nhắc nhở hằng ngày tùy chọn chỉ đến vào những ngày bạn chưa chơi, và nếu lỡ một ngày, bạn có thể cứu chuỗi ngày liên tiếp. Cảm ơn bạn đã học cùng Fretiva!

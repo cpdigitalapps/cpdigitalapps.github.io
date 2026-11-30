@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Gitar Öğren & Akort
+
+SHORT DESCRIPTION (max 80)
+Sıfırdan ücretsiz gitar dersleri, akort, akorlar ve şarkılar, çevrimdışı
+
+FULL DESCRIPTION (max 4000)
+Gitar çalmayı sıfırdan öğren, günde sadece on dakikayla. Fretiva gerçek bir gitar kursudur: ücretsiz ve çevrimdışı, akort aleti, sesli akor kütüphanesi, şarkılar ve alıştırmalar tek bir hafif uygulamada.
+
+SIFIRDAN BİR KURS
+7 ünitede 35 kısa ders, net bir sırayla: gitarın bölümleri, gitar nasıl tutulur, akort, akor diyagramlarını ve tabları okuma, ilk akorların (Em, Am, E, A, D, G, C, Dm), sayma ve vuruş, ilk şarkıların, kapo, melodiler, parmakla çalma ve dönüşümlü bas, power akorlar, yedili akorlar, 12 ölçülük blues, barre akorları ve pentatonik gam. Her ders çizimlerle anlatır, sonra dinler ve birlikte çalarsın.
+
+HEMEN AÇILAN BİR AKORT ALETİ
+Bir tel çal, ibre sana pes mi, tiz mi, akortlu mu olduğunu söylesin. Ücretsiz 9 akort düzeni: Standart, Yarım ton aşağı, Bir ton aşağı, Drop D, Drop C, DADGAD, Açık G, Açık D ve Açık E. Referans ses 430 ile 446 Hz arasında. Notasını duymak için bir tele dokun ve kulakla akort et. Mikrofon sadece dinler: hiçbir şey kaydedilmez veya bir yere gönderilmez.
+
+SESLİ 204 AKOR
+Her ton ve 17 akor türü: majör, minör, 7, m7, maj7, sus2, sus4, power akorlar, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 ve aug. Her akor için sapta birkaç pozisyon; parmak numaraları, barre, boş ve susturulmuş teller, notalar ve vuruşla ya da nota nota çalınan sesiyle.
+
+HİÇ KAYBOLMAYAN ŞARKILAR
+Sözlerin üstünde kolay akorlarla 22 geleneksel ve kamu malı şarkı: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday ve daha fazlası. Tonu değiştir, yazı boyutunu seç ve sayfa kendi kendine kaysın.
+
+FARK YARATAN ALIŞTIRMA
+- Bir dakikada geçişler: iki akor arasında geçiş yap ve rekorunu kır
+- Ritim çalma: zamanında yanan oklarla 8 kalıp ve seninle birlikte çalan bir gitar
+- Sapta notalar: her notanın nerede olduğunu öğrenmek için hızlı bir oyun
+- Gamlar: 5 kalıpta minör ve majör pentatonik, blues, tüm sapta majör ve minör gam
+- Kulak eğitimi: majör mü minör mü?
+
+BİR METRONOM
+Tempo tut, ölçüde 2 ile 7 zaman, zaman başına tık ve güçlü ilk zaman.
+
+SENİN İÇİN YAPILDI
+- Notaların adları alıştığın gibi: C D E, Do Re Mi ya da H'li Alman sistemi
+- Solak modu: diyagramlar ve sap öbür taraftan görünür
+- Üç gitar sesi: akustik, klasik ve elektro
+- Üst üste gün sayısı ve çalışma dakikaları
+- 16 dil
+- Çevrimdışı çalışır, hesap yok, abonelik yok
+- Günün şarkısı ve isteğe bağlı günlük hatırlatma, sadece henüz çalmadığın günlerde
+
+Fretiva ücretsizdir ve reklamlarla desteklenir. Reklamlar asla akort aletinde, derslerde, şarkılarda veya çalarken görünmez. Reklamları 30 dakika kaldırmak için kısa bir video izleyebilirsin.
+
+RELEASE NOTES (max 500)
+Fretiva 1.1.0'da yeni: ana ekranda günün şarkısı, 8 yeni şarkı (toplam 22) ve şarkıların tamamını çalman için 3 dersten oluşan yeni bir ünite. İsteğe bağlı günlük hatırlatma sadece henüz çalmadığın günlerde gelir, bir günü kaçırırsan üst üste gün serini kurtarabilirsin. Fretiva ile öğrendiğin için teşekkürler!

@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Nauka gitary i Stroik
+
+SHORT DESCRIPTION (max 80)
+Darmowe lekcje gitary od zera, stroik, akordy i piosenki, działa offline
+
+FULL DESCRIPTION (max 4000)
+Naucz się grać na gitarze od zera, dziesięć minut dziennie. Fretiva to prawdziwy kurs gitary, darmowy i offline, ze stroikiem, biblioteką akordów z dźwiękiem, piosenkami i ćwiczeniami w jednej lekkiej aplikacji.
+
+KURS OD ZERA
+35 krótkie lekcje w 7 częściach, w jasnej kolejności: budowa gitary, jak ją trzymać, strojenie, czytanie diagramów akordów i tabulatur, twoje pierwsze akordy (Em, Am, E, A, D, G, C, Dm), liczenie i bicie, pierwsze piosenki, kapodaster, melodie, fingerpicking i naprzemienny bas, power chordy, akordy septymowe, blues w 12 taktach, akordy barré i skala pentatoniczna. Każda lekcja tłumaczy wszystko na rysunkach, potem słuchasz i grasz razem.
+
+STROIK, KTÓRY OTWIERA SIĘ OD RAZU
+Zagraj strunę, a wskazówka pokaże, czy jest za nisko, za wysoko, czy nastrojona. 9 strojów za darmo: standardowy, pół tonu niżej, cały ton niżej, Drop D, Drop C, DADGAD, Open G, Open D i Open E. Dźwięk wzorcowy od 430 do 446 Hz. Dotknij struny, aby usłyszeć jej dźwięk i stroić ze słuchu. Mikrofon tylko słucha: nic nie jest nagrywane ani nigdzie wysyłane.
+
+204 AKORDY Z DŹWIĘKIEM
+Każda tonacja i 17 rodzajów akordów: durowy, molowy, 7, m7, maj7, sus2, sus4, power chordy, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 i aug. Dla każdego akordu kilka pozycji na gryfie, z numerami palców, barré, pustymi i wyciszonymi strunami, dźwiękami oraz brzmieniem: uderzonym lub dźwięk po dźwięku.
+
+PIOSENKI, KTÓRE NIGDY NIE ZNIKNĄ
+22 piosenek tradycyjnych i z domeny publicznej z łatwymi akordami nad tekstem: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday i inne. Transponuj tonację, wybierz rozmiar tekstu i pozwól, aby strona przewijała się sama.
+
+ĆWICZENIA, KTÓRE ROBIĄ RÓŻNICĘ
+- Zmiany w minutę: zmieniaj akordy raz na jeden, raz na drugi i pobij swój rekord
+- Bicie: 8 rytmów ze strzałkami, które zapalają się w tempie, i gitara grająca razem z tobą
+- Dźwięki na gryfie: szybka gra, w której uczysz się, gdzie jest każdy dźwięk
+- Skale: pentatonika molowa i durowa w 5 pozycjach, blues, gama durowa i molowa na całym gryfie
+- Trening słuchu: dur czy moll?
+
+METRONOM
+Wystukiwanie tempa, od 2 do 7 uderzeń w takcie, podziały uderzeń i mocna jedynka.
+
+ZROBIONE DLA CIEBIE
+- Nazwy dźwięków takie, jakie znasz: C D E, Do Re Mi albo system niemiecki z H
+- Tryb dla leworęcznych: diagramy i gryf widziane z drugiej strony
+- Trzy brzmienia gitary: akustyczna, klasyczna i elektryczna
+- Dni z rzędu i minuty ćwiczeń
+- 16 języków
+- Działa offline, bez konta i bez subskrypcji
+- Piosenka dnia i opcjonalne codzienne przypomnienie, tylko w dni, w które jeszcze nie grałeś
+
+Fretiva jest darmowa i utrzymuje się z reklam. Reklamy nigdy nie pojawiają się w stroiku, w lekcjach, w piosenkach ani podczas gry. Możesz obejrzeć krótki film, aby wyłączyć reklamy na 30 minut.
+
+RELEASE NOTES (max 500)
+Nowości w Fretiva 1.1.0: piosenka dnia na ekranie głównym, 8 nowych piosenek (łącznie 22) i nowa jednostka z 3 lekcjami do grania całych piosenek. Opcjonalne codzienne przypomnienie przychodzi tylko w dni, w które jeszcze nie grałeś, a jeśli pominiesz dzień, możesz uratować swoje dni z rzędu. Dziękujemy, że uczysz się z Fretiva!

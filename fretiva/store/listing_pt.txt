@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Violão e Afinador
+
+SHORT DESCRIPTION (max 80)
+Aulas de violão grátis do zero, afinador, acordes e músicas, funciona offline
+
+FULL DESCRIPTION (max 4000)
+Aprenda a tocar violão do zero, dez minutos por dia. O Fretiva é um curso de violão de verdade, grátis e offline, com afinador, biblioteca de acordes com som, músicas e exercícios em um único app leve.
+
+UM CURSO DO ZERO
+35 aulas curtas em 7 unidades, em uma ordem clara: as partes do violão, como segurar, como afinar, ler diagramas de acordes e tablaturas, seus primeiros acordes (Em, Am, E, A, D, G, C, Dm), contar e tocar o ritmo, suas primeiras músicas, o capotraste, as melodias, o dedilhado e o baixo alternado, os power chords, os acordes com sétima, o blues de 12 compassos, os acordes com pestana e a escala pentatônica. Cada aula explica com desenhos, depois você ouve e toca junto.
+
+UM AFINADOR QUE ABRE NA HORA
+Toque uma corda e o ponteiro mostra se ela está baixa, alta ou afinada. 9 afinações grátis: padrão, meio tom abaixo, um tom abaixo, Drop D, Drop C, DADGAD, aberta em G, aberta em D e aberta em E. Nota de referência de 430 a 446 Hz. Toque numa corda para ouvir a nota dela e afinar de ouvido. O microfone só escuta: nada é gravado nem enviado.
+
+204 ACORDES COM SOM
+Todos os tons e 17 tipos de acorde: maior, menor, 7, m7, maj7, sus2, sus4, power chords, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 e aug. Várias posições no braço para cada acorde, com os números dos dedos, a pestana, as cordas soltas e as que não se tocam, as notas e o som, na batida ou nota por nota.
+
+MÚSICAS QUE NUNCA SOMEM
+22 músicas tradicionais e de domínio público com acordes fáceis sobre a letra: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Santa Lucia, Jingle Bells, Happy Birthday e outras. Mude o tom, escolha o tamanho do texto e deixe a página rolar sozinha.
+
+PRÁTICA QUE FAZ A DIFERENÇA
+- Trocas em um minuto: alterne entre dois acordes e bata seu recorde
+- Batidas: 8 ritmos com setas que acendem no tempo e um violão que toca com você
+- Notas no braço: um jogo rápido para aprender onde fica cada nota
+- Escalas: pentatônica menor e maior em 5 posições, blues, escala maior e menor no braço todo
+- Treino de ouvido: maior ou menor?
+
+UM METRÔNOMO
+Marque o tempo com o dedo, de 2 a 7 tempos por compasso, subdivisões e primeiro tempo forte.
+
+FEITO PARA VOCÊ
+- Os nomes das notas como você conhece: C D E, Dó Ré Mi ou o sistema alemão com H
+- Modo canhoto: diagramas e braço vistos do outro lado
+- Três sons de violão: acústico, clássico e guitarra elétrica
+- Dias seguidos e minutos de prática
+- 16 idiomas
+- Funciona offline, sem conta e sem assinatura
+- Uma música do dia e um lembrete diário opcional, só nos dias em que você ainda não tocou
+
+O Fretiva é grátis graças aos anúncios. Os anúncios nunca aparecem no afinador, nas aulas, nas músicas nem enquanto você toca. Você pode assistir a um vídeo curto para ficar 30 minutos sem anúncios.
+
+RELEASE NOTES (max 500)
+Novidades do Fretiva 1.1.0: uma música do dia na tela inicial, 8 músicas novas (22 no total) e uma unidade nova com 3 lições para tocar músicas inteiras. Um lembrete diário opcional chega só nos dias em que você ainda não tocou, e se perder um dia, você pode salvar seus dias seguidos. Obrigado por aprender com o Fretiva!

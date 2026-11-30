@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Belajar Gitar & Tuner
+
+SHORT DESCRIPTION (max 80)
+Belajar gitar gratis dari nol, tuner, chord dan lagu, bisa tanpa internet
+
+FULL DESCRIPTION (max 4000)
+Belajar main gitar dari nol, cukup sepuluh menit sehari. Fretiva adalah kursus gitar sungguhan, gratis dan bisa dipakai tanpa internet, lengkap dengan tuner, pustaka chord bersuara, lagu, dan latihan dalam satu aplikasi yang ringan.
+
+KURSUS DARI NOL
+35 pelajaran singkat dalam 7 unit, dengan urutan yang jelas: bagian-bagian gitar, cara memegang gitar, menyetem, membaca diagram chord dan tab, chord pertamamu (Em, Am, E, A, D, G, C, Dm), berhitung dan menggenjreng, lagu-lagu pertama, capo, melodi, fingerpicking dan bas bergantian, power chord, chord septim, blues 12 birama, chord barre, dan tangga nada pentatonik. Setiap pelajaran dijelaskan dengan gambar, lalu kamu mendengarkan dan memainkannya bersama.
+
+TUNER YANG LANGSUNG TERBUKA
+Petik satu senar, dan jarum menunjukkan apakah nadanya rendah, tinggi, atau sudah pas. 9 tuning gratis: Standar, Turun setengah nada, Turun satu nada, Drop D, Drop C, DADGAD, Open G, Open D, dan Open E. Nada acuan dari 430 sampai 446 Hz. Sentuh sebuah senar untuk mendengar nadanya dan setem dengan telinga. Mikrofon hanya mendengarkan: tidak ada yang direkam atau dikirim ke mana pun.
+
+204 CHORD DENGAN SUARA
+Semua nada dasar dan 17 jenis chord: mayor, minor, 7, m7, maj7, sus2, sus4, power chord, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5, dan aug. Setiap chord punya beberapa posisi di leher gitar, lengkap dengan nomor jari, barre, senar kosong dan senar yang diredam, nada-nadanya, serta suaranya saat digenjreng atau dipetik satu per satu.
+
+LAGU YANG TIDAK PERNAH HILANG
+22 lagu tradisional dan milik umum dengan chord mudah di atas liriknya: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Oh! Susanna, Jingle Bells, Happy Birthday, dan masih banyak lagi. Ubah nada dasarnya, pilih ukuran teks, dan biarkan halamannya bergulir sendiri.
+
+LATIHAN YANG MEMBEDAKAN
+- Pindah chord satu menit: berpindah antara dua chord dan pecahkan rekormu
+- Genjrengan: 8 pola dengan panah yang menyala tepat waktu dan gitar yang main bersamamu
+- Nada di leher gitar: permainan cepat untuk menghafal letak setiap nada
+- Tangga nada: pentatonik minor dan mayor dalam 5 box, blues, tangga nada mayor dan minor di seluruh leher
+- Latihan telinga: mayor atau minor?
+
+METRONOM
+Ketuk untuk tempo, 2 sampai 7 ketukan per birama, klik per ketukan, dan ketukan pertama yang kuat.
+
+DIBUAT UNTUKMU
+- Nama nada seperti yang kamu kenal: C D E, Do Re Mi, atau sistem Jerman dengan H
+- Mode kidal: diagram dan leher gitar dilihat dari sisi sebaliknya
+- Tiga suara gitar: akustik, klasik, dan elektrik
+- Hari berturut-turut dan menit latihan
+- 16 bahasa
+- Bisa dipakai tanpa internet, tanpa akun, tanpa langganan
+- Lagu hari ini dan pengingat harian opsional, hanya di hari ketika kamu belum bermain
+
+Fretiva gratis dan didukung iklan. Iklan tidak pernah muncul di tuner, di pelajaran, di lagu, atau saat kamu sedang bermain. Kamu bisa menonton video singkat untuk menghilangkan iklan selama 30 menit.
+
+RELEASE NOTES (max 500)
+Baru di Fretiva 1.1.0: lagu hari ini di layar utama, 8 lagu baru (total 22), dan satu unit baru berisi 3 pelajaran untuk memainkan lagu utuh. Pengingat harian opsional hanya datang di hari ketika kamu belum bermain, dan jika melewatkan satu hari, kamu bisa menyelamatkan hari berturut-turutmu. Terima kasih sudah belajar bersama Fretiva!

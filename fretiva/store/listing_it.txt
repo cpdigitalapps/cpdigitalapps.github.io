@@ -1,0 +1,44 @@
+TITLE (max 30)
+Fretiva: Impara la Chitarra
+
+SHORT DESCRIPTION (max 80)
+Lezioni di chitarra gratis da zero, accordatore, accordi e canzoni, offline
+
+FULL DESCRIPTION (max 4000)
+Impara a suonare la chitarra da zero, dieci minuti al giorno. Fretiva è un vero corso di chitarra, gratis e offline, con accordatore, libreria di accordi con il suono, canzoni ed esercizi in un'unica app leggera.
+
+UN CORSO DA ZERO
+35 lezioni brevi in 7 parti, in un ordine chiaro: le parti della chitarra, come si tiene, come si accorda, leggere i diagrammi degli accordi e le tablature, i primi accordi (Mim, Lam, Mi, La, Re, Sol, Do, Rem), contare e suonare il ritmo, le prime canzoni, il capotasto mobile, le melodie, suonare con le dita e il basso alternato, i power chord, gli accordi di settima, il blues in 12 battute, il barré e la scala pentatonica. Ogni lezione spiega con i disegni, poi ascolti e suoni insieme.
+
+UN ACCORDATORE CHE SI APRE SUBITO
+Suona una corda e la lancetta ti dice se è bassa, alta o accordata. 9 accordature gratis: standard, mezzo tono sotto, un tono sotto, Drop D, Drop C, DADGAD, aperta in Sol, in Re e in Mi. Nota di riferimento da 430 a 446 Hz. Tocca una corda per sentire la sua nota e accordare a orecchio. Il microfono ascolta e basta: niente viene registrato o inviato.
+
+204 ACCORDI CON IL SUONO
+Tutte le tonalità e 17 tipi di accordo: maggiore, minore, 7, m7, maj7, sus2, sus4, power chord, add9, 6, m6, 9, 7sus4, dim, dim7, m7b5 e aug. Più posizioni sul manico per ogni accordo, con i numeri delle dita, il barré, le corde a vuoto e quelle da non suonare, le note e il suono, in pennata o nota per nota.
+
+CANZONI CHE NON SPARISCONO MAI
+22 canzoni tradizionali e di pubblico dominio con accordi facili sopra le parole: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Santa Lucia, Jingle Bells, Happy Birthday e altre. Cambia la tonalità, scegli la grandezza del testo e lascia che la pagina scorra da sola.
+
+ESERCIZI CHE FANNO LA DIFFERENZA
+- Cambi in un minuto: passa da un accordo all'altro e batti il tuo record
+- Ritmo: 8 ritmi con le frecce che si accendono a tempo e una chitarra che suona con te
+- Note sul manico: un gioco veloce per imparare dove si trova ogni nota
+- Scale: pentatonica minore e maggiore in 5 posizioni, blues, scala maggiore e minore su tutto il manico
+- Orecchio: maggiore o minore?
+
+UN METRONOMO
+Batti il tempo con il dito, da 2 a 7 battiti per battuta, suddivisioni e primo battito forte.
+
+FATTA PER TE
+- I nomi delle note come li conosci: Do Re Mi, C D E o il sistema tedesco con la H
+- Modalità per mancini: diagrammi e manico visti dall'altra parte
+- Tre suoni di chitarra: acustica, classica ed elettrica
+- Giorni di fila e minuti di esercizio
+- 16 lingue
+- Funziona offline, senza account e senza abbonamento
+- Una canzone del giorno e un promemoria facoltativo, solo nei giorni in cui non hai ancora suonato
+
+Fretiva è gratis grazie alla pubblicità. La pubblicità non compare mai nell'accordatore, nelle lezioni, nelle canzoni o mentre suoni. Puoi guardare un breve video per togliere la pubblicità per 30 minuti.
+
+RELEASE NOTES (max 500)
+Novità di Fretiva 1.1.0: una canzone del giorno nella schermata principale, 8 canzoni nuove (22 in tutto) e una nuova parte con 3 lezioni per suonare canzoni intere. Un promemoria facoltativo arriva solo nei giorni in cui non hai ancora suonato, e se salti un giorno puoi salvare la tua serie. Grazie di imparare con Fretiva!
