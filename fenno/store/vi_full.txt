@@ -1,0 +1,30 @@
+Fenno là trò chơi đi cảnh cuộn ngang cổ điển với nhân vật chính là chú cáo nhỏ dũng cảm quàng khăn xanh. Những chiếc đèn lồng của mười lăm vùng đất đã tắt và chỉ Fenno mới có thể thắp sáng chúng trở lại!
+
+CHẠY, NHẢY, GIẪM
+Vượt qua 150 màn chơi, nhảy qua vực và gai, giẫm lên chất nhờn, ếch và dơi, húc từ dưới vào khối lá để tìm xu, tim và sức mạnh, đứng trên các bệ di chuyển và bật lên từ lò xo. Cuối mỗi thế giới là một con trùm đội vương miện đang chờ.
+
+15 THẾ GIỚI
+Rừng mùa thu, Hẻm núi hoàng hôn, Đỉnh băng giá với mặt băng trơn, Hang pha lê với những khối đá nghiền nặng nề, Đảo trên trời cao trên mây, Đầm lầy sương mù với lá sen chìm dần, Núi lửa than hồng với hồ dung nham, Thị trấn đèn lồng trên những mái nhà về đêm, Nhà máy bánh răng với băng chuyền và Khu vườn mặt trăng, nơi trọng lực thấp khiến mỗi cú nhảy xa hơn. Mỗi thế giới có kẻ địch, bất ngờ và âm nhạc riêng. Mới trong 1.1.0: Đảo nhiệt đới, Hang động phát sáng, Sông băng cực quang với mặt băng trơn, Rừng đền cổ và Đỉnh giông bão.
+
+MỚI TRONG 1.1.0
+3 chế độ mới: Đua thời gian (huy chương đồng, bạc và vàng), Thử thách mỗi ngày (mỗi ngày một màn chơi có biến tấu, phần thưởng xu và chuỗi ngày liên tiếp) và Vô tận (màn chơi mới nối tiếp nhau, 3 mạng, kỷ lục). Đánh bại trùm thế giới 3 để mở khóa nhảy đôi vĩnh viễn. Chọn camera gần, thường hoặc xa bằng nút kính lúp, nhận gợi ý lần đầu gặp thứ gì mới và tạo combo: giẫm kẻ địch liên tiếp mà không chạm đất để nhận thêm xu. Thêm 8 bản nhạc vui tươi mới và kiểu nhạc nền thứ sáu, Ban nhạc kèn. Tùy chọn mới: âm lượng nhạc và hiệu ứng, rung và hiệu ứng nhẹ cho điện thoại chậm hơn.
+
+ĐIỀU KHIỂN DỄ CHỊU
+Nút cảm ứng lớn có thể chỉnh kích thước và độ mờ, chế độ tay trái và cú nhảy dễ tính: chạm nhảy ngay trước khi tiếp đất hoặc ngay sau khi rời mép, Fenno vẫn nhảy. Giữ nút để nhảy cao hơn. Bàn phím và tay cầm cũng dùng được.
+
+KHÔNG GIỚI HẠN MẠNG, KHÔNG CHỜ ĐỢI
+Không có mạng, năng lượng hay đồng hồ chờ. Nếu ngã, bạn chơi lại từ chiếc đèn lồng cuối cùng đã thắp. Hay ngã ở cùng một chỗ? Bạn được thêm một tim.
+
+ĐỘ KHÓ VÀ NHẠC NỀN TÙY CHỌN
+4 mức độ khó, từ Thư giãn (rơi xuống chỉ mất một trái tim) đến Khó (thêm 50% xu), có thể đổi ngay cả giữa màn chơi. 6 bản nhạc nền: phiêu lưu 8-bit, lo-fi thư giãn, rock sôi động, synth thập niên 80 và hộp nhạc.
+
+SỨC MẠNH VÀ BÍ MẬT
+Ném boomerang lá (nó sẽ bay về!), nhảy thêm một lần trên không với bùa mây, hút xu bằng nam châm. Mỗi màn giấu 3 viên đá quý: tìm đủ để mở trang phục vàng.
+
+TRANG PHỤC
+Dùng xu để mua 12 trang phục nhiều màu và thêm tim. Không có gì bán bằng tiền thật.
+
+QUẢNG CÁO CÔNG BẰNG, CHƠI OFFLINE
+Không có quảng cáo trong màn chơi và không bao giờ sau khi ngã. Video tùy chọn cho phần thưởng: nhân đôi xu, chơi tiếp đúng chỗ vừa ngã, 30 phút không quảng cáo. Trò chơi chạy offline, không cần tài khoản và bảo vệ tiến trình bằng mã lưu có thể chuyển sang điện thoại mới. Có 16 ngôn ngữ.
+
+Thắp sáng đèn lồng và mang ánh sáng trở lại!
