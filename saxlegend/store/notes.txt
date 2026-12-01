@@ -1,0 +1,48 @@
+<en-US>
+First version of Sax Legend: a saxophone course of 22 lessons, fingerings for every note, a tuner, 25 songs with a backing band and stars, and a recorder to hear your sound. Alto, tenor, soprano and baritone. Thank you for learning with Sax Legend!
+</en-US>
+<it-IT>
+Prima versione di Sax Legend: un corso di sassofono di 22 lezioni, diteggiature di ogni nota, un accordatore, 25 brani con la base e le stelle, e un registratore per riascoltare il tuo suono. Contralto, tenore, soprano e baritono. Grazie per imparare con Sax Legend!
+</it-IT>
+<es-ES>
+Primera versión de Sax Legend: un curso de saxofón de 22 lecciones, digitaciones de cada nota, un afinador, 25 canciones con banda y estrellas, y una grabadora para escuchar tu sonido. Alto, tenor, soprano y barítono. ¡Gracias por aprender con Sax Legend!
+</es-ES>
+<fr-FR>
+Première version de Sax Legend : un cours de saxophone de 22 leçons, les doigtés de chaque note, un accordeur, 25 morceaux avec groupe d'accompagnement et étoiles, et un enregistreur pour écouter ton son. Alto, ténor, soprano et baryton. Merci d'apprendre avec Sax Legend !
+</fr-FR>
+<de-DE>
+Erste Version von Sax Legend: ein Saxofonkurs mit 22 Lektionen, Griffe für jeden Ton, ein Stimmgerät, 25 Songs mit Begleitband und Sternen und ein Rekorder, um deinen Klang anzuhören. Alt, Tenor, Sopran und Bariton. Danke, dass du mit Sax Legend lernst!
+</de-DE>
+<pt-BR>
+Primeira versão do Sax Legend: um curso de saxofone com 22 lições, digitações de cada nota, um afinador, 25 músicas com banda de apoio e estrelas, e um gravador para ouvir o seu som. Alto, tenor, soprano e barítono. Obrigado por aprender com o Sax Legend!
+</pt-BR>
+<ru-RU>
+Первая версия Sax Legend: курс саксофона из 22 уроков, аппликатура для каждой ноты, тюнер, 25 песен с аккомпанементом и звёздами и запись, чтобы услышать свой звук. Альт, тенор, сопрано и баритон. Спасибо, что учишься с Sax Legend!
+</ru-RU>
+<tr-TR>
+Sax Legend'in ilk sürümü: 22 derslik bir saksafon kursu, her nota için parmak düzeni, akort aleti, eşlikli ve yıldızlı 25 şarkı ve sesini dinleyebileceğin bir kayıt özelliği. Alto, tenor, soprano ve bariton. Sax Legend ile öğrendiğin için teşekkürler!
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Sax Legend: kurs saksofonu z 22 lekcjami, palcowania dla każdego dźwięku, tuner, 25 piosenek z zespołem i gwiazdkami oraz nagrywanie, dzięki któremu usłyszysz swoje brzmienie. Saksofon altowy, tenorowy, sopranowy i barytonowy. Dziękujemy, że uczysz się z Sax Legend!
+</pl-PL>
+<nl-NL>
+Eerste versie van Sax Legend: een saxofoon cursus met 22 lessen, grepen voor elke noot, een stemapparaat, 25 liedjes met begeleidingsband en sterren, en een recorder om je geluid terug te horen. Alt, tenor, sopraan en bariton. Bedankt dat je leert met Sax Legend!
+</nl-NL>
+<uk>
+Перша версія Sax Legend: курс саксофона з 22 уроків, аплікатура для кожної ноти, тюнер, 25 пісень з акомпанементом і зірками та запис, щоб почути свій звук. Альт, тенор, сопрано й баритон. Дякуємо, що вчишся з Sax Legend!
+</uk>
+<id>
+Versi pertama Sax Legend: kursus saksofon 22 pelajaran, fingering untuk setiap nada, tuner, 25 lagu dengan band pengiring dan bintang, serta perekam untuk mendengar suaramu. Alto, tenor, soprano, dan bariton. Terima kasih sudah belajar bersama Sax Legend!
+</id>
+<vi>
+Phiên bản đầu tiên của Sax Legend: khóa học saxophone 22 bài, cách bấm ngón cho mọi nốt, máy lên dây, 25 bài hát có ban nhạc đệm và chấm sao, cùng công cụ thu âm để nghe lại tiếng kèn của bạn. Alto, tenor, soprano và baritone. Cảm ơn bạn đã học cùng Sax Legend!
+</vi>
+<ja-JP>
+Sax Legend の最初のバージョンです。22レッスンのサックス講座、すべての音の運指、チューナー、バンド伴奏と星の評価つきの25曲、自分の音を聴ける録音機能を収録。アルト、テナー、ソプラノ、バリトンに対応しています。Sax Legend で学んでいただき、ありがとうございます。
+</ja-JP>
+<ko-KR>
+Sax Legend의 첫 번째 버전입니다. 22개 강의로 이루어진 색소폰 강좌, 모든 음의 운지법, 튜너, 밴드 반주와 별점이 있는 25곡, 내 소리를 들어 볼 수 있는 녹음 기능을 담았습니다. 알토, 테너, 소프라노, 바리톤을 지원합니다. Sax Legend와 함께 배워 주셔서 감사합니다.
+</ko-KR>
+<zh-CN>
+Sax Legend 的第一个版本：包含 22 节课的萨克斯课程、每个音的指法、调音器、25 首带乐队伴奏和星级评分的曲目，以及可以听到自己声音的录音功能。支持中音、次中音、高音和上低音萨克斯。感谢你使用 Sax Legend 学习。
+</zh-CN>
