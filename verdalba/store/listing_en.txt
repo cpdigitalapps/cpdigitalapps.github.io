@@ -1,0 +1,36 @@
+TITLE:
+Verdalba: Pixel Adventure RPG
+SHORT:
+Retro pixel adventure: explore dungeons, solve puzzles, defeat bosses, offline
+FULL:
+The comet has gone dark, and the eight Seeds of Light have been stolen from the Mother Tree. Without them the forests of Verdalba wither, monsters wake up and the Lantern Festival may never return.
+
+You are Lio, a young apprentice from the village of Borgoquercia. With Lumi, a tiny spirit of light that never leaves your side, set out on a long journey across the lands of Verdalba to bring the Seeds home and face Morgalla, the witch of the Black Moon.
+
+A classic top-down action adventure in charming pixel art, made for your phone.
+
+WHAT AWAITS YOU
+- A long story in 8 chapters plus the finale, told with 40 illustrated scenes
+- A big world of almost 200 screens: meadows, foggy swamps, windy hills, a mirror lake, bamboo woods, a desert of hourglasses, a volcano and a frozen valley
+- 8 dungeons full of keys, locked doors, switches and secret passages
+- Classic items that open new paths: bow, magic fan, grappling hook, bombs and fire boots
+- Big bosses with their own attack patterns, and a final battle against a dragon
+- 76 secret grottoes, some hidden behind cracked rocks: come back with bombs to open them
+- Heart Pieces to collect: four pieces give you a new heart
+- The Tower of Trials: 100 floors of monsters, with a great guardian every 10 floors
+- A map of every region and dungeon, to never get lost
+- Cheerful music and sound effects, magic effects, a friendly spirit that lights up dark dungeons
+
+MADE TO PLAY ANYWHERE
+- Works offline: no internet needed to play
+- Simple touch controls: joystick on the left, sword and item buttons on the right
+- Also plays with a keyboard or a game controller
+- Automatic saving in every room, with Continue from the title screen
+- No lives on a timer, no energy to wait for
+- Available in 16 languages
+
+Free to play with ads. Ads never appear while you play: only in menus and natural breaks. An optional video lets you get back up with all your hearts after fainting.
+
+Pixel art, music and sounds from the Ninja Adventure pack by Pixel-boy and AAA (CC0).
+NOTES:
+First release of Verdalba: 8 chapters and the finale, 8 dungeons, 76 secret grottoes, the Tower of Trials with 100 floors, 16 languages.

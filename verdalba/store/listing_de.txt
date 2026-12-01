@@ -1,0 +1,36 @@
+TITLE:
+Verdalba: Pixel-Abenteuer RPG
+SHORT:
+Retro-Pixel-Abenteuer: Dungeons, Rätsel, Bosse, auch offline spielbar
+FULL:
+Der Komet ist erloschen, und die acht Lichtsamen wurden dem Mutterbaum gestohlen. Ohne sie welken die Wälder von Verdalba, Monster erwachen, und das Laternenfest kehrt vielleicht nie zurück.
+
+Du bist Lio, ein junger Lehrling aus dem Dorf Borgoquercia. Gemeinsam mit Lumi, einem winzigen Lichtgeist, der nie von deiner Seite weicht, machst du dich auf eine lange Reise durch die Länder von Verdalba, um die Samen nach Hause zu bringen und dich Morgalla, der Hexe des Schwarzen Mondes, zu stellen.
+
+Ein klassisches Action-Adventure aus der Vogelperspektive in charmanter Pixel-Art, gemacht für dein Handy.
+
+DAS ERWARTET DICH
+- Eine lange Geschichte in 8 Kapiteln plus Finale, erzählt in 40 illustrierten Szenen
+- Eine große Welt mit fast 200 Bildschirmen: Wiesen, nebelige Sümpfe, windige Hügel, ein Spiegelsee, Bambuswälder, eine Wüste der Sanduhren, ein Vulkan und ein gefrorenes Tal
+- 8 Dungeons voller Schlüssel, verschlossener Türen, Schalter und Geheimgänge
+- Klassische Gegenstände, die neue Wege öffnen: Bogen, Zauberfächer, Enterhaken, Bomben und Feuerstiefel
+- Große Bosse mit eigenen Angriffsmustern und ein finaler Kampf gegen einen Drachen
+- 76 geheime Grotten, manche hinter rissigen Felsen versteckt: Komm mit Bomben zurück, um sie zu öffnen
+- Herzteile zum Sammeln: Vier Teile ergeben ein neues Herz
+- Der Turm der Prüfungen: 100 Etagen voller Monster, mit einem großen Wächter alle 10 Etagen
+- Eine Karte jeder Region und jedes Dungeons, damit du dich nie verirrst
+- Fröhliche Musik und Soundeffekte, Zaubereffekte und ein freundlicher Geist, der dunkle Dungeons erhellt
+
+ÜBERALL SPIELBAR
+- Funktioniert offline: Zum Spielen ist kein Internet nötig
+- Einfache Touch-Steuerung: Joystick links, Schwert- und Gegenstandstasten rechts
+- Auch mit Tastatur oder Controller spielbar
+- Automatisches Speichern in jedem Raum, mit Fortsetzen im Titelbildschirm
+- Keine Leben mit Zeitlimit, keine Energie, auf die man warten muss
+- In 16 Sprachen verfügbar
+
+Kostenlos mit Werbung. Werbung erscheint nie während des Spiels: nur in Menüs und natürlichen Pausen. Ein optionales Video lässt dich nach einer Ohnmacht mit allen Herzen wieder aufstehen.
+
+Pixel-Art, Musik und Sounds aus dem Paket Ninja Adventure von Pixel-boy und AAA (CC0).
+NOTES:
+Erste Version von Verdalba: 8 Kapitel und das Finale, 8 Dungeons, 76 geheime Grotten, der Turm der Prüfungen mit 100 Etagen, 16 Sprachen.

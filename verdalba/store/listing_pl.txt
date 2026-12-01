@@ -1,0 +1,36 @@
+TITLE:
+Verdalba: Przygoda Pixel RPG
+SHORT:
+Retro przygoda w pixel arcie: lochy, zagadki i bossowie, graj bez internetu
+FULL:
+Kometa zgasła, a osiem Nasion Światła zostało skradzionych Drzewu Matce. Bez nich lasy Verdalby więdną, potwory się budzą, a Święto Lampionów może już nigdy nie wrócić.
+
+Jesteś Lio, młodym uczniem z wioski Borgoquercia. Razem z Lumi, maleńkim duchem światła, który nigdy nie odstępuje cię na krok, wyruszasz w długą podróż przez krainy Verdalby, by przynieść Nasiona do domu i stawić czoła Morgalli, wiedźmie Czarnego Księżyca.
+
+Klasyczna przygodowa gra akcji z widokiem z góry, w uroczym pixel arcie, stworzona z myślą o telefonie.
+
+CO CIĘ CZEKA
+- Długa historia w 8 rozdziałach plus finał, opowiedziana w 40 ilustrowanych scenach
+- Wielki świat z prawie 200 ekranami: łąki, mgliste bagna, wietrzne wzgórza, jezioro lustro, bambusowe lasy, pustynia klepsydr, wulkan i zamarznięta dolina
+- 8 lochów pełnych kluczy, zamkniętych drzwi, przełączników i tajnych przejść
+- Klasyczne przedmioty otwierające nowe drogi: łuk, magiczny wachlarz, hak, bomby i ogniste buty
+- Wielcy bossowie z własnymi wzorami ataków i finałowa walka ze smokiem
+- 76 sekretnych grot, niektóre ukryte za pękniętymi skałami: wróć z bombami, by je otworzyć
+- Kawałki serca do zebrania: cztery kawałki dają nowe serce
+- Wieża Prób: 100 pięter potworów i wielki strażnik co 10 pięter
+- Mapa każdego regionu i lochu, byś nigdy się nie zgubił
+- Wesoła muzyka i efekty dźwiękowe, magiczne efekty oraz przyjazny duch, który oświetla ciemne lochy
+
+STWORZONA, BY GRAĆ WSZĘDZIE
+- Działa offline: do gry nie potrzeba internetu
+- Proste sterowanie dotykowe: joystick po lewej, przyciski miecza i przedmiotu po prawej
+- Można grać także na klawiaturze lub padzie
+- Automatyczny zapis w każdej sali i opcja Kontynuuj na ekranie tytułowym
+- Żadnych żyć na czas ani energii, na którą trzeba czekać
+- Dostępna w 16 językach
+
+Darmowa z reklamami. Reklamy nigdy nie pojawiają się w trakcie gry: tylko w menu i w naturalnych przerwach. Opcjonalny film pozwala wstać z wszystkimi sercami po zemdleniu.
+
+Pixel art, muzyka i dźwięki z pakietu Ninja Adventure autorstwa Pixel-boy i AAA (CC0).
+NOTES:
+Pierwsza wersja Verdalby: 8 rozdziałów i finał, 8 lochów, 76 sekretnych grot, Wieża Prób na 100 pięter, 16 języków.

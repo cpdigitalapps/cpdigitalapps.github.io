@@ -1,0 +1,36 @@
+TITLE:
+Verdalba: Avventura Pixel RPG
+SHORT:
+Avventura retro in pixel art: dungeon, enigmi e boss, gioca anche offline
+FULL:
+La cometa si è spenta e gli otto Semi di Luce sono stati rubati all'Albero Madre. Senza di loro i boschi di Verdalba appassiscono, i mostri si risvegliano e la Festa delle Lanterne potrebbe non tornare mai più.
+
+Tu sei Lio, giovane apprendista del villaggio di Borgoquercia. Insieme a Lumi, un piccolo spirito di luce che non ti lascia mai, parti per un lungo viaggio attraverso le terre di Verdalba per riportare a casa i Semi e affrontare Morgalla, la strega della Luna Nera.
+
+Una classica avventura d'azione vista dall'alto, in pixel art, pensata per il telefono.
+
+COSA TI ASPETTA
+- Una lunga storia in 8 capitoli più il finale, raccontata con 40 scene illustrate
+- Un mondo grande di quasi 200 schermate: prati, paludi nella nebbia, colli ventosi, un lago specchio, boschi di bambù, un deserto di clessidre, un vulcano e una valle di ghiaccio
+- 8 dungeon pieni di chiavi, porte chiuse, interruttori e passaggi segreti
+- Oggetti classici che aprono nuove strade: arco, ventaglio magico, rampino, bombe e stivali di brace
+- Grandi boss con i loro attacchi, e una battaglia finale contro un drago
+- 76 grotte segrete, alcune nascoste dietro rocce crepate: torna con le bombe per aprirle
+- Pezzi di cuore da raccogliere: quattro pezzi ti danno un cuore in più
+- La Torre delle Prove: 100 piani di mostri, con un grande guardiano ogni 10 piani
+- La mappa di ogni regione e di ogni dungeon, per non perdersi mai
+- Musiche allegre ed effetti sonori, magie luminose, uno spirito amico che illumina i dungeon bui
+
+FATTO PER GIOCARE OVUNQUE
+- Funziona offline: non serve internet per giocare
+- Comandi semplici: joystick a sinistra, spada e oggetto a destra
+- Si gioca anche con tastiera o controller
+- Salvataggio automatico in ogni stanza, con Continua dalla schermata del titolo
+- Niente vite a tempo, niente energia da aspettare
+- Disponibile in 16 lingue
+
+Gratis con pubblicità. La pubblicità non compare mai mentre giochi: solo nei menu e nelle pause naturali. Un video facoltativo ti fa rialzare con tutti i cuori dopo essere svenuto.
+
+Grafica, musiche e suoni del pacchetto Ninja Adventure di Pixel-boy e AAA (CC0).
+NOTES:
+Prima versione di Verdalba: 8 capitoli e il finale, 8 dungeon, 76 grotte segrete, la Torre delle Prove con 100 piani, 16 lingue.

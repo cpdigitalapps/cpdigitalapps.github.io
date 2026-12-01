@@ -1,0 +1,36 @@
+TITLE:
+Verdalba: Aventure Pixel RPG
+SHORT:
+Aventure rétro en pixel art : donjons, énigmes et boss, jouez hors ligne
+FULL:
+La comète s'est éteinte et les huit Graines de Lumière ont été volées à l'Arbre Mère. Sans elles, les forêts de Verdalba se flétrissent, les monstres se réveillent et la Fête des Lanternes pourrait ne jamais revenir.
+
+Vous êtes Lio, un jeune apprenti du village de Borgoquercia. Avec Lumi, un minuscule esprit de lumière qui ne vous quitte jamais, partez pour un long voyage à travers les terres de Verdalba afin de ramener les Graines à la maison et d'affronter Morgalla, la sorcière de la Lune Noire.
+
+Une aventure d'action classique en vue du dessus, dans un charmant pixel art, pensée pour votre téléphone.
+
+CE QUI VOUS ATTEND
+- Une longue histoire en 8 chapitres plus le final, racontée en 40 scènes illustrées
+- Un grand monde de presque 200 écrans : prairies, marais dans la brume, collines balayées par le vent, un lac miroir, forêts de bambous, un désert de sabliers, un volcan et une vallée de glace
+- 8 donjons remplis de clés, de portes verrouillées, d'interrupteurs et de passages secrets
+- Des objets classiques qui ouvrent de nouveaux chemins : arc, éventail magique, grappin, bombes et bottes de feu
+- De grands boss avec leurs propres attaques, et un combat final contre un dragon
+- 76 grottes secrètes, certaines cachées derrière des rochers fissurés : revenez avec des bombes pour les ouvrir
+- Des morceaux de cœur à collecter : quatre morceaux donnent un nouveau cœur
+- La Tour des Épreuves : 100 étages de monstres, avec un grand gardien tous les 10 étages
+- Une carte de chaque région et de chaque donjon pour ne jamais vous perdre
+- Musique joyeuse et effets sonores, effets magiques et un esprit ami qui éclaire les donjons sombres
+
+CONÇU POUR JOUER PARTOUT
+- Fonctionne hors ligne : aucune connexion internet nécessaire
+- Commandes tactiles simples : joystick à gauche, boutons d'épée et d'objet à droite
+- Se joue aussi au clavier ou à la manette
+- Sauvegarde automatique dans chaque salle, avec Continuer depuis l'écran titre
+- Pas de vies à durée limitée, pas d'énergie à attendre
+- Disponible en 16 langues
+
+Gratuit avec publicités. Les publicités n'apparaissent jamais pendant que vous jouez : uniquement dans les menus et les pauses naturelles. Une vidéo facultative vous permet de vous relever avec tous vos cœurs après un évanouissement.
+
+Pixel art, musique et sons du pack Ninja Adventure de Pixel-boy et AAA (CC0).
+NOTES:
+Première version de Verdalba : 8 chapitres et le final, 8 donjons, 76 grottes secrètes, la Tour des Épreuves de 100 étages, 16 langues.

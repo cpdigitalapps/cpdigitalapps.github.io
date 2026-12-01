@@ -1,0 +1,36 @@
+TITLE:
+Verdalba: RPG Petualangan
+SHORT:
+Petualangan pixel retro: jelajahi dungeon, pecahkan puzzle, lawan bos, offline
+FULL:
+Komet telah padam, dan delapan Benih Cahaya dicuri dari Pohon Induk. Tanpa benih itu, hutan Verdalba layu, monster terbangun, dan Festival Lentera mungkin tak akan pernah kembali.
+
+Kamu adalah Lio, murid muda dari desa Borgoquercia. Bersama Lumi, roh cahaya mungil yang selalu menemanimu, berangkatlah dalam perjalanan panjang menyusuri tanah Verdalba untuk membawa pulang para Benih dan menghadapi Morgalla, penyihir Bulan Hitam.
+
+Game petualangan aksi klasik dengan tampilan dari atas dalam pixel art yang menawan, dibuat untuk ponselmu.
+
+YANG MENANTIMU
+- Cerita panjang dalam 8 bab plus bab final, diceritakan lewat 40 adegan bergambar
+- Dunia luas dengan hampir 200 layar: padang rumput, rawa berkabut, bukit berangin, danau cermin, hutan bambu, gurun jam pasir, gunung berapi, dan lembah es
+- 8 dungeon penuh kunci, pintu terkunci, saklar, dan lorong rahasia
+- Item klasik yang membuka jalan baru: busur, kipas ajaib, kait tarik, bom, dan sepatu api
+- Bos besar dengan pola serangan sendiri, serta pertempuran terakhir melawan naga
+- 76 gua rahasia, sebagian tersembunyi di balik batu retak: kembali membawa bom untuk membukanya
+- Kepingan hati untuk dikumpulkan: empat kepingan memberimu satu hati baru
+- Menara Ujian: 100 lantai penuh monster, dengan penjaga besar setiap 10 lantai
+- Peta setiap wilayah dan dungeon, supaya kamu tak pernah tersesat
+- Musik ceria dan efek suara, efek sihir, serta roh ramah yang menerangi dungeon gelap
+
+BISA DIMAINKAN DI MANA SAJA
+- Berjalan offline: tidak perlu internet untuk bermain
+- Kontrol sentuh sederhana: joystick di kiri, tombol pedang dan item di kanan
+- Bisa juga dimainkan dengan keyboard atau controller game
+- Simpan otomatis di setiap ruangan, dengan Lanjutkan dari layar judul
+- Tanpa nyawa berbatas waktu, tanpa energi yang harus ditunggu
+- Tersedia dalam 16 bahasa
+
+Gratis dengan iklan. Iklan tidak pernah muncul saat kamu bermain: hanya di menu dan jeda alami. Video opsional membuatmu bangkit lagi dengan semua hati setelah pingsan.
+
+Pixel art, musik, dan suara dari paket Ninja Adventure oleh Pixel-boy dan AAA (CC0).
+NOTES:
+Rilis pertama Verdalba: 8 bab dan final, 8 dungeon, 76 gua rahasia, Menara Ujian dengan 100 lantai, 16 bahasa.

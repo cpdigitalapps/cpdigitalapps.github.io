@@ -1,0 +1,36 @@
+TITLE:
+Verdalba: Aventura Pixel RPG
+SHORT:
+Aventura retrô em pixel art: masmorras, enigmas e chefes, jogue offline
+FULL:
+O cometa se apagou e as oito Sementes de Luz foram roubadas da Árvore Mãe. Sem elas, as florestas de Verdalba murcham, os monstros acordam e a Festa das Lanternas pode nunca mais voltar.
+
+Você é Lio, um jovem aprendiz da vila de Borgoquercia. Ao lado de Lumi, um pequeno espírito de luz que nunca sai de perto de você, parta em uma longa jornada pelas terras de Verdalba para levar as Sementes de volta para casa e enfrentar Morgalla, a bruxa da Lua Negra.
+
+Uma aventura de ação clássica com visão de cima, em um charmoso pixel art, feita para o seu celular.
+
+O QUE ESPERA POR VOCÊ
+- Uma longa história em 8 capítulos mais o final, contada com 40 cenas ilustradas
+- Um mundo enorme de quase 200 telas: campos, pântanos com neblina, colinas ventosas, um lago espelho, bosques de bambu, um deserto de ampulhetas, um vulcão e um vale congelado
+- 8 masmorras cheias de chaves, portas trancadas, interruptores e passagens secretas
+- Itens clássicos que abrem novos caminhos: arco, leque mágico, gancho, bombas e botas de fogo
+- Grandes chefes com seus próprios ataques e uma batalha final contra um dragão
+- 76 grutas secretas, algumas escondidas atrás de rochas rachadas: volte com bombas para abri-las
+- Pedaços de coração para coletar: quatro pedaços formam um novo coração
+- A Torre das Provas: 100 andares de monstros, com um grande guardião a cada 10 andares
+- Um mapa de cada região e masmorra para você nunca se perder
+- Música alegre e efeitos sonoros, efeitos mágicos e um espírito amigo que ilumina as masmorras escuras
+
+FEITO PARA JOGAR EM QUALQUER LUGAR
+- Funciona offline: não precisa de internet para jogar
+- Controles de toque simples: joystick à esquerda, botões de espada e item à direita
+- Também dá para jogar com teclado ou controle
+- Salvamento automático em cada sala, com Continuar na tela de título
+- Sem vidas com tempo e sem energia para esperar
+- Disponível em 16 idiomas
+
+Grátis com anúncios. Os anúncios nunca aparecem enquanto você joga: só nos menus e nas pausas naturais. Um vídeo opcional permite que você se levante com todos os corações depois de desmaiar.
+
+Pixel art, música e sons do pacote Ninja Adventure de Pixel-boy e AAA (CC0).
+NOTES:
+Primeira versão de Verdalba: 8 capítulos e o final, 8 masmorras, 76 grutas secretas, a Torre das Provas com 100 andares, 16 idiomas.
