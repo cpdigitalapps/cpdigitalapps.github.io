@@ -1,0 +1,48 @@
+<en-US>
+First release: classic 5 card draw poker in 3D with real looking people. 5 variants, career in 7 clubs, daily challenges, decorated rooms and play with friends. Play chips only, 18+.
+</en-US>
+<it-IT>
+Prima versione: poker classico a 5 carte in 3D con persone realistiche. 5 varianti, carriera in 7 club, sfide del giorno, sale da arredare e gioco con gli amici. Solo fiches di gioco, 18+.
+</it-IT>
+<es-ES>
+Primera versión: póquer clásico de 5 cartas en 3D con personas realistas. 5 variantes, carrera en 7 clubes, desafíos diarios, salas decoradas y juego con amigos. Solo fichas de juego, 18+.
+</es-ES>
+<fr-FR>
+Première version : poker classique à 5 cartes en 3D avec des personnes réalistes. 5 variantes, carrière dans 7 clubs, défis du jour, salles à décorer et jeu entre amis. Jetons de jeu uniquement, 18+.
+</fr-FR>
+<de-DE>
+Erste Version: klassisches 5-Karten-Poker in 3D mit realistischen Menschen. 5 Varianten, Karriere in 7 Clubs, tägliche Herausforderungen, einrichtbare Räume und Spiel mit Freunden. Nur Spielchips, 18+.
+</de-DE>
+<pt-BR>
+Primeira versão: pôquer clássico de 5 cartas em 3D com pessoas realistas. 5 variantes, carreira em 7 clubes, desafios diários, salas para decorar e jogo com amigos. Apenas fichas de jogo, 18+.
+</pt-BR>
+<ru-RU>
+Первая версия: классический покер с пятью картами в 3D с реалистичными людьми. 5 вариантов, карьера в 7 клубах, ежедневные испытания, оформление залов и игра с друзьями. Только игровые фишки, 18+.
+</ru-RU>
+<tr-TR>
+İlk sürüm: gerçekçi insanlarla 3D klasik 5 kartlı poker. 5 çeşit, 7 kulüpte kariyer, günlük görevler, dekore edilebilen salonlar ve arkadaşlarla oyun. Yalnızca oyun fişleri, 18+.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja: klasyczny poker pięciokartowy w 3D z realistycznymi ludźmi. 5 wariantów, kariera w 7 klubach, codzienne wyzwania, sale do urządzenia i gra ze znajomymi. Tylko żetony do gry, 18+.
+</pl-PL>
+<nl-NL>
+Eerste versie: klassiek 5-kaarten poker in 3D met realistische mensen. 5 varianten, carrière in 7 clubs, dagelijkse uitdagingen, zalen om in te richten en spelen met vrienden. Alleen speelfiches, 18+.
+</nl-NL>
+<uk>
+Перша версія: класичний покер із п'ятьма картами в 3D з реалістичними людьми. 5 варіантів, кар'єра в 7 клубах, щоденні виклики, оформлення зал і гра з друзями. Лише ігрові фішки, 18+.
+</uk>
+<id>
+Versi pertama: poker klasik 5 kartu dalam 3D dengan orang yang realistis. 5 varian, karier di 7 klub, tantangan harian, ruangan yang bisa dihias, dan main bersama teman. Hanya chip permainan, 18+.
+</id>
+<vi>
+Phiên bản đầu tiên: poker 5 lá cổ điển 3D với nhân vật chân thực. 5 biến thể, sự nghiệp ở 7 câu lạc bộ, thử thách hằng ngày, phòng trang trí và chơi cùng bạn bè. Chỉ dùng chip trong game, 18+.
+</vi>
+<ja-JP>
+初リリース：リアルな人物と遊ぶ3Dのクラシック5カードドローポーカー。5つのルール、7つのクラブを巡るキャリア、デイリーチャレンジ、部屋の飾り付け、友達とのプレイ。ゲーム内チップのみ、18歳以上。
+</ja-JP>
+<ko-KR>
+첫 출시: 사실적인 인물과 함께하는 3D 클래식 5카드 드로우 포커. 5가지 규칙, 7개 클럽 커리어, 일일 도전, 방 꾸미기, 친구와 함께 플레이. 게임 칩 전용, 18세 이상.
+</ko-KR>
+<zh-CN>
+首个版本：与逼真人物同桌的3D经典五张换牌扑克。5种玩法、7个俱乐部生涯、每日挑战、可装饰的房间以及与好友同玩。仅限游戏筹码，18岁以上。
+</zh-CN>
