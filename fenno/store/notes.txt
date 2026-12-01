@@ -1,0 +1,48 @@
+<en-US>
+1.1.0: 5 new worlds and 50 new levels (15 worlds, 150 levels in all)! New modes: Time trial, Daily challenge and Endless run. Unlock the double jump, choose your camera, get hints, chain combos. 8 new tunes, Brass band style, new sounds and options. Have fun!
+</en-US>
+<it-IT>
+1.1.0: 5 mondi nuovi e 50 livelli nuovi (in tutto 15 mondi e 150 livelli)! Modalità nuove: Contro il tempo, Sfida del giorno e Senza fine. Sblocca il doppio salto, scegli la telecamera, ricevi suggerimenti e fai le combo. 8 musiche nuove, stile Banda in festa, nuovi suoni e opzioni. Buon divertimento!
+</it-IT>
+<es-ES>
+1.1.0: ¡5 mundos nuevos y 50 niveles nuevos (15 mundos y 150 niveles en total)! Modos nuevos: Contrarreloj, Reto del día y Sin fin. Desbloquea el doble salto, elige la cámara, recibe consejos y encadena combos. 8 músicas nuevas, estilo Banda de música, sonidos y opciones nuevos. ¡Diviértete!
+</es-ES>
+<fr-FR>
+1.1.0 : 5 nouveaux mondes et 50 nouveaux niveaux (15 mondes et 150 niveaux au total) ! Nouveaux modes : Contre la montre, Défi du jour et Sans fin. Débloque le double saut, choisis ta caméra, reçois des conseils et enchaîne les combos. 8 nouvelles musiques, style Fanfare, nouveaux sons et options. Amuse-toi bien !
+</fr-FR>
+<de-DE>
+1.1.0: 5 neue Welten und 50 neue Level (insgesamt 15 Welten und 150 Level)! Neue Modi: Zeitrennen, Tagesaufgabe und Endlos. Schalte den Doppelsprung frei, wähle deine Kamera, erhalte Tipps und sammle Kombos. 8 neue Musikstücke, Stil Blaskapelle, neue Sounds und Optionen. Viel Spaß!
+</de-DE>
+<pt-BR>
+1.1.0: 5 mundos novos e 50 níveis novos (15 mundos e 150 níveis no total)! Modos novos: Contra o relógio, Desafio do dia e Sem fim. Libere o pulo duplo, escolha a câmera, receba dicas e faça combos. 8 músicas novas, estilo Banda de música, sons e opções novos. Divirta-se!
+</pt-BR>
+<ru-RU>
+1.1.0: 5 новых миров и 50 новых уровней (всего 15 миров и 150 уровней)! Новые режимы: На время, Задание дня и Бесконечный. Открой двойной прыжок, выбери камеру, получай подсказки и делай комбо. 8 новых мелодий, стиль Духовой оркестр, новые звуки и настройки. Приятной игры!
+</ru-RU>
+<tr-TR>
+1.1.0: 5 yeni dünya ve 50 yeni bölüm (toplam 15 dünya ve 150 bölüm)! Yeni modlar: Zamana karşı, Günün görevi ve Sonsuz. Çift zıplamanın kilidini aç, kamerayı seç, ipuçları al ve kombolar yap. 8 yeni müzik, Bando takımı stili, yeni sesler ve seçenekler. İyi eğlenceler!
+</tr-TR>
+<pl-PL>
+1.1.0: 5 nowych światów i 50 nowych poziomów (razem 15 światów i 150 poziomów)! Nowe tryby: Na czas, Wyzwanie dnia i Bez końca. Odblokuj podwójny skok, wybierz kamerę, dostawaj podpowiedzi i rób kombo. 8 nowych melodii, styl Orkiestra dęta, nowe dźwięki i opcje. Miłej zabawy!
+</pl-PL>
+<nl-NL>
+1.1.0: 5 nieuwe werelden en 50 nieuwe levels (samen 15 werelden en 150 levels)! Nieuwe modi: Tegen de klok, Dagelijkse uitdaging en Eindeloos. Ontgrendel de dubbele sprong, kies je camera, krijg tips en maak combo's. 8 nieuwe muziekjes, stijl Fanfare, nieuwe geluiden en opties. Veel plezier!
+</nl-NL>
+<uk>
+1.1.0: 5 нових світів і 50 нових рівнів (усього 15 світів і 150 рівнів)! Нові режими: На час, Завдання дня і Нескінченний. Відкрий подвійний стрибок, обери камеру, отримуй підказки й роби комбо. 8 нових мелодій, стиль Духовий оркестр, нові звуки й налаштування. Гарної гри!
+</uk>
+<id>
+1.1.0: 5 dunia baru dan 50 level baru (total 15 dunia dan 150 level)! Mode baru: Lawan waktu, Tantangan harian, dan Tanpa akhir. Buka lompat ganda, pilih kamera, dapatkan petunjuk, dan buat kombo. 8 musik baru, gaya Drum band, suara dan opsi baru. Selamat bermain!
+</id>
+<vi>
+1.1.0: 5 thế giới mới và 50 màn chơi mới (tổng cộng 15 thế giới và 150 màn chơi)! Chế độ mới: Đua thời gian, Thử thách mỗi ngày và Vô tận. Mở khóa nhảy đôi, chọn camera, nhận gợi ý và tạo combo. 8 bản nhạc mới, kiểu Ban nhạc kèn, âm thanh và tùy chọn mới. Chơi vui nhé!
+</vi>
+<ja-JP>
+1.1.0：新しい5つのワールドと50ステージがふえて、全部で15ワールド、150ステージに！新モード：タイムアタック、今日のチャレンジ、エンドレス。二段ジャンプ、カメラ選び、ヒント、コンボも登場。新曲8つ、ブラスバンドのBGM、新しい効果音と設定もあります。楽しんでね！
+</ja-JP>
+<ko-KR>
+1.1.0: 새로운 세계 5개와 레벨 50개 추가! 이제 모두 15개 세계, 150개 레벨이에요. 새 모드: 타임 어택, 오늘의 도전, 끝없이. 이단 점프, 카메라 선택, 힌트, 콤보도 있어요. 새 음악 8곡, 브라스 밴드 스타일, 새 효과음과 옵션까지. 즐겁게 놀아요!
+</ko-KR>
+<zh-CN>
+1.1.0：新增5个世界和50个关卡（共15个世界、150个关卡）！新模式：计时挑战、每日挑战和无尽模式。解锁二段跳，选择镜头，获得提示，打出连击。8首新音乐、铜管乐队风格、新音效和新选项。玩得开心！
+</zh-CN>
