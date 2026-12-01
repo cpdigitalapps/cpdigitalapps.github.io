@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Nauka saksofonu
+
+SHORT DESCRIPTION (max 80)
+Lekcje saksofonu od zera, palcowania, tuner i piosenki z zespołem
+
+FULL DESCRIPTION (max 4000)
+Naucz się grać na saksofonie od zera, po kilka minut dziennie. Sax Legend to prawdziwy kurs saksofonu: tabela palcowań dla każdego dźwięku, tuner, znane piosenki do grania z zespołem i nagrywanie, dzięki któremu usłyszysz swoje brzmienie. Działa offline i jest darmowy.
+
+DLA TWOJEGO SAKSOFONU
+Altowy, tenorowy, sopranowy lub barytonowy: wybierz swój przy pierwszym uruchomieniu. Wszystkie saksofony mają te same palcowania, ale prawdziwy dźwięk jest inny, więc tuner i podkłady zawsze pasują do Twojego instrumentu. Aplikacja pokazuje dźwięk zapisany w nutach, który czytasz, i dźwięk rzeczywisty, który wydobywasz.
+
+KURS OD ZERA
+22 krótkie lekcje w 5 częściach, w jasnej kolejności: budowa saksofonu, składanie instrumentu, stroik i ustnik, oddychanie i długie dźwięki, pierwsze dźwięki (H, A, G), lewa ręka, prawa ręka, klapa oktawowa, rytm i metronom oraz pierwsze melodie. Aplikacja słucha Cię przez mikrofon: zagraj dźwięk, a gdy będzie poprawny, zaświeci się na zielono.
+
+PALCOWANIA DLA KAŻDEGO DŹWIĘKU
+Czytelny rysunek klap dla każdego zapisanego dźwięku, od niskiego B do wysokiego Fis, z klapą oktawową, klapami dłoniowymi i alternatywnymi palcowaniami. Dotknij dźwięku, aby zobaczyć, które klapy nacisnąć, i usłyszeć, jak brzmi.
+
+25 PIOSENEK Z ZESPOŁEM
+Znane melodie z domeny publicznej, takie jak Oda do radości, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Dla Elizy i pierwszy blues. Graj na dwa sposoby:
+- Z zespołem: wstęp, perkusja, bas i akordy dostrojone do Twojego saksofonu, w tempie 60%, 80% lub 100%, z opcjonalną melodią prowadzącą. Poprawne dźwięki zapalają się na zielono, a Ty zdobywasz do 3 gwiazdek.
+- Wolno: aplikacja czeka na każdy dźwięk, więc uczysz się piosenki we własnym tempie.
+Pierwszy pakiet jest darmowy, kolejne odblokowują się w miarę postępów w kursie albo od razu po obejrzeniu reklamy.
+
+TUNER I METRONOM
+Tuner pokazuje zarówno dźwięk zapisany, jak i rzeczywisty, więc zawsze wiesz, czy grasz za nisko, za wysoko, czy czysto. Metronom ma wystukiwanie tempa, wybór liczby uderzeń w takcie i mocną jedynkę.
+
+NAGRAJ SIĘ
+Nagrywaj do 60 sekund albo nagraj się podczas grania piosenki z zespołem i posłuchaj swojego brzmienia. Nic nie jest zapisywane ani wysyłane: nagranie zostaje tylko na ekranie.
+
+STWORZONE DLA CIEBIE
+- Nazwy dźwięków, jakie znasz: C D E albo Do Re Mi
+- Dni ćwiczeń z rzędu i postępy w kursie
+- 16 języków
+- Działa offline, bez konta, bez subskrypcji
+
+Wskazówka: w słuchawkach aplikacja lepiej słyszy Twój saksofon, gdy gra zespół.
+
+Sax Legend jest darmowy i utrzymuje się z reklam. Reklamy nigdy nie pojawiają się podczas grania.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Sax Legend: kurs saksofonu z 22 lekcjami, palcowania dla każdego dźwięku, tuner, 25 piosenek z zespołem i gwiazdkami oraz nagrywanie, dzięki któremu usłyszysz swoje brzmienie. Saksofon altowy, tenorowy, sopranowy i barytonowy. Dziękujemy, że uczysz się z Sax Legend!

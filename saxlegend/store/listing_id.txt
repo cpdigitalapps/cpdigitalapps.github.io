@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Belajar Saksofon
+
+SHORT DESCRIPTION (max 80)
+Pelajaran saksofon dari nol, fingering, tuner, dan lagu dengan band pengiring
+
+FULL DESCRIPTION (max 4000)
+Belajar main saksofon dari nol, cukup beberapa menit sehari. Sax Legend adalah kursus saksofon sungguhan dengan tabel fingering untuk setiap nada, tuner, lagu-lagu terkenal untuk dimainkan bersama band pengiring, dan perekam untuk mendengar suaramu. Bisa dipakai offline dan gratis.
+
+SESUAI SAKSOFONMU
+Alto, tenor, soprano, atau bariton: pilih milikmu saat pertama kali membuka aplikasi. Semua saksofon memakai fingering yang sama, tetapi bunyi aslinya berbeda, jadi tuner dan musik pengiring selalu pas untuk alatmu. Aplikasi menampilkan nada tertulis yang kamu baca dan bunyi sebenarnya yang kamu mainkan.
+
+KURSUS DARI NOL
+22 pelajaran singkat dalam 5 unit, dengan urutan yang jelas: bagian-bagian saksofon, cara merakitnya, reed dan mouthpiece, pernapasan dan nada panjang, nada-nada pertamamu (B, A, G), tangan kiri, tangan kanan, tuts oktaf, ritme dan metronom, serta lagu-lagu pertamamu. Aplikasi mendengarkanmu lewat mikrofon: mainkan nadanya, dan warnanya berubah hijau kalau sudah benar.
+
+FINGERING UNTUK SETIAP NADA
+Gambar tuts yang jelas untuk setiap nada tertulis dari Bb rendah sampai F# tinggi, lengkap dengan tuts oktaf, palm key, dan fingering alternatif. Sentuh sebuah nada untuk melihat tuts mana yang ditekan dan mendengar bunyinya.
+
+25 LAGU DENGAN BAND PENGIRING
+Lagu-lagu terkenal bebas hak cipta seperti Ode untuk Kegembiraan, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Für Elise, dan blues pertamamu. Kamu bisa memainkannya dengan dua cara:
+- Bersama band: hitungan awal, drum, bas, dan chord yang disesuaikan dengan saksofonmu, dengan kecepatan 60%, 80%, atau 100%, plus melodi panduan opsional. Nada yang benar berubah hijau dan kamu bisa mendapat hingga 3 bintang.
+- Pelan-pelan: aplikasi menunggu setiap nada, jadi kamu bisa mempelajari lagu sesuai kecepatanmu.
+Paket pertama gratis, paket lainnya terbuka seiring kemajuanmu di kursus, atau langsung dengan menonton iklan.
+
+TUNER DAN METRONOM
+Tuner menampilkan nada tertulis sekaligus bunyi sebenarnya, jadi kamu selalu tahu apakah nadamu terlalu rendah, terlalu tinggi, atau sudah pas. Metronom punya fitur ketuk tempo, jumlah ketukan per birama, dan ketukan pertama yang kuat.
+
+REKAM DIRIMU
+Rekam hingga 60 detik, atau rekam dirimu saat memainkan lagu bersama band, lalu dengarkan suaramu. Tidak ada yang disimpan atau dikirim: rekaman hanya ada di layar.
+
+DIBUAT UNTUKMU
+- Nama nada seperti yang kamu kenal: C D E atau Do Re Mi
+- Hari berturut-turut dan kemajuan kursus
+- 16 bahasa
+- Bisa dipakai offline, tanpa akun, tanpa langganan
+
+Tips: dengan headphone, aplikasi mendengar saksofonmu lebih baik saat band sedang bermain.
+
+Sax Legend gratis dan didukung oleh iklan. Iklan tidak pernah muncul saat kamu sedang bermain.
+
+RELEASE NOTES (max 500)
+Versi pertama Sax Legend: kursus saksofon 22 pelajaran, fingering untuk setiap nada, tuner, 25 lagu dengan band pengiring dan bintang, serta perekam untuk mendengar suaramu. Alto, tenor, soprano, dan bariton. Terima kasih sudah belajar bersama Sax Legend!

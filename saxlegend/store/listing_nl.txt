@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Saxofoon leren
+
+SHORT DESCRIPTION (max 80)
+Saxofoonlessen vanaf nul, grepen, stemapparaat en liedjes met begeleidingsband
+
+FULL DESCRIPTION (max 4000)
+Leer saxofoon spelen vanaf nul, een paar minuten per dag. Sax Legend is een echte saxofoon cursus met een grepentabel voor elke noot, een stemapparaat, bekende liedjes om mee te spelen met een begeleidingsband en een recorder om je eigen geluid terug te horen. De app werkt offline en is gratis.
+
+VOOR JOUW SAXOFOON
+Alt, tenor, sopraan of bariton: kies de jouwe bij de eerste start. Alle saxofoons gebruiken dezelfde grepen, maar de klinkende toon is anders, dus het stemapparaat en de begeleiding kloppen altijd voor jouw instrument. De app toont de geschreven noot die je leest en de klinkende toon die je speelt.
+
+EEN CURSUS VANAF NUL
+22 korte lessen in 5 eenheden, in een duidelijke volgorde: de onderdelen van de saxofoon, het in elkaar zetten, het riet en het mondstuk, ademhaling en lange tonen, je eerste noten (B, A, G), de linkerhand, de rechterhand, de octaafklep, ritme en de metronoom, en je eerste melodieën. De app luistert met de microfoon mee: speel de noot en hij wordt groen als hij goed is.
+
+GREPEN VOOR ELKE NOOT
+Een duidelijke tekening van de kleppen voor elke geschreven noot, van de lage Bes tot de hoge Fis, met de octaafklep, de handpalmkleppen en alternatieve grepen. Tik op een noot om te zien welke kleppen je indrukt en om te horen hoe hij klinkt.
+
+25 LIEDJES MET BEGELEIDINGSBAND
+Bekende melodieën uit het publiek domein, zoals Ode aan de vreugde, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Voor Elise en een eerste blues. Je kunt ze op twee manieren spelen:
+- Met de band: inteller, drums, bas en akkoorden afgestemd op jouw saxofoon, op 60%, 80% of 100% van het tempo, desgewenst met voorbeeldmelodie. De juiste noten worden groen en je krijgt maximaal 3 sterren.
+- Langzaam: de app wacht op elke noot, zodat je het liedje in je eigen tempo leert.
+Het eerste pakket is gratis, de andere gaan open naarmate je verder komt in de cursus, of meteen door een advertentie te bekijken.
+
+EEN STEMAPPARAAT EN EEN METRONOOM
+Het stemapparaat toont zowel de geschreven noot als de klinkende toon, zodat je altijd weet of je te laag, te hoog of zuiver zit. De metronoom heeft tap tempo, slagen per maat en een benadrukte eerste tel.
+
+NEEM JEZELF OP
+Neem tot 60 seconden op, of neem jezelf op terwijl je een liedje met de band speelt, en luister je geluid terug. Er wordt niets opgeslagen of verstuurd: de opname blijft alleen op het scherm.
+
+GEMAAKT VOOR JOU
+- Notennamen zoals je ze kent: C D E of Do Re Mi
+- Dagen op rij en voortgang in de cursus
+- 16 talen
+- Werkt offline, zonder account, zonder abonnement
+
+Tip: met een koptelefoon hoort de app je saxofoon beter terwijl de band speelt.
+
+Sax Legend is gratis en wordt gefinancierd met advertenties. Advertenties verschijnen nooit terwijl je speelt.
+
+RELEASE NOTES (max 500)
+Eerste versie van Sax Legend: een saxofoon cursus met 22 lessen, grepen voor elke noot, een stemapparaat, 25 liedjes met begeleidingsband en sterren, en een recorder om je geluid terug te horen. Alt, tenor, sopraan en bariton. Bedankt dat je leert met Sax Legend!

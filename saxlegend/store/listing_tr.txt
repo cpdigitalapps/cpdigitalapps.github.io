@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Saksafon Öğren
+
+SHORT DESCRIPTION (max 80)
+Sıfırdan saksafon dersleri, parmak düzenleri, akort aleti ve eşlikli şarkılar
+
+FULL DESCRIPTION (max 4000)
+Saksafon çalmayı sıfırdan, günde birkaç dakikayla öğren. Sax Legend, her nota için parmak düzeni tablosu, akort aleti, eşlikle çalabileceğin ünlü şarkılar ve sesini dinleyebileceğin bir kayıt özelliği olan gerçek bir saksafon kursudur. İnternetsiz çalışır ve ücretsizdir.
+
+SAKSAFONUNA GÖRE
+Alto, tenor, soprano ya da bariton: ilk açılışta kendininkini seç. Tüm saksafonlar aynı parmak düzenini kullanır ama gerçek ses değişir; bu yüzden akort aleti ve eşlik parçaları her zaman çalgına uygundur. Uygulama hem notada okuduğun notayı hem de çaldığın gerçek sesi gösterir.
+
+SIFIRDAN BİR KURS
+5 ünitede 22 kısa ders, açık bir sırayla: saksafonun parçaları, çalgıyı birleştirmek, kamış ve ağızlık, nefes ve uzun notalar, ilk notaların (Si, La, Sol), sol el, sağ el, oktav tuşu, ritim ve metronom, ilk melodilerin. Uygulama seni mikrofonla dinler: notayı çal, doğruysa yeşile döner.
+
+HER NOTA İÇİN PARMAK DÜZENİ
+Notada yazılan her nota için, pes Si bemolden tiz Fa diyeze kadar, oktav tuşu, avuç tuşları ve alternatif parmak düzenleriyle birlikte tuşların net bir çizimi. Hangi tuşlara basacağını görmek ve sesini duymak için bir notaya dokun.
+
+EŞLİKLİ 25 ŞARKI
+Neşeye Övgü, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Für Elise ve ilk blues gibi telif hakkı olmayan ünlü melodiler. İki şekilde çalabilirsin:
+- Eşlikle: geri sayım, davul, bas ve saksafonuna göre akortlanmış akorlar; yüzde 60, yüzde 80 ya da yüzde 100 hızda, istersen rehber melodiyle. Doğru notalar yeşile döner ve en fazla 3 yıldız kazanırsın.
+- Yavaşça: uygulama her notayı bekler, böylece şarkıyı kendi hızında öğrenirsin.
+İlk paket ücretsizdir, diğerleri kursta ilerledikçe ya da bir reklam izleyerek hemen açılır.
+
+AKORT ALETİ VE METRONOM
+Akort aleti hem notada yazılan notayı hem de gerçek sesi gösterir; böylece pes mi, tiz mi, akortlu mu olduğunu hep bilirsin. Metronomda tempo tutma, ölçüdeki zaman sayısı ve güçlü ilk zaman var.
+
+KENDİNİ KAYDET
+En fazla 60 saniye kayıt yap ya da bir şarkıyı eşlikle çalarken kendini kaydet ve sesini dinle. Hiçbir şey saklanmaz ya da gönderilmez: kayıt yalnızca ekranda kalır.
+
+SENİN İÇİN
+- Bildiğin nota adları: C D E ya da Do Re Mi
+- Üst üste gün sayısı ve kursta ilerleme
+- 16 dil
+- İnternetsiz çalışır, hesap ve abonelik yok
+
+İpucu: eşlik çalarken kulaklık kullanırsan uygulama saksafonunu daha iyi duyar.
+
+Sax Legend ücretsizdir ve reklamlarla desteklenir. Reklamlar sen çalarken asla çıkmaz.
+
+RELEASE NOTES (max 500)
+Sax Legend'in ilk sürümü: 22 derslik bir saksafon kursu, her nota için parmak düzeni, akort aleti, eşlikli ve yıldızlı 25 şarkı ve sesini dinleyebileceğin bir kayıt özelliği. Alto, tenor, soprano ve bariton. Sax Legend ile öğrendiğin için teşekkürler!

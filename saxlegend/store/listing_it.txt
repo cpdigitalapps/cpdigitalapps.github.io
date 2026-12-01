@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Impara il Sax
+
+SHORT DESCRIPTION (max 80)
+Lezioni di sassofono da zero, diteggiature, accordatore e brani con la base
+
+FULL DESCRIPTION (max 4000)
+Impara a suonare il sassofono da zero, con pochi minuti al giorno. Sax Legend è un vero corso di sassofono con la tabella delle diteggiature di ogni nota, un accordatore, brani famosi da suonare con la base e un registratore per riascoltare il tuo suono. Funziona senza internet ed è gratis.
+
+PER IL TUO SASSOFONO
+Contralto, tenore, soprano o baritono: scegli il tuo al primo avvio. Tutti i sassofoni usano le stesse diteggiature, ma il suono reale cambia, così l'accordatore e le basi sono sempre giusti per il tuo strumento. L'app mostra la nota scritta che leggi e il suono reale che produci.
+
+UN CORSO DA ZERO
+22 lezioni brevi in 5 unità, in un ordine chiaro: le parti del sassofono, il montaggio, l'ancia e il bocchino, la respirazione e le note lunghe, le prime note (Si, La, Sol), la mano sinistra, la mano destra, la chiave d'ottava, il ritmo e il metronomo, e i primi brani. L'app ti ascolta con il microfono: suona la nota e diventa verde quando è giusta.
+
+DITEGGIATURE DI OGNI NOTA
+Un disegno chiaro delle chiavi per ogni nota scritta, dal Sib grave al Fa# acuto, con la chiave d'ottava, le chiavi del palmo e le diteggiature alternative. Tocca una nota per vedere quali chiavi premere e per sentire come suona.
+
+25 BRANI CON LA BASE
+Melodie famose di pubblico dominio come Inno alla gioia, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Per Elisa e un primo blues. Puoi suonarli in due modi:
+- Con la base: conteggio iniziale, batteria, basso e accordi accordati sul tuo sassofono, a velocità 60%, 80% o 100%, con melodia guida facoltativa. Le note giuste diventano verdi e ottieni fino a 3 stelle.
+- Piano piano: l'app aspetta ogni nota, così impari il brano con i tuoi tempi.
+Il primo pacchetto è gratis, gli altri si aprono andando avanti con il corso, oppure subito guardando una pubblicità.
+
+ACCORDATORE E METRONOMO
+L'accordatore mostra sia la nota scritta sia il suono reale, così sai sempre se sei calante, crescente o intonato. Il metronomo ha il tap tempo, i battiti per battuta e il primo battito forte.
+
+REGISTRATI
+Registra fino a 60 secondi, oppure registrati mentre suoni un brano con la base, e riascolta il tuo suono. Non viene salvato né inviato nulla: la registrazione resta solo sullo schermo.
+
+PENSATA PER TE
+- Nomi delle note come li conosci: C D E oppure Do Re Mi
+- Giorni di fila e progressi del corso
+- 16 lingue
+- Funziona senza internet, senza account e senza abbonamento
+
+Consiglio: con le cuffie l'app sente meglio il tuo sassofono mentre suona la base.
+
+Sax Legend è gratis e si sostiene con la pubblicità. Le pubblicità non compaiono mai mentre suoni.
+
+RELEASE NOTES (max 500)
+Prima versione di Sax Legend: un corso di sassofono di 22 lezioni, diteggiature di ogni nota, un accordatore, 25 brani con la base e le stelle, e un registratore per riascoltare il tuo suono. Contralto, tenore, soprano e baritono. Grazie per imparare con Sax Legend!

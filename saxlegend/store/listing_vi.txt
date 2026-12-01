@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Học Saxophone
+
+SHORT DESCRIPTION (max 80)
+Học saxophone từ đầu, cách bấm ngón, máy lên dây và bài hát có ban nhạc đệm
+
+FULL DESCRIPTION (max 4000)
+Học chơi saxophone từ con số 0, chỉ vài phút mỗi ngày. Sax Legend là một khóa học saxophone thực thụ với bảng cách bấm ngón cho mọi nốt, máy lên dây, các bài hát nổi tiếng để chơi cùng ban nhạc đệm và công cụ thu âm để nghe lại tiếng kèn của bạn. Ứng dụng hoạt động ngoại tuyến và miễn phí.
+
+DÀNH CHO CHIẾC KÈN CỦA BẠN
+Alto, tenor, soprano hoặc baritone: hãy chọn loại kèn của bạn ở lần mở đầu tiên. Mọi loại sax đều dùng chung cách bấm ngón nhưng âm thanh thật thì khác nhau, nên máy lên dây và nhạc đệm luôn phù hợp với nhạc cụ của bạn. Ứng dụng hiển thị cả nốt ghi trên bản nhạc mà bạn đọc lẫn âm thanh thật mà bạn chơi ra.
+
+KHÓA HỌC TỪ ĐẦU
+22 bài học ngắn trong 5 chương, theo thứ tự rõ ràng: các bộ phận của kèn, cách lắp kèn, lá kèn và đầu ngậm, hơi thở và nốt kéo dài, những nốt đầu tiên (B, A, G), tay trái, tay phải, phím quãng tám, nhịp điệu và máy gõ nhịp, cùng những giai điệu đầu tiên của bạn. Ứng dụng lắng nghe bạn qua micro: chơi đúng nốt thì màn hình chuyển sang màu xanh.
+
+CÁCH BẤM NGÓN CHO MỌI NỐT
+Hình vẽ các phím thật rõ cho mọi nốt ghi trên bản nhạc, từ Bb trầm đến F# cao, kèm phím quãng tám, các phím bằng lòng bàn tay và những cách bấm thay thế. Chạm vào một nốt để xem cần bấm phím nào và nghe âm thanh của nó.
+
+25 BÀI HÁT CÓ BAN NHẠC ĐỆM
+Các giai điệu nổi tiếng thuộc phạm vi công cộng như Ode to Joy, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Für Elise và bản blues đầu tiên của bạn. Bạn có thể chơi theo hai cách:
+- Cùng ban nhạc: đếm nhịp mở đầu, trống, bass và hợp âm được chỉnh theo kèn của bạn, ở tốc độ 60%, 80% hoặc 100%, có thể bật thêm giai điệu mẫu. Các nốt đúng chuyển sang màu xanh và bạn nhận được tối đa 3 sao.
+- Chậm: ứng dụng chờ từng nốt, để bạn học bài hát theo nhịp độ của riêng mình.
+Gói đầu tiên miễn phí, các gói còn lại mở dần khi bạn tiến bộ trong khóa học, hoặc mở ngay bằng cách xem một quảng cáo.
+
+MÁY LÊN DÂY VÀ MÁY GÕ NHỊP
+Máy lên dây hiển thị cả nốt ghi trên bản nhạc lẫn âm thanh thật, nên bạn luôn biết mình đang thấp, cao hay đúng cao độ. Máy gõ nhịp có chế độ gõ để đặt tempo, số phách mỗi ô nhịp và phách đầu được nhấn mạnh.
+
+TỰ THU ÂM
+Thu âm tối đa 60 giây, hoặc thu âm khi bạn chơi một bài hát cùng ban nhạc, rồi nghe lại âm thanh của mình. Không có gì được lưu hay gửi đi: bản thu chỉ nằm trên màn hình.
+
+DÀNH RIÊNG CHO BẠN
+- Tên nốt theo cách bạn quen dùng: C D E hoặc Đô Rê Mi
+- Số ngày luyện tập liên tiếp và tiến trình khóa học
+- 16 ngôn ngữ
+- Hoạt động ngoại tuyến, không cần tài khoản, không có gói đăng ký
+
+Mẹo: khi dùng tai nghe, ứng dụng sẽ nghe tiếng kèn của bạn rõ hơn lúc ban nhạc đang chơi.
+
+Sax Legend miễn phí và được hỗ trợ bằng quảng cáo. Quảng cáo không bao giờ xuất hiện khi bạn đang chơi.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Sax Legend: khóa học saxophone 22 bài, cách bấm ngón cho mọi nốt, máy lên dây, 25 bài hát có ban nhạc đệm và chấm sao, cùng công cụ thu âm để nghe lại tiếng kèn của bạn. Alto, tenor, soprano và baritone. Cảm ơn bạn đã học cùng Sax Legend!

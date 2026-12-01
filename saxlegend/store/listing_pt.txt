@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Aprenda Saxofone
+
+SHORT DESCRIPTION (max 80)
+Aulas de saxofone do zero, digitações, afinador e músicas com banda de apoio
+
+FULL DESCRIPTION (max 4000)
+Aprenda a tocar saxofone do zero, com poucos minutos por dia. O Sax Legend é um curso de saxofone de verdade, com a tabela de digitações de cada nota, um afinador, músicas famosas para tocar com uma banda de apoio e um gravador para ouvir o seu som. Funciona sem internet e é grátis.
+
+PARA O SEU SAXOFONE
+Alto, tenor, soprano ou barítono: escolha o seu na primeira vez que abrir o app. Todos os saxofones usam as mesmas digitações, mas o som real muda, então o afinador e as bases são sempre certos para o seu instrumento. O app mostra a nota escrita que você lê e o som real que você toca.
+
+UM CURSO DO ZERO
+22 lições curtas em 5 unidades, em uma ordem clara: as partes do saxofone, a montagem, a palheta e a boquilha, a respiração e as notas longas, suas primeiras notas (Si, Lá, Sol), a mão esquerda, a mão direita, a chave de oitava, o ritmo e o metrônomo, e suas primeiras melodias. O app ouve você pelo microfone: toque a nota e ela fica verde quando está certa.
+
+DIGITAÇÕES DE CADA NOTA
+Um desenho claro das chaves para cada nota escrita, do Si♭ grave ao Fá# agudo, com a chave de oitava, as chaves de palma e as digitações alternativas. Toque em uma nota para ver quais chaves pressionar e ouvir como ela soa.
+
+25 MÚSICAS COM BANDA DE APOIO
+Melodias famosas de domínio público, como Ode à Alegria, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Para Elisa e um primeiro blues. Você pode tocá-las de duas formas:
+- Com a banda: contagem inicial, bateria, baixo e acordes afinados para o seu saxofone, em velocidade de 60%, 80% ou 100%, com melodia guia opcional. As notas certas ficam verdes e você ganha até 3 estrelas.
+- Devagar: o app espera cada nota, para você aprender a música no seu ritmo.
+O primeiro pacote é grátis, os outros se abrem conforme você avança no curso, ou na hora, assistindo a um anúncio.
+
+AFINADOR E METRÔNOMO
+O afinador mostra a nota escrita e também o som real, para você saber sempre se está baixo, alto ou afinado. O metrônomo tem tap tempo, tempos por compasso e primeiro tempo forte.
+
+GRAVE-SE
+Grave até 60 segundos, ou grave-se enquanto toca uma música com a banda, e ouça o seu som. Nada é salvo nem enviado: a gravação fica só na tela.
+
+FEITO PARA VOCÊ
+- Nomes das notas como você conhece: C D E ou Dó Ré Mi
+- Dias seguidos e progresso do curso
+- 16 idiomas
+- Funciona sem internet, sem conta e sem assinatura
+
+Dica: com fones de ouvido o app escuta melhor o seu saxofone enquanto a banda toca.
+
+O Sax Legend é grátis e se sustenta com anúncios. Os anúncios nunca aparecem enquanto você toca.
+
+RELEASE NOTES (max 500)
+Primeira versão do Sax Legend: um curso de saxofone com 22 lições, digitações de cada nota, um afinador, 25 músicas com banda de apoio e estrelas, e um gravador para ouvir o seu som. Alto, tenor, soprano e barítono. Obrigado por aprender com o Sax Legend!

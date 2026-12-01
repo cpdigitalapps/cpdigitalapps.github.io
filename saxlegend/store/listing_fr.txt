@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Apprendre le Sax
+
+SHORT DESCRIPTION (max 80)
+Cours de saxophone pour débutants, doigtés, accordeur et morceaux avec groupe
+
+FULL DESCRIPTION (max 4000)
+Apprends à jouer du saxophone à partir de zéro, quelques minutes par jour. Sax Legend est un vrai cours de saxophone avec un tableau de doigtés pour chaque note, un accordeur, des morceaux célèbres à jouer avec un groupe d'accompagnement et un enregistreur pour écouter ton son. Il fonctionne hors ligne et il est gratuit.
+
+POUR TON SAXOPHONE
+Alto, ténor, soprano ou baryton : choisis le tien au premier lancement. Tous les saxophones utilisent les mêmes doigtés, mais le son réel change, donc l'accordeur et les accompagnements sont toujours justes pour ton instrument. L'appli affiche la note écrite que tu lis et le son réel que tu joues.
+
+UN COURS À PARTIR DE ZÉRO
+22 leçons courtes en 5 unités, dans un ordre clair : les parties du saxophone, le montage, l'anche et le bec, la respiration et les notes longues, tes premières notes (Si, La, Sol), la main gauche, la main droite, la clé d'octave, le rythme et le métronome, puis tes premiers petits airs. L'appli t'écoute avec le micro : joue la note et elle devient verte quand elle est juste.
+
+LES DOIGTÉS DE CHAQUE NOTE
+Un dessin clair des clés pour chaque note écrite, du Si bémol grave au Fa dièse aigu, avec la clé d'octave, les clés de paume et les doigtés alternatifs. Touche une note pour voir quelles clés appuyer et pour entendre comment elle sonne.
+
+25 MORCEAUX AVEC UN GROUPE
+Des airs célèbres du domaine public comme Ode à la joie, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Pour Élise et un premier blues. Tu peux les jouer de deux façons :
+- Avec le groupe : décompte, batterie, basse et accords accordés à ton saxophone, à 60 %, 80 % ou 100 % de la vitesse, avec une mélodie guide en option. Les bonnes notes deviennent vertes et tu gagnes jusqu'à 3 étoiles.
+- Lentement : l'appli attend chaque note, pour apprendre le morceau à ton rythme.
+Le premier pack est gratuit, les autres s'ouvrent au fil du cours, ou tout de suite en regardant une pub.
+
+UN ACCORDEUR ET UN MÉTRONOME
+L'accordeur affiche la note écrite et le son réel : tu sais toujours si tu es trop bas, trop haut ou juste. Le métronome propose le tap tempo, le nombre de temps par mesure et un premier temps accentué.
+
+ENREGISTRE-TOI
+Enregistre jusqu'à 60 secondes, ou enregistre-toi pendant que tu joues un morceau avec le groupe, puis réécoute ton son. Rien n'est sauvegardé ni envoyé : l'enregistrement reste seulement à l'écran.
+
+FAIT POUR TOI
+- Les noms de notes que tu connais : C D E ou Do Ré Mi
+- Jours d'affilée et progression du cours
+- 16 langues
+- Fonctionne hors ligne, sans compte, sans abonnement
+
+Conseil : avec un casque, l'appli entend mieux ton saxophone pendant que le groupe joue.
+
+Sax Legend est gratuit et financé par la publicité. Aucune pub n'apparaît pendant que tu joues.
+
+RELEASE NOTES (max 500)
+Première version de Sax Legend : un cours de saxophone de 22 leçons, les doigtés de chaque note, un accordeur, 25 morceaux avec groupe d'accompagnement et étoiles, et un enregistreur pour écouter ton son. Alto, ténor, soprano et baryton. Merci d'apprendre avec Sax Legend !

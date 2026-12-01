@@ -1,0 +1,42 @@
+TITLE (max 30)
+Sax Legend: Saxofon lernen
+
+SHORT DESCRIPTION (max 80)
+Saxofon lernen von null: Lektionen, Griffe, Stimmgerät und Songs mit Band
+
+FULL DESCRIPTION (max 4000)
+Lerne Saxofon von null an, ein paar Minuten am Tag. Sax Legend ist ein echter Saxofonkurs mit einer Grifftabelle für jeden Ton, einem Stimmgerät, bekannten Liedern zum Mitspielen mit Begleitband und einem Rekorder, mit dem du deinen Klang anhörst. Die App funktioniert offline und ist kostenlos.
+
+FÜR DEIN SAXOFON
+Alt, Tenor, Sopran oder Bariton: Wähle deins beim ersten Start. Alle Saxofone haben dieselben Griffe, aber der klingende Ton ist anders. Darum stimmen Stimmgerät und Begleitung immer für dein Instrument. Die App zeigt dir den geschriebenen Ton, den du liest, und den klingenden Ton, den du spielst.
+
+EIN KURS VON NULL
+22 kurze Lektionen in 5 Einheiten, in klarer Reihenfolge: die Teile des Saxofons, der Zusammenbau, das Blatt und das Mundstück, Atmung und Haltetöne, deine ersten Töne (H, A, G), die linke Hand, die rechte Hand, die Oktavklappe, Rhythmus und Metronom und deine ersten Melodien. Die App hört dir mit dem Mikrofon zu: Spiel den Ton, und er wird grün, wenn er stimmt.
+
+GRIFFE FÜR JEDEN TON
+Eine klare Zeichnung der Klappen für jeden geschriebenen Ton vom tiefen B bis zum hohen Fis, mit Oktavklappe, Handklappen und alternativen Griffen. Tippe auf einen Ton, um zu sehen, welche Klappen du drückst, und um zu hören, wie er klingt.
+
+25 SONGS MIT BEGLEITBAND
+Bekannte gemeinfreie Melodien wie Freude schöner Götterfunken, When the Saints Go Marching In, Amazing Grace, Jingle Bells, Greensleeves, Für Elise und ein erster Blues. Du kannst sie auf zwei Arten spielen:
+- Mit der Band: Einzähler, Schlagzeug, Bass und Akkorde, abgestimmt auf dein Saxofon, mit 60 %, 80 % oder 100 % Tempo, auf Wunsch mit Führungsmelodie. Die richtigen Töne werden grün, und du bekommst bis zu 3 Sterne.
+- Langsam: Die App wartet auf jeden Ton, damit du das Lied in deinem Tempo lernst.
+Das erste Paket ist kostenlos, die anderen öffnen sich mit dem Fortschritt im Kurs oder sofort mit einer Werbung.
+
+STIMMGERÄT UND METRONOM
+Das Stimmgerät zeigt den geschriebenen und den klingenden Ton, du weißt also immer, ob du zu tief, zu hoch oder richtig liegst. Das Metronom hat Tap-Tempo, Schläge pro Takt und einen betonten ersten Schlag.
+
+NIMM DICH AUF
+Nimm bis zu 60 Sekunden auf oder nimm dich auf, während du einen Song mit der Band spielst, und hör dir deinen Klang an. Nichts wird gespeichert oder gesendet: Die Aufnahme bleibt nur auf dem Bildschirm.
+
+FÜR DICH GEMACHT
+- Notennamen, wie du sie kennst: C D E oder Do Re Mi
+- Tage in Folge und Fortschritt im Kurs
+- 16 Sprachen
+- Funktioniert offline, ohne Konto, ohne Abo
+
+Tipp: Mit Kopfhörern hört die App dein Saxofon besser, während die Band spielt.
+
+Sax Legend ist kostenlos und wird durch Werbung finanziert. Werbung erscheint nie, während du spielst.
+
+RELEASE NOTES (max 500)
+Erste Version von Sax Legend: ein Saxofonkurs mit 22 Lektionen, Griffe für jeden Ton, ein Stimmgerät, 25 Songs mit Begleitband und Sternen und ein Rekorder, um deinen Klang anzuhören. Alt, Tenor, Sopran und Bariton. Danke, dass du mit Sax Legend lernst!
