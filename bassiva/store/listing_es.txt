@@ -1,0 +1,52 @@
+TITLE (max 30)
+Bassiva: Aprende Bajo
+
+SHORT DESCRIPTION (max 80)
+Lecciones de bajo desde cero, 4 y 5 cuerdas, afinador, grooves y tablaturas
+
+FULL DESCRIPTION (max 4000)
+Aprende a tocar el bajo desde cero, diez minutos al día. Bassiva es un curso de bajo completo con tablaturas de colores, un afinador, grooves para tocar con una banda y un bajo que puedes tocar en la pantalla. Cada cuerda tiene su propio color en toda la app: ves enseguida dónde poner los dedos. Funciona sin conexión y es gratis.
+
+UN CURSO DESDE CERO
+48 lecciones cortas en 9 unidades: cómo sujetar el bajo, afinarlo, el índice y el medio, las notas en el mástil, el ritmo, parar el sonido, construir líneas de bajo, las primeras canciones, los estilos, las escalas, el walking bass, el funk y el slap. Cada lección tiene dibujos claros, ejercicios y, a menudo, una pequeña pregunta.
+
+4 CUERDAS O 5 CUERDAS
+Dile a la app qué bajo tienes. Para el bajo de 5 cuerdas hay una unidad entera: el Si grave, cómo mantener en silencio las otras cuerdas, la misma nota en otro sitio, escalas en cinco cuerdas y grooves escritos para las notas graves.
+
+34 GROOVES CON LA BANDA
+Líneas de bajo originales en 12 estilos: rock, pop, blues, country, reggae, disco, soul, funk, latino, jazz, slap y metal. La batería, el teclado y el bajo suenan juntos, y puedes apagar cada uno. Empieza despacio, deja que la app acelere sola y llega al tempo original para ganar la estrella.
+
+TABLATURA DE COLORES Y MÁSTIL
+Cada nota es una cápsula de color: el color es la cuerda, el número es el traste y la longitud es lo que dura. Debajo de la tablatura, el mástil muestra dónde poner los dedos mientras suena la música.
+
+10 CANCIONES
+Melodías de dominio público arregladas para bajo, con melodía y banda. Apaga el bajo y tócalo tú.
+
+AFINADOR DE BAJO Y METRÓNOMO
+Un afinador preciso que también oye el Si grave, con afinaciones para 4, 5 y 6 cuerdas, como estándar, drop D y medio tono abajo. El metrónomo tiene marcador de tempo y primer pulso fuerte.
+
+EJERCICIOS Y JUEGOS
+- Mano que pulsa, mano del mástil y slap
+- 7 escalas y los arpegios de cada acorde
+- Un juego para aprender las notas en el mástil
+- Entrenamiento del oído con intervalos
+
+BAJO TÁCTIL
+¿No tienes el bajo a mano? Toca en la pantalla: desliza para cambiar de nota, pon la batería e inventa una línea.
+
+MISIONES Y COLORES
+Tres pequeñas misiones cada día, dos más grandes cada semana, niveles y monedas. Elige entre aspectos coloridos y aspectos serios, y decide los colores de las cuerdas.
+
+HECHA PARA TI
+- Los nombres de las notas como los conoces: C D E o Do Re Mi
+- Modo zurdo
+- Un recordatorio diario, si quieres
+- 12 idiomas
+- Funciona sin conexión, sin cuenta y sin suscripción
+
+Consejo: usa auriculares o un altavoz, porque los altavoces pequeños de los teléfonos apenas reproducen las notas graves.
+
+Bassiva es gratis gracias a los anuncios. Los anuncios nunca aparecen mientras tocas.
+
+RELEASE NOTES (max 500)
+Primera versión de Bassiva: un curso de bajo de 48 lecciones para 4 y 5 cuerdas, tablaturas de colores, 34 grooves en 12 estilos con banda, 10 canciones, un afinador, un metrónomo, escalas, juegos y un bajo para tocar en la pantalla. ¡Gracias por aprender con Bassiva!

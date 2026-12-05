@@ -1,0 +1,52 @@
+TITLE (max 30)
+Bassiva: Apprendre la Basse
+
+SHORT DESCRIPTION (max 80)
+Cours de basse gratuit, 4 et 5 cordes, accordeur, grooves et tablatures
+
+FULL DESCRIPTION (max 4000)
+Apprends à jouer de la basse à partir de zéro, dix minutes par jour. Bassiva est un cours de basse complet avec des tablatures en couleurs, un accordeur, des grooves à jouer avec un groupe et une basse que tu peux jouer sur l'écran. Chaque corde a sa propre couleur dans toute l'appli : tu vois tout de suite où poser les doigts. Elle fonctionne hors ligne et elle est gratuite.
+
+UN COURS À PARTIR DE ZÉRO
+48 leçons courtes en 9 unités : comment tenir la basse, l'accordage, l'index et le majeur, les notes sur le manche, le rythme, arrêter le son, construire des lignes de basse, les premières chansons, les styles, les gammes, le walking bass, le funk et le slap. Chaque leçon propose des dessins clairs, des exercices et souvent une petite question.
+
+4 CORDES OU 5 CORDES
+Dis à l'appli quelle basse tu as. Pour la basse à 5 cordes, il y a toute une unité : le Si grave, comment garder les autres cordes muettes, la même note à un autre endroit, les gammes sur cinq cordes et des grooves écrits pour les notes graves.
+
+34 GROOVES AVEC LE GROUPE
+Des lignes de basse originales dans 12 styles : rock, pop, blues, country, reggae, disco, soul, funk, latin, jazz, slap et metal. La batterie, le clavier et la basse jouent ensemble, et tu peux couper chacun d'eux. Commence lentement, laisse l'appli accélérer toute seule et atteins le tempo d'origine pour gagner l'étoile.
+
+TABLATURE EN COULEURS ET MANCHE
+Chaque note est une pastille colorée : la couleur est la corde, le numéro est la case, la longueur est la durée. Sous la tablature, le manche montre où poser les doigts pendant que la musique joue.
+
+10 CHANSONS
+Des airs du domaine public arrangés pour la basse, avec mélodie et groupe. Coupe la basse et joue-la toi-même.
+
+ACCORDEUR DE BASSE ET MÉTRONOME
+Un accordeur précis qui entend aussi le Si grave, avec des accordages pour 4, 5 et 6 cordes comme standard, drop D et un demi-ton plus bas. Le métronome a un tap tempo et un premier temps fort.
+
+EXERCICES ET JEUX
+- Main qui pince, main du manche et slap
+- 7 gammes et les arpèges de chaque accord
+- Un jeu pour apprendre les notes sur le manche
+- Entraînement de l'oreille avec les intervalles
+
+BASSE TACTILE
+Pas de basse sous la main ? Joue sur l'écran : glisse pour changer de note, lance la batterie et invente une ligne.
+
+MISSIONS ET COULEURS
+Trois petites missions chaque jour, deux plus grandes chaque semaine, des niveaux et des pièces. Choisis entre des looks colorés et des looks sérieux, et décide des couleurs des cordes.
+
+CONÇU POUR TOI
+- Les noms des notes comme tu les connais : C D E ou Do Ré Mi
+- Mode gaucher
+- Un rappel quotidien, si tu veux
+- 12 langues
+- Fonctionne hors ligne, sans compte, sans abonnement
+
+Astuce : utilise un casque ou une enceinte, car les petits haut-parleurs des téléphones reproduisent à peine les notes graves.
+
+Bassiva est gratuite et financée par la publicité. Les pubs n'apparaissent jamais pendant que tu joues.
+
+RELEASE NOTES (max 500)
+Première version de Bassiva : un cours de basse de 48 leçons pour 4 et 5 cordes, des tablatures en couleurs, 34 grooves dans 12 styles avec un groupe, 10 chansons, un accordeur, un métronome, des gammes, des jeux et une basse à jouer sur l'écran. Merci d'apprendre avec Bassiva !

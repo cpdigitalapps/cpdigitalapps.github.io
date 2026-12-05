@@ -1,0 +1,52 @@
+TITLE (max 30)
+Bassiva: Nauka gry na basie
+
+SHORT DESCRIPTION (max 80)
+Lekcje basu od zera, 4 i 5 strun, stroik, groove’y z zespołem, tabulatury
+
+FULL DESCRIPTION (max 4000)
+Naucz się grać na gitarze basowej od zera, dziesięć minut dziennie. Bassiva to kompletny kurs basu z kolorowymi tabulaturami, stroikiem, groove’ami do grania z zespołem i basem, na którym zagrasz na ekranie. Każda struna ma swój kolor w całej aplikacji: od razu widzisz, gdzie położyć palce. Działa offline i jest darmowa.
+
+KURS OD ZERA
+48 krótkich lekcji w 9 częściach: jak trzymać bas, strojenie, palec wskazujący i środkowy, dźwięki na gryfie, rytm, zatrzymywanie dźwięku, budowanie linii basowych, pierwsze piosenki, style, skale, walking bass, funk i slap. Każda lekcja ma czytelne rysunki, ćwiczenia i często małe pytanie.
+
+4 STRUNY LUB 5 STRUN
+Powiedz aplikacji, jaki masz bas. Dla basu 5-strunowego jest cała część: niskie H, jak wyciszać pozostałe struny, ten sam dźwięk w innym miejscu, skale na pięciu strunach i groove’y napisane na niskie dźwięki.
+
+34 GROOVE’Y Z ZESPOŁEM
+Oryginalne linie basowe w 12 stylach: rock, pop, blues, country, reggae, disco, soul, funk, latin, jazz, slap i metal. Perkusja, klawisze i bas grają razem, a każdy z nich możesz wyłączyć. Zacznij wolno, pozwól aplikacji przyspieszać samej i osiągnij oryginalne tempo, aby zdobyć gwiazdkę.
+
+KOLOROWE TABULATURY I GRYF
+Każdy dźwięk to kolorowa pastylka: kolor to struna, liczba to próg, długość to czas brzmienia. Pod tabulaturą gryf pokazuje, gdzie położyć palce, gdy gra muzyka.
+
+10 PIOSENEK
+Melodie z domeny publicznej zaaranżowane na bas, z melodią i zespołem. Wyłącz bas i zagraj go sam.
+
+STROIK DO BASU I METRONOM
+Dokładny stroik, który słyszy także niskie H, ze strojami na 4, 5 i 6 strun, takimi jak standardowy, drop D i pół tonu niżej. Metronom ma wystukiwanie tempa i mocną jedynkę.
+
+ĆWICZENIA I GRY
+- Ręka szarpiąca, ręka na gryfie i slap
+- 7 skal i arpeggia każdego akordu
+- Gra do nauki dźwięków na gryfie
+- Trening słuchu z interwałami
+
+BAS DOTYKOWY
+Nie masz basu pod ręką? Graj na ekranie: przesuwaj palec, by zmieniać dźwięk, włącz perkusję i wymyśl linię.
+
+MISJE I KOLORY
+Trzy małe misje każdego dnia, dwie większe co tydzień, poziomy i monety. Wybieraj między kolorowymi i poważnymi stylami i ustal kolory strun.
+
+ZROBIONE DLA CIEBIE
+- Nazwy dźwięków takie, jakie znasz: C D E, Do Re Mi albo system niemiecki z H
+- Tryb dla leworęcznych
+- Codzienne przypomnienie, jeśli chcesz
+- 12 języków
+- Działa offline, bez konta i bez subskrypcji
+
+Wskazówka: używaj słuchawek lub głośnika, bo małe głośniki telefonów prawie nie odtwarzają niskich dźwięków.
+
+Bassiva jest darmowa i utrzymuje się z reklam. Reklamy nigdy nie pojawiają się podczas gry.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Bassiva: kurs basu z 48 lekcjami na 4 i 5 strun, kolorowe tabulatury, 34 groove’y w 12 stylach z zespołem, 10 piosenek, stroik, metronom, skale, gry i bas do grania na ekranie. Dziękujemy, że uczysz się z Bassiva!
