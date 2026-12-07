@@ -2,7 +2,7 @@ TITLE:
 Isolotto: Floating Islands
 
 SHORT:
-Gather, build bridges and unlock new islands in the sky. Light, offline, no lives.
+Gather, build bridges and open new islands in the sky. Light, offline, no lives.
 
 FULL:
 Above a sea of clouds, hundreds of islands are waiting for you. Chop trees, break rocks and crystals, fill your backpack and build bridges to new islands.

@@ -2,7 +2,7 @@ TITLE:
 Isolotto: Isole Fluttuanti
 
 SHORT:
-Raccogli, costruisci ponti e apri nuove isole nel cielo. Leggero, offline, senza vite.
+Raccogli, costruisci ponti, apri isole nel cielo. Leggero, offline, senza vite.
 
 FULL:
 Sopra il mare di nuvole ti aspettano centinaia di isole da scoprire. Taglia alberi, spacca rocce e cristalli, riempi lo zaino e costruisci ponti verso nuove isole.
