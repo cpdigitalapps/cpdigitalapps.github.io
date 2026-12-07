@@ -1,0 +1,1 @@
+First version of Isolotto: gather, build bridges and explore 146 floating islands in 10 worlds, with helpers, pets, daily missions and 3 extra game modes.

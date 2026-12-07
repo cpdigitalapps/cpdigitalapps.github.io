@@ -1,0 +1,1 @@
+Première version d'Isolotto : récolte, construis des ponts et explore 146 îles flottantes dans 10 mondes, avec assistants, animaux de compagnie, missions quotidiennes et 3 modes de jeu en plus.
