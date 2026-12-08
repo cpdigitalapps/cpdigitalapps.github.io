@@ -1,0 +1,48 @@
+<en-US>
+First release of Vintage Ride: retro arcade racing on coast roads, 75 places, 25 endings, 35 cars, drifts, many game modes and 16 languages.
+</en-US>
+<it-IT>
+Prima versione di Vintage Ride: corse arcade retro sulle strade della costa, 75 luoghi, 25 finali, 35 auto, derapate, tante modalità e 16 lingue.
+</it-IT>
+<es-ES>
+Primera versión de Vintage Ride: carreras arcade retro por carreteras de costa, 75 lugares, 25 finales, 35 coches, derrapes, muchos modos y 16 idiomas.
+</es-ES>
+<fr-FR>
+Première version de Vintage Ride : courses arcade rétro sur les routes côtières, 75 lieux, 25 fins, 35 voitures, dérapages, de nombreux modes et 16 langues.
+</fr-FR>
+<de-DE>
+Erste Version von Vintage Ride: Retro-Arcade-Rennen auf Küstenstraßen, 75 Orte, 25 Enden, 35 Autos, Drifts, viele Spielmodi und 16 Sprachen.
+</de-DE>
+<pt-BR>
+Primeira versão de Vintage Ride: corridas arcade retrô em estradas litorâneas, 75 lugares, 25 finais, 35 carros, drifts, muitos modos e 16 idiomas.
+</pt-BR>
+<ru-RU>
+Первая версия Vintage Ride: ретро-аркадные гонки по прибрежным дорогам, 75 мест, 25 концовок, 35 машин, дрифт, много режимов и 16 языков.
+</ru-RU>
+<tr-TR>
+Vintage Ride'ın ilk sürümü: sahil yollarında retro arcade yarışlar, 75 yer, 25 son, 35 araba, drift, birçok mod ve 16 dil.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Vintage Ride: retro wyścigi arcade po nadmorskich drogach, 75 miejsc, 25 zakończeń, 35 aut, drifty, wiele trybów i 16 języków.
+</pl-PL>
+<nl-NL>
+Eerste versie van Vintage Ride: retro arcaderaces op kustwegen, 75 plekken, 25 eindes, 35 auto's, drifts, veel spelmodi en 16 talen.
+</nl-NL>
+<uk>
+Перша версія Vintage Ride: ретро-аркадні перегони прибережними дорогами, 75 місць, 25 фіналів, 35 авто, дрифт, багато режимів і 16 мов.
+</uk>
+<id>
+Versi pertama Vintage Ride: balapan arcade retro di jalan pantai, 75 tempat, 25 akhir cerita, 35 mobil, drift, banyak mode dan 16 bahasa.
+</id>
+<vi>
+Phiên bản đầu tiên của Vintage Ride: đua xe arcade cổ điển trên đường ven biển, 75 địa điểm, 25 kết thúc, 35 xe, drift, nhiều chế độ và 16 ngôn ngữ.
+</vi>
+<ja-JP>
+Vintage Ride 最初のバージョン：海岸道路を走るレトロなアーケードレース。75の場所、25のエンディング、35台の車、ドリフト、多彩なモード、16言語。
+</ja-JP>
+<ko-KR>
+Vintage Ride 첫 버전: 해안 도로를 달리는 레트로 아케이드 레이싱, 75개 장소, 25개 엔딩, 35대의 차, 드리프트, 다양한 모드와 16개 언어.
+</ko-KR>
+<zh-CN>
+Vintage Ride 首个版本：在海岸公路上进行复古街机赛车，75 个地点、25 种结局、35 辆车、漂移、多种模式和 16 种语言。
+</zh-CN>
