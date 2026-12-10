@@ -1,0 +1,48 @@
+<en-US>
+Welcome to Fattorella! Grow crops, raise animals and build your farm village. A story of 36 chapters in 6 lands, 3 game modes (Story, Free build, Time challenge), offline and with no energy limits.
+</en-US>
+<it-IT>
+Benvenuto a Fattorella! Coltiva, alleva animali e costruisci il tuo villaggio. Una storia di 36 capitoli in 6 terre, 3 modalita' (Storia, Costruzione libera, Sfida a tempo), offline e senza limiti di energia.
+</it-IT>
+<es-ES>
+¡Bienvenido a Fattorella! Cultiva, cría animales y construye tu aldea. Una historia de 36 capítulos en 6 tierras, 3 modos (Historia, Construcción libre, Contrarreloj), sin conexión y sin límites de energía.
+</es-ES>
+<fr-FR>
+Bienvenue à Fattorella ! Cultive, élève des animaux et bâtis ton village. Une histoire de 36 chapitres dans 6 terres, 3 modes (Histoire, Construction libre, Défi chronométré), hors ligne et sans limite d'énergie.
+</fr-FR>
+<de-DE>
+Willkommen in Fattorella! Ernte, züchte Tiere und baue dein Dorf. Eine Geschichte mit 36 Kapiteln in 6 Ländern, 3 Spielarten (Story, Freies Bauen, Zeitchallenge), offline und ohne Energiegrenzen.
+</de-DE>
+<pt-BR>
+Bem-vindo a Fattorella! Plante, crie animais e construa sua vila. Uma história de 36 capítulos em 6 terras, 3 modos (História, Construção livre, Desafio contra o tempo), offline e sem limite de energia.
+</pt-BR>
+<ru-RU>
+Добро пожаловать в Fattorella! Выращивай урожай, разводи животных и строй деревню. История из 36 глав в 6 краях, 3 режима (История, Свободное строительство, Испытание на время), без интернета и без энергии.
+</ru-RU>
+<tr-TR>
+Fattorella'ya hoş geldin! Ekin ek, hayvan besle ve köyünü kur. 6 diyarda 36 bölümlük bir hikâye, 3 mod (Hikâye, Serbest inşa, Zamana karşı), internetsiz ve enerji sınırı yok.
+</tr-TR>
+<pl-PL>
+Witaj w Fattorelli! Uprawiaj, hoduj zwierzęta i buduj wioskę. Historia w 36 rozdziałach w 6 krainach, 3 tryby (Fabuła, Wolne budowanie, Wyzwanie na czas), offline i bez limitu energii.
+</pl-PL>
+<nl-NL>
+Welkom in Fattorella! Kweek gewassen, houd dieren en bouw je dorp. Een verhaal van 36 hoofdstukken in 6 landen, 3 spelmodi (Verhaal, Vrij bouwen, Tijdrace), offline en zonder energielimiet.
+</nl-NL>
+<uk>
+Ласкаво просимо до Fattorella! Вирощуй урожай, розводь тварин і будуй село. Історія з 36 розділів у 6 краях, 3 режими (Історія, Вільне будівництво, Випробування на час), без інтернету й без енергії.
+</uk>
+<id>
+Selamat datang di Fattorella! Tanam, pelihara hewan, dan bangun desamu. Kisah 36 bab di 6 negeri, 3 mode (Cerita, Bangun bebas, Tantangan waktu), offline dan tanpa batas energi.
+</id>
+<vi>
+Chào mừng đến với Fattorella! Trồng trọt, nuôi thú và xây ngôi làng của bạn. Câu chuyện 36 chương ở 6 vùng đất, 3 chế độ (Cốt truyện, Xây tự do, Thử thách thời gian), chơi offline, không giới hạn năng lượng.
+</vi>
+<ja-JP>
+Fattorella へようこそ！作物を育て、動物を飼い、村を作ろう。6つの土地で36章の物語、3つのモード（ストーリー、自由建設、タイムチャレンジ）。オフラインでスタミナなし。
+</ja-JP>
+<ko-KR>
+Fattorella에 오신 것을 환영해요! 작물을 키우고 동물을 돌보며 마을을 지어요. 6개의 땅에서 36장의 이야기, 3가지 모드(스토리, 자유 건설, 타임 챌린지), 오프라인, 에너지 제한 없음.
+</ko-KR>
+<zh-CN>
+欢迎来到 Fattorella！种植作物、饲养动物、建造你的小镇。6 片土地上的 36 章故事，3 种模式（剧情、自由建造、限时挑战），离线可玩，没有体力限制。
+</zh-CN>
