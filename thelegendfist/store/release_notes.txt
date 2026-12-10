@@ -1,0 +1,48 @@
+<en-US>
+First release of The Legend Fist: 3D one on one martial arts fights. 12 fighters with their own story, real combos, tournament, 60 level path, endless tower, survival, daily challenge and 2 players on the same phone.
+</en-US>
+<it-IT>
+Prima versione di The Legend Fist: combattimenti di arti marziali 3D uno contro uno. 12 lottatori con la loro storia, combo vere, torneo, percorso di 60 livelli, torre infinita, sopravvivenza, sfida del giorno e 2 giocatori sullo stesso telefono.
+</it-IT>
+<es-ES>
+Primera versión de The Legend Fist: combates de artes marciales 3D uno contra uno. 12 luchadores con su propia historia, combos reales, torneo, camino de 60 niveles, torre infinita, supervivencia, desafío diario y 2 jugadores en el mismo teléfono.
+</es-ES>
+<fr-FR>
+Première version de The Legend Fist : combats d'arts martiaux 3D en un contre un. 12 combattants avec leur histoire, vrais combos, tournoi, parcours de 60 niveaux, tour infinie, survie, défi du jour et 2 joueurs sur le même téléphone.
+</fr-FR>
+<de-DE>
+Erste Version von The Legend Fist: Kampfkunst-Duelle in 3D, eins gegen eins. 12 Kämpfer mit eigener Geschichte, echte Kombos, Turnier, Pfad mit 60 Levels, endloser Turm, Überleben, Tagesherausforderung und 2 Spieler auf einem Handy.
+</de-DE>
+<pt-BR>
+Primeira versão de The Legend Fist: lutas de artes marciais 3D um contra um. 12 lutadores com sua própria história, combos reais, torneio, trilha de 60 níveis, torre infinita, sobrevivência, desafio diário e 2 jogadores no mesmo celular.
+</pt-BR>
+<ru-RU>
+Первая версия The Legend Fist: 3D-поединки по боевым искусствам один на один. 12 бойцов со своей историей, настоящие комбо, турнир, путь из 60 уровней, бесконечная башня, выживание, ежедневное испытание и 2 игрока на одном телефоне.
+</ru-RU>
+<tr-TR>
+The Legend Fist'in ilk sürümü: birebir 3D dövüş sanatları maçları. Kendi hikayesi olan 12 dövüşçü, gerçek kombolar, turnuva, 60 seviyelik yol, sonsuz kule, hayatta kalma, günlük meydan okuma ve aynı telefonda 2 oyuncu.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja The Legend Fist: pojedynki sztuk walki 3D jeden na jednego. 12 wojowników z własną historią, prawdziwe kombosy, turniej, ścieżka 60 poziomów, nieskończona wieża, przetrwanie, wyzwanie dnia i 2 graczy na jednym telefonie.
+</pl-PL>
+<nl-NL>
+Eerste versie van The Legend Fist: 3D vechtsportgevechten één tegen één. 12 vechters met hun eigen verhaal, echte combo's, toernooi, pad van 60 levels, eindeloze toren, overleven, dagelijkse uitdaging en 2 spelers op één telefoon.
+</nl-NL>
+<uk>
+Перша версія The Legend Fist: 3D-поєдинки з бойових мистецтв один на один. 12 бійців із власною історією, справжні комбо, турнір, шлях із 60 рівнів, нескінченна вежа, виживання, щоденне випробування і 2 гравці на одному телефоні.
+</uk>
+<id>
+Versi pertama The Legend Fist: pertarungan bela diri 3D satu lawan satu. 12 petarung dengan kisah masing-masing, kombo nyata, turnamen, jalur 60 level, menara tanpa akhir, bertahan hidup, tantangan harian, dan 2 pemain di satu ponsel.
+</id>
+<vi>
+Phiên bản đầu tiên của The Legend Fist: đấu võ thuật 3D một chọi một. 12 võ sĩ với câu chuyện riêng, combo thật, giải đấu, hành trình 60 màn, tháp vô tận, sinh tồn, thử thách hằng ngày và 2 người chơi trên cùng một điện thoại.
+</vi>
+<ja-JP>
+The Legend Fist 最初のバージョン：3Dの1対1格闘技バトル。物語を持つ12人の格闘家、本格コンボ、トーナメント、60レベルの道、無限の塔、サバイバル、デイリーチャレンジ、1台で2人対戦。
+</ja-JP>
+<ko-KR>
+The Legend Fist 첫 버전: 3D 일대일 무술 대전. 각자의 이야기를 가진 12명의 파이터, 진짜 콤보, 토너먼트, 60레벨 여정, 무한의 탑, 서바이벌, 일일 도전, 한 휴대폰으로 2인 대전.
+</ko-KR>
+<zh-CN>
+The Legend Fist 首个版本：3D 一对一武术对决。12 位各有故事的格斗家，真实连招，锦标赛，60 关之路，无尽之塔，生存模式，每日挑战，同一手机双人对战。
+</zh-CN>
