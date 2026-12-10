@@ -1,0 +1,48 @@
+<en-US>
+First release of Moreau's Isle! Survive on a mysterious pixel island: gather, craft, build your camp, light glowing signs and find a way out.
+</en-US>
+<it-IT>
+Prima versione di Moreau's Isle! Sopravvivi su un'isola misteriosa in pixel art: raccogli, crea, costruisci il campo, accendi i cartelli luminosi e trova una via d'uscita.
+</it-IT>
+<es-ES>
+¡Primera versión de Moreau's Isle! Sobrevive en una misteriosa isla pixelada: recolecta, fabrica, construye tu campamento, enciende carteles luminosos y encuentra una salida.
+</es-ES>
+<fr-FR>
+Première version de Moreau's Isle ! Survivez sur une île mystérieuse en pixel art : récoltez, fabriquez, bâtissez votre camp, allumez des panneaux lumineux et trouvez une issue.
+</fr-FR>
+<de-DE>
+Erste Version von Moreau's Isle! Überlebe auf einer geheimnisvollen Pixel-Insel: sammeln, herstellen, Lager bauen, leuchtende Schilder aufstellen und einen Ausweg finden.
+</de-DE>
+<pt-BR>
+Primeira versão de Moreau's Isle! Sobreviva em uma ilha misteriosa em pixel art: colete, crie, construa seu acampamento, acenda placas luminosas e encontre uma saída.
+</pt-BR>
+<ru-RU>
+Первая версия Moreau's Isle! Выживайте на таинственном пиксельном острове: собирайте, создавайте, стройте лагерь, ставьте светящиеся знаки и ищите выход.
+</ru-RU>
+<tr-TR>
+Moreau's Isle'ın ilk sürümü! Gizemli piksel bir adada hayatta kal: topla, üret, kampını kur, ışıklı tabelalar yak ve bir çıkış yolu bul.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Moreau's Isle! Przetrwaj na tajemniczej pikselowej wyspie: zbieraj, twórz, buduj obóz, zapalaj świecące znaki i znajdź drogę ucieczki.
+</pl-PL>
+<nl-NL>
+Eerste versie van Moreau's Isle! Overleef op een mysterieus pixeleiland: verzamel, maak, bouw je kamp, plaats lichtgevende borden en vind een uitweg.
+</nl-NL>
+<uk>
+Перша версія Moreau's Isle! Виживайте на таємничому піксельному острові: збирайте, створюйте, будуйте табір, ставте світні знаки та шукайте вихід.
+</uk>
+<id>
+Rilis pertama Moreau's Isle! Bertahan hidup di pulau piksel misterius: kumpulkan, buat, bangun kemah, nyalakan papan bercahaya, dan temukan jalan keluar.
+</id>
+<vi>
+Phiên bản đầu tiên của Moreau's Isle! Sinh tồn trên hòn đảo pixel bí ẩn: thu thập, chế tạo, dựng trại, thắp biển hiệu phát sáng và tìm lối thoát.
+</vi>
+<ja-JP>
+Moreau's Isle 最初のリリース！謎のピクセル島でサバイバル：集めて、作って、キャンプを建て、光る看板を灯し、脱出の道を探そう。
+</ja-JP>
+<ko-KR>
+Moreau's Isle 첫 출시! 신비로운 픽셀 섬에서 살아남으세요: 모으고, 제작하고, 캠프를 짓고, 빛나는 표지판을 밝히고, 탈출구를 찾으세요.
+</ko-KR>
+<zh-CN>
+Moreau's Isle 首个版本！在神秘的像素岛屿上求生：采集、制作、建造营地、点亮发光路牌，寻找逃离之路。
+</zh-CN>
