@@ -1,0 +1,35 @@
+TITLE:
+Mondoria: Idle-Helden-RPG
+
+SHORT:
+Idle-Pixel-RPG: 5 Helden, 50 Welten, Bosse, Offline-Belohnungen, keine Leben
+
+FULL:
+Mondoria ist ein gemütliches Idle-RPG in Pixel-Optik. Dein Team aus fünf Helden kämpft ganz allein durch 50 Welten voller Monster, auch wenn du nicht da bist. Verbessere deine Helden, besiege die Bosse und sieh zu, wie deine Reise jeden Tag wächst.
+
+50 WELTEN, 2.000 STUFEN
+Grüne Wiesen, Pilzwald, Sanddünen, Kristallsee, Mondlichthöhlen, Bambustal, Eisgipfel, Glutvulkan, Sonnenuntergangstempel und Drachenabgrund. Alle 10 Stufen wartet ein Boss: Besiege ihn, bevor die Zeit abläuft!
+
+5 HELDEN UND 6 BEGLEITER
+Ritter, Bogenschützin, Magierin, Mönch und Druide schließen sich deinem Team an. Niedliche Begleiter (Hund, Katze, Papagei, Hamster, Frosch und Löwenjunges) laufen mit und geben zusätzlichen Schaden, Gold und Zeit gegen Bosse.
+
+VIEL MEHR ZU TUN
+- Insel: Baue Goldmine, Schmiede, Edelsteinbrunnen und Altar.
+- Endloser Turm: Steige Etage um Etage auf und gewinne Edelsteine.
+- Wiedergeburt: Starte stärker neu mit Sternen, die alles verbessern.
+- Relikte: Öffne Truhen für dauerhafte Schadensboni.
+- Offline-Belohnungen: Deine Helden kämpfen bis zu 8 Stunden weiter.
+
+ENTSPANNT UND FAIR
+- Keine Leben, keine Energie, keine Wartezeiten.
+- Spielbar offline und schonend für den Akku.
+- Fröhliche Musik und Sounds für jede Welt.
+- In 16 Sprachen verfügbar.
+
+WERBUNG IST DEINE WAHL
+Mondoria ist kostenlos. Ein kleines Banner sitzt unten, und kurze Werbung erscheint nur, wenn du die Welt wechselst. Videos sind immer freiwillig, mit einem klaren Button „Werbung ansehen“, und bringen echte Belohnungen: doppeltes Tempo, Gratis-Truhen, doppeltes Offline-Gold, Edelsteine und mehr.
+
+Sammle deine Helden und erobere jede Welt von Mondoria!
+
+RELEASE NOTES:
+Erste Version von Mondoria: 50 Welten, 5 Helden, 6 Begleiter, Insel, endloser Turm, Wiedergeburt, Relikte und Offline-Belohnungen.

@@ -1,0 +1,35 @@
+TITLE:
+Mondoria: GDR Idle di Eroi
+
+SHORT:
+GDR idle pixel: 5 eroi, 50 mondi, boss epici, premi offline, niente vite
+
+FULL:
+Mondoria è un GDR idle in pixel art, rilassante e colorato. La tua squadra di cinque eroi combatte da sola attraverso 50 mondi pieni di mostri, anche mentre sei via. Potenzia gli eroi, sconfiggi i boss e guarda la tua avventura crescere ogni giorno.
+
+50 MONDI, 2.000 STADI
+Prati Verdi, Bosco dei Funghi, Dune di Sabbia, Lago di Cristallo, Grotte della Luna, Valle dei Bambù, Vette Ghiacciate, Vulcano di Brace, Tempio del Tramonto e Abisso del Drago. Ogni 10 stadi ti aspetta un boss: sconfiggilo prima che scada il tempo!
+
+5 EROI E 6 ANIMALETTI
+Cavaliere, Arciera, Maga, Monaco e Druida si uniscono alla squadra mentre avanzi. Simpatici animaletti (Cane, Gatto, Pappagallo, Criceto, Rana e Leoncino) corrono al loro fianco e danno danno extra, oro e tempo contro i boss.
+
+TANTO ALTRO DA FARE
+- Isola: costruisci Miniera d'oro, Fucina, Pozzo delle gemme e Altare.
+- Torre infinita: sali piano dopo piano e vinci gemme.
+- Rinascita: ricomincia più forte con stelle che potenziano tutto.
+- Reliquie: apri forzieri per bonus di danno permanenti.
+- Premi offline: i tuoi eroi continuano a combattere fino a 8 ore.
+
+RILASSANTE E ONESTO
+- Niente vite, niente energia, niente muri d'attesa.
+- Si gioca offline e consuma poca batteria.
+- Musiche e suoni allegri per ogni mondo.
+- Disponibile in 16 lingue.
+
+LE PUBBLICITÀ SONO UNA TUA SCELTA
+Mondoria è gratis. Un piccolo banner sta in basso e brevi pubblicità compaiono solo quando cambi mondo. I video sono sempre facoltativi, con un chiaro pulsante "Guarda una pubblicità", e danno premi veri: velocità doppia, forzieri gratis, oro offline doppio, gemme e altro.
+
+Raduna i tuoi eroi e conquista ogni mondo di Mondoria!
+
+RELEASE NOTES:
+Prima versione di Mondoria: 50 mondi, 5 eroi, 6 animaletti, isola, torre infinita, rinascita, reliquie e premi offline.

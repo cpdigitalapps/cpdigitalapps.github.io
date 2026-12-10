@@ -1,0 +1,35 @@
+TITLE:
+Mondoria: Idle Kahraman RPG
+
+SHORT:
+Idle piksel RPG: 5 kahraman, 50 dünya, patronlar, çevrimdışı ödüller, can yok
+
+FULL:
+Mondoria, rahat ve renkli bir piksel sanat idle RPG oyunudur. Beş kahramandan oluşan ekibin, sen yokken bile canavarlarla dolu 50 dünyada kendi kendine savaşır. Kahramanlarını geliştir, patronları yen ve maceranın her gün büyümesini izle.
+
+50 DÜNYA, 2.000 AŞAMA
+Yeşil Çayırlar, Mantar Ormanı, Kum Tepeleri, Kristal Göl, Ay Işıklı Mağaralar, Bambu Vadisi, Donmuş Zirveler, Kor Yanardağı, Gün Batımı Tapınağı ve Ejderha Uçurumu. Her 10 aşamada bir patron seni bekler: süre dolmadan yen!
+
+5 KAHRAMAN VE 6 EVCİL HAYVAN
+Şövalye, Okçu, Büyücü, Keşiş ve Druid ilerledikçe ekibine katılır. Sevimli dostlar (Köpek, Kedi, Papağan, Hamster, Kurbağa ve Aslan Yavrusu) yanlarında koşar ve patronlara karşı ekstra hasar, altın ve süre kazandırır.
+
+YAPACAK DAHA ÇOK ŞEY VAR
+- Ada: Altın Madeni, Demirci, Mücevher Kuyusu ve Sunak kur.
+- Sonsuz kule: kat kat tırman ve mücevher kazan.
+- Yeniden Doğuş: her şeyi güçlendiren yıldızlarla daha güçlü başla.
+- Kalıntılar: kalıcı hasar bonusları için sandık aç.
+- Çevrimdışı ödüller: kahramanların 8 saate kadar savaşmaya devam eder.
+
+RAHAT VE ADİL
+- Can yok, enerji yok, bekleme duvarı yok.
+- İnternetsiz oynanır, pili az tüketir.
+- Her dünya için neşeli müzik ve sesler.
+- 16 dilde mevcut.
+
+REKLAMLAR SENİN SEÇİMİN
+Mondoria ücretsizdir. Altta küçük bir banner durur, kısa reklamlar yalnızca dünya değiştirdiğinde görünür. Videolar her zaman isteğe bağlıdır, net bir "Reklam izle" düğmesiyle gelir ve gerçek ödüller verir: iki kat hız, bedava sandık, iki kat çevrimdışı altın, mücevher ve daha fazlası.
+
+Kahramanlarını topla ve Mondoria'nın tüm dünyalarını fethet!
+
+RELEASE NOTES:
+Mondoria'nın ilk sürümü: 50 dünya, 5 kahraman, 6 evcil hayvan, ada, sonsuz kule, yeniden doğuş, kalıntılar ve çevrimdışı ödüller.

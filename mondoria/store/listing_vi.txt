@@ -1,0 +1,35 @@
+TITLE:
+Mondoria: RPG Anh Hùng Idle
+
+SHORT:
+RPG idle pixel: 5 anh hùng, 50 thế giới, boss, thưởng ngoại tuyến, không chờ
+
+FULL:
+Mondoria là game RPG idle pixel art nhẹ nhàng và đầy màu sắc. Đội năm anh hùng của bạn tự chiến đấu qua 50 thế giới đầy quái vật, ngay cả khi bạn không online. Nâng cấp anh hùng, hạ boss và xem cuộc phiêu lưu lớn dần mỗi ngày.
+
+50 THẾ GIỚI, 2.000 MÀN
+Đồng Cỏ Xanh, Rừng Nấm, Đụn Cát, Hồ Pha Lê, Hang Ánh Trăng, Thung Lũng Tre, Đỉnh Băng Giá, Núi Lửa Than Hồng, Đền Hoàng Hôn và Vực Thẳm Rồng. Cứ 10 màn lại có một boss chờ bạn: hạ nó trước khi hết giờ!
+
+5 ANH HÙNG VÀ 6 THÚ CƯNG
+Hiệp sĩ, Cung thủ, Pháp sư, Võ tăng và Đạo sĩ gia nhập đội khi bạn tiến xa hơn. Thú cưng đáng yêu (Chó, Mèo, Vẹt, Hamster, Ếch và Sư tử con) chạy bên cạnh và mang lại thêm sát thương, vàng và thời gian khi đánh boss.
+
+CÒN NHIỀU ĐIỀU ĐỂ LÀM
+- Đảo: xây Mỏ vàng, Lò rèn, Giếng đá quý và Tế đàn.
+- Tháp vô tận: leo từng tầng và nhận đá quý.
+- Tái sinh: bắt đầu lại mạnh hơn với sao tăng sức mạnh mọi thứ.
+- Thánh vật: mở rương để nhận thưởng sát thương vĩnh viễn.
+- Thưởng ngoại tuyến: anh hùng chiến đấu tiếp đến 8 giờ.
+
+THOẢI MÁI VÀ CÔNG BẰNG
+- Không có mạng, không năng lượng, không phải chờ.
+- Chơi ngoại tuyến, tiết kiệm pin.
+- Nhạc và âm thanh vui nhộn cho mỗi thế giới.
+- Có 16 ngôn ngữ.
+
+QUẢNG CÁO DO BẠN CHỌN
+Mondoria miễn phí. Một banner nhỏ nằm ở dưới và quảng cáo ngắn chỉ xuất hiện khi bạn đổi thế giới. Video luôn là tùy chọn, với nút rõ ràng "Xem quảng cáo", và tặng phần thưởng thật: tốc độ x2, rương miễn phí, vàng ngoại tuyến x2, đá quý và hơn thế nữa.
+
+Tập hợp anh hùng và chinh phục mọi thế giới của Mondoria!
+
+RELEASE NOTES:
+Bản đầu tiên của Mondoria: 50 thế giới, 5 anh hùng, 6 thú cưng, đảo, tháp vô tận, tái sinh, thánh vật và thưởng ngoại tuyến.

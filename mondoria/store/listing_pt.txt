@@ -1,0 +1,35 @@
+TITLE:
+Mondoria: RPG Idle de Heróis
+
+SHORT:
+RPG idle pixel: 5 heróis, 50 mundos, chefes épicos, prêmios offline, sem vidas
+
+FULL:
+Mondoria é um RPG idle em pixel art, relaxante e colorido. Sua equipe de cinco heróis luta sozinha por 50 mundos cheios de monstros, mesmo quando você está fora. Evolua seus heróis, derrote os chefes e veja sua aventura crescer a cada dia.
+
+50 MUNDOS, 2.000 FASES
+Campos Verdes, Floresta dos Cogumelos, Dunas de Areia, Lago de Cristal, Cavernas do Luar, Vale do Bambu, Picos Congelados, Vulcão de Brasa, Templo do Pôr do Sol e Abismo do Dragão. A cada 10 fases um chefe espera por você: vença antes que o tempo acabe!
+
+5 HERÓIS E 6 PETS
+Cavaleiro, Arqueira, Maga, Monge e Druida entram na equipe conforme você avança. Pets fofos (Cachorro, Gato, Papagaio, Hamster, Sapo e Leãozinho) correm ao lado deles e dão dano extra, ouro e tempo contra os chefes.
+
+MUITO MAIS PARA FAZER
+- Ilha: construa Mina de ouro, Forja, Poço de gemas e Altar.
+- Torre infinita: suba andar após andar e ganhe gemas.
+- Renascer: recomece mais forte com estrelas que melhoram tudo.
+- Relíquias: abra baús para bônus de dano permanentes.
+- Prêmios offline: seus heróis continuam lutando por até 8 horas.
+
+RELAXANTE E JUSTO
+- Sem vidas, sem energia, sem esperas.
+- Joga offline e gasta pouca bateria.
+- Música e sons alegres para cada mundo.
+- Disponível em 16 idiomas.
+
+OS ANÚNCIOS SÃO ESCOLHA SUA
+Mondoria é grátis. Um pequeno banner fica embaixo e anúncios curtos aparecem só quando você muda de mundo. Os vídeos são sempre opcionais, com um botão claro "Assista a um anúncio", e dão prêmios de verdade: velocidade dobrada, baús grátis, ouro offline em dobro, gemas e mais.
+
+Reúna seus heróis e conquiste todos os mundos de Mondoria!
+
+RELEASE NOTES:
+Primeira versão de Mondoria: 50 mundos, 5 heróis, 6 pets, ilha, torre infinita, renascer, relíquias e prêmios offline.

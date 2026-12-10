@@ -1,0 +1,35 @@
+TITLE:
+Mondoria: RPG Pahlawan Idle
+
+SHORT:
+RPG idle pixel: 5 pahlawan, 50 dunia, bos epik, hadiah offline, tanpa nyawa
+
+FULL:
+Mondoria adalah RPG idle pixel art yang santai dan penuh warna. Tim lima pahlawanmu bertarung sendiri melewati 50 dunia penuh monster, bahkan saat kamu pergi. Tingkatkan pahlawan, kalahkan bos, dan lihat petualanganmu tumbuh setiap hari.
+
+50 DUNIA, 2.000 TAHAP
+Padang Hijau, Hutan Jamur, Bukit Pasir, Danau Kristal, Gua Cahaya Bulan, Lembah Bambu, Puncak Beku, Gunung Api Bara, Kuil Senja, dan Jurang Naga. Setiap 10 tahap ada bos yang menunggu: kalahkan sebelum waktu habis!
+
+5 PAHLAWAN DAN 6 HEWAN PELIHARAAN
+Ksatria, Pemanah, Penyihir, Biksu, dan Druid bergabung ke timmu seiring kemajuanmu. Hewan lucu (Anjing, Kucing, Burung Beo, Hamster, Katak, dan Anak Singa) berlari di samping mereka dan memberi damage ekstra, emas, dan waktu saat melawan bos.
+
+MASIH BANYAK YANG BISA DILAKUKAN
+- Pulau: bangun Tambang Emas, Tempa, Sumur Permata, dan Altar.
+- Menara tanpa akhir: naik lantai demi lantai dan menangkan permata.
+- Lahir Kembali: mulai lagi lebih kuat dengan bintang yang memperkuat semuanya.
+- Relik: buka peti untuk bonus damage permanen.
+- Hadiah offline: pahlawanmu terus bertarung hingga 8 jam.
+
+SANTAI DAN ADIL
+- Tanpa nyawa, tanpa energi, tanpa tembok menunggu.
+- Bisa dimainkan offline dan hemat baterai.
+- Musik dan suara ceria untuk setiap dunia.
+- Tersedia dalam 16 bahasa.
+
+IKLAN ADALAH PILIHANMU
+Mondoria gratis. Banner kecil ada di bawah, dan iklan singkat hanya muncul saat kamu pindah dunia. Video selalu opsional, dengan tombol jelas "Tonton iklan", dan memberi hadiah nyata: kecepatan dua kali lipat, peti gratis, emas offline dua kali lipat, permata, dan lainnya.
+
+Kumpulkan pahlawanmu dan taklukkan setiap dunia Mondoria!
+
+RELEASE NOTES:
+Rilis pertama Mondoria: 50 dunia, 5 pahlawan, 6 hewan peliharaan, pulau, menara tanpa akhir, lahir kembali, relik, dan hadiah offline.

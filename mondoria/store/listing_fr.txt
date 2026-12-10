@@ -1,0 +1,35 @@
+TITLE:
+Mondoria: RPG Idle de Héros
+
+SHORT:
+RPG idle pixel : 5 héros, 50 mondes, boss épiques, gains hors ligne, sans vies
+
+FULL:
+Mondoria est un RPG idle en pixel art, détendu et coloré. Ton équipe de cinq héros combat toute seule à travers 50 mondes remplis de monstres, même quand tu es absent. Améliore tes héros, vaincs les boss et regarde ton aventure grandir chaque jour.
+
+50 MONDES, 2 000 ÉTAPES
+Prairies Vertes, Forêt des Champignons, Dunes de Sable, Lac de Cristal, Grottes de la Lune, Vallée de Bambou, Pics Gelés, Volcan de Braise, Temple du Couchant et Abysse du Dragon. Toutes les 10 étapes, un boss t'attend : bats-le avant la fin du temps !
+
+5 HÉROS ET 6 COMPAGNONS
+Chevalier, Archère, Mage, Moine et Druide rejoignent ton équipe au fil de ta progression. De mignons compagnons (Chien, Chat, Perroquet, Hamster, Grenouille et Lionceau) courent à leurs côtés et offrent des dégâts, de l'or et du temps en plus contre les boss.
+
+BEAUCOUP D'AUTRES CHOSES À FAIRE
+- Île : construis une Mine d'or, une Forge, un Puits de gemmes et un Autel.
+- Tour infinie : monte étage après étage et gagne des gemmes.
+- Renaissance : recommence plus fort grâce à des étoiles qui boostent tout.
+- Reliques : ouvre des coffres pour des bonus de dégâts permanents.
+- Gains hors ligne : tes héros continuent de combattre jusqu'à 8 heures.
+
+DÉTENDU ET ÉQUITABLE
+- Pas de vies, pas d'énergie, pas de murs d'attente.
+- Jouable hors ligne, économe en batterie.
+- Musiques et sons joyeux pour chaque monde.
+- Disponible en 16 langues.
+
+LES PUBS, C'EST TOI QUI CHOISIS
+Mondoria est gratuit. Une petite bannière reste en bas et de courtes pubs n'apparaissent que lorsque tu changes de monde. Les vidéos sont toujours facultatives, avec un bouton clair « Regarde une pub », et offrent de vraies récompenses : vitesse double, coffres gratuits, or hors ligne double, gemmes et plus encore.
+
+Rassemble tes héros et conquiers tous les mondes de Mondoria !
+
+RELEASE NOTES:
+Première version de Mondoria : 50 mondes, 5 héros, 6 compagnons, île, tour infinie, renaissance, reliques et gains hors ligne.
