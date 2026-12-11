@@ -1,0 +1,48 @@
+<en-US>
+First release: tower defense with 8 maps in 4 lands and 5 upgradable towers, plus 8 turn-based tactics battles with a squad of 4 heroes. Guided tutorial, double speed, music, 16 languages. Works offline, no lives or energy, no purchases.
+</en-US>
+<it-IT>
+Prima versione: difesa delle torri con 8 mappe in 4 terre e 5 torri potenziabili, più 8 battaglie tattiche a turni con una squadra di 4 eroi. Tutorial guidato, velocità doppia, musica, 16 lingue. Funziona offline, senza vite né energia, nessun acquisto.
+</it-IT>
+<es-ES>
+Primera versión: defensa de torres con 8 mapas en 4 tierras y 5 torres mejorables, más 8 batallas tácticas por turnos con un grupo de 4 héroes. Tutorial guiado, velocidad doble, música, 16 idiomas. Funciona sin conexión, sin vidas ni energía, sin compras.
+</es-ES>
+<fr-FR>
+Première version : tower defense avec 8 cartes dans 4 contrées et 5 tours améliorables, plus 8 batailles tactiques au tour par tour avec une équipe de 4 héros. Tutoriel guidé, vitesse x2, musique, 16 langues. Hors ligne, sans vies ni énergie, sans achats.
+</fr-FR>
+<de-DE>
+Erste Version: Tower Defense mit 8 Karten in 4 Ländern und 5 verbesserbaren Türmen, dazu 8 rundenbasierte Taktikschlachten mit einem Trupp aus 4 Helden. Geführtes Tutorial, doppelte Geschwindigkeit, Musik, 16 Sprachen. Offline spielbar, ohne Leben und Energie, ohne Käufe.
+</de-DE>
+<pt-BR>
+Primeira versão: defesa de torres com 8 mapas em 4 terras e 5 torres melhoráveis, mais 8 batalhas táticas por turnos com uma equipe de 4 heróis. Tutorial guiado, velocidade dupla, música, 16 idiomas. Funciona offline, sem vidas nem energia, sem compras.
+</pt-BR>
+<ru-RU>
+Первый выпуск: защита башен с 8 картами в 4 землях и 5 улучшаемыми башнями, а также 8 пошаговых тактических боёв с отрядом из 4 героев. Обучение, ускорение x2, музыка, 16 языков. Работает без интернета, без жизней и энергии, без покупок.
+</ru-RU>
+<tr-TR>
+İlk sürüm: 4 diyarda 8 harita ve geliştirilebilir 5 kule ile kule savunması, ayrıca 4 kişilik ekibinle 8 sıra tabanlı taktik savaşı. Rehberli eğitim, 2 kat hız, müzik, 16 dil. Çevrimdışı çalışır, can ve enerji sistemi yok, satın alma yok.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja: obrona wież z 8 mapami w 4 krainach i 5 wieżami do ulepszania oraz 8 turowych bitew taktycznych z oddziałem 4 bohaterów. Samouczek, podwójna prędkość, muzyka, 16 języków. Działa offline, bez żyć i energii, bez zakupów.
+</pl-PL>
+<nl-NL>
+Eerste versie: tower defense met 8 kaarten in 4 landen en 5 verbeterbare torens, plus 8 tactische gevechten op beurtbasis met een team van 4 helden. Begeleide tutorial, dubbele snelheid, muziek, 16 talen. Werkt offline, geen levens of energie, geen aankopen.
+</nl-NL>
+<uk>
+Перший випуск: захист веж із 8 картами в 4 землях і 5 вежами, які можна покращувати, а також 8 покрокових тактичних боїв із загоном із 4 героїв. Навчання, прискорення x2, музика, 16 мов. Працює без інтернету, без життів та енергії, без покупок.
+</uk>
+<id>
+Rilis pertama: tower defense dengan 8 peta di 4 wilayah dan 5 menara yang bisa ditingkatkan, plus 8 pertempuran taktik bergiliran dengan pasukan 4 pahlawan. Tutorial terpandu, kecepatan ganda, musik, 16 bahasa. Berjalan offline, tanpa nyawa atau energi, tanpa pembelian.
+</id>
+<vi>
+Phiên bản đầu tiên: thủ thành với 8 bản đồ ở 4 vùng đất và 5 loại tháp có thể nâng cấp, cùng 8 trận chiến thuật theo lượt với đội 4 anh hùng. Hướng dẫn từng bước, tăng tốc x2, âm nhạc, 16 ngôn ngữ. Chơi offline, không có mạng sống hay năng lượng, không mua hàng.
+</vi>
+<ja-JP>
+初回リリース: 4つの土地に8マップ、強化できる5種類のタワーのタワーディフェンスと、4人の仲間で戦う8つのターン制バトル。チュートリアル、2倍速、音楽、16言語対応。オフラインで遊べ、ライフやスタミナ制はなく、課金もありません。
+</ja-JP>
+<ko-KR>
+첫 출시: 4개 지역의 8개 맵과 강화 가능한 5종 타워의 타워 디펜스, 그리고 4명의 영웅 분대로 치르는 8번의 턴제 전술 전투. 안내 튜토리얼, 2배속, 음악, 16개 언어. 오프라인 플레이, 생명력과 에너지 없음, 결제 없음.
+</ko-KR>
+<zh-CN>
+首次发布:包含 4 片土地 8 张地图和 5 种可升级防御塔的塔防玩法,以及由 4 名英雄组成小队的 8 场回合制战术战斗。引导教程、两倍速、音乐、支持 16 种语言。可离线游玩,没有生命值和体力,没有内购。
+</zh-CN>

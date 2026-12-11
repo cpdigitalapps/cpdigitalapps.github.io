@@ -1,0 +1,32 @@
+Verteidige deine schwebenden Inseln und überliste jeden Gegner in Bastiora, einem bunten isometrischen Strategiespiel, das Tower Defense mit rundenbasierter Taktik verbindet.
+
+Zwei Spielweisen in einem Spiel:
+
+TOWER DEFENSE
+Baue Türme entlang des Weges und stoppe jede Welle, bevor sie deine Basis erreicht. Spiele 8 Karten in 4 Ländern: grüne Wiesen, ein Herbstwald, eine sonnige Wüste und ein verschneites Gebirge. Überstehe bis zu 18 Wellen pro Karte.
+- Pfeilturm: schnell und günstig, stark gegen leichte Gegner
+- Kanone: langsame Schüsse mit Flächenschaden gegen Gruppen
+- Frostturm: bremst Gegner, damit alle anderen Türme öfter treffen
+- Giftwolke: Schaden über Zeit für alles, was hineinläuft
+- Blitzturm: der Blitz springt von Gegner zu Gegner
+Jeder Turm lässt sich bis Stufe 3 verbessern.
+
+Lerne deine Gegner kennen: Kobolde stürmen vor, Orks schlagen hart zu, gepanzerte Orks widerstehen Pfeilen und Kanonen, Fledermäuse fliegen über den Weg, wo Kanone und Gift sie nicht erreichen, Schleimwesen teilen sich beim Tod in zwei, Schamanen heilen andere Gegner und alle 5 Wellen erscheint ein Boss.
+
+RUNDENBASIERTE TAKTIK
+Führe einen Trupp aus vier Helden an: Ritter, Bogenschütze, Magier und Späher. Bestreite 8 Schlachten auf Gitterkarten voller Felsen. Erst bewegen, dann angreifen. Bogenschützen und Magier treffen aus der Ferne, während Gegner wie der Grobian mit der Axt deine Aufstellung auf die Probe stellen. Denke ein paar Züge voraus und gewinne, ohne Helden zu verlieren.
+
+MERKMALE
+- Sammle 1 bis 3 Sterne pro Level, um das nächste freizuschalten
+- Geführtes Tutorial zu Beginn, leicht zu lernen
+- Doppelte Geschwindigkeit für schnellere Wellen
+- Entspannende Musik und charmanter isometrischer Stil
+- Funktioniert komplett offline, spiele überall
+- Keine Leben, keine Energie, keine Wartezeiten
+- Keine In-App-Käufe
+- In 16 Sprachen verfügbar
+
+KOSTENLOS MIT OPTIONALER WERBUNG
+Bastiora ist kostenlos spielbar und wird durch Werbung finanziert. Videowerbung ist immer optional: Du entscheidest, ob du sie ansiehst.
+
+Lade Bastiora herunter und verteidige noch heute deine Inseln. Empfohlen ab 13 Jahren.

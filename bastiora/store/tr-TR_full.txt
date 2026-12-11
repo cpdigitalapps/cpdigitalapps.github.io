@@ -1,0 +1,32 @@
+Bastiora ile yüzen adalarını savun ve her düşmanı alt et. Kule savunmayı sıra tabanlı taktikle birleştiren renkli bir izometrik strateji oyunu.
+
+Tek oyunda iki oynanış:
+
+KULE SAVUNMA
+Yol boyunca kuleler kur ve her dalgayı üssüne ulaşmadan durdur. 4 diyarda 8 harita oyna: yeşil çayırlar, sonbahar ormanı, güneşli çöl ve karlı dağ. Her haritada 18 dalgaya kadar hayatta kal.
+- Okçu Kulesi: hızlı ve ucuz, hafif düşmanlara karşı çok iyi
+- Top: yavaş atışlar, gruplara vuran alan hasarı
+- Buz Kulesi: düşmanları yavaşlatır, diğer kuleler daha çok vurur
+- Zehir Bulutu: içindeki herkese zamanla hasar verir
+- Yıldırım Kulesi: yıldırım düşmanlar arasında zıplar
+Her kule 3. seviyeye kadar geliştirilebilir.
+
+Düşmanlarını tanı: goblinler koşarak gelir, orklar sert vurur, zırhlı orklar ok ve topa dayanır, yarasalar yolun üstünden uçar ve top ile zehir onlara ulaşamaz, balçıklar ölünce ikiye bölünür, şamanlar diğer düşmanları iyileştirir ve her 5 dalgada bir patron gelir.
+
+SIRA TABANLI TAKTİK
+Dört kahramandan oluşan bir ekibi yönet: şövalye, okçu, büyücü ve izci. Kayalarla dolu ızgara haritalarda 8 savaş ver. Önce hareket et, sonra saldır. Okçular ve büyücüler uzaktan vurur, baltalı kaba kuvvet gibi düşmanlar ise konumlanmanı sınar. Birkaç hamle ilerisini düşün ve kahramanlarını kaybetmeden kazan.
+
+ÖZELLİKLER
+- Sonraki seviyeyi açmak için her seviyede 1 ila 3 yıldız kazan
+- Başlangıçta rehberli öğretici, öğrenmesi kolay
+- Daha hızlı dalgalar için 2 kat hız düğmesi
+- Rahatlatıcı müzik ve sevimli izometrik görünüm
+- Tamamen çevrimdışı çalışır, her yerde oyna
+- Can yok, enerji yok, bekleme yok
+- Uygulama içi satın alma yok
+- 16 dilde mevcut
+
+İSTEĞE BAĞLI REKLAMLARLA ÜCRETSİZ
+Bastiora ücretsizdir ve reklamlarla desteklenir. Video reklamlar her zaman isteğe bağlıdır: izleyip izlemeyeceğine sen karar verirsin.
+
+Bastiora'yı indir ve adalarını bugün savun. 13 yaş ve üzeri için önerilir.

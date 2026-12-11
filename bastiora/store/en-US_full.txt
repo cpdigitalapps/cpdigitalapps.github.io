@@ -1,0 +1,32 @@
+Defend your floating islands and outsmart every enemy in Bastiora, a colorful isometric strategy game that mixes tower defense with turn-based tactics.
+
+Two ways to play in one game:
+
+TOWER DEFENSE
+Build towers along the path and stop each wave before it reaches your base. Play 8 maps across 4 lands: green meadows, an autumn forest, a sunny desert and a snowy mountain. Survive up to 18 waves per map.
+- Arrow Tower: fast and cheap, great against light enemies
+- Cannon: slow shots with splash damage that hits groups
+- Frost Tower: slows enemies so every other tower hits more
+- Poison Cloud: damage over time on everything inside
+- Lightning Tower: lightning that jumps between enemies
+Every tower can be upgraded to level 3.
+
+Know your enemies: goblins rush forward, orcs hit hard, armored orcs resist arrows and cannon, bats fly over the path where cannon and poison cannot reach them, slimes split in two when they die, shamans heal other enemies, and a boss arrives every 5 waves.
+
+TURN-BASED TACTICS
+Lead a squad of four heroes: a knight, an archer, a mage and a scout. Fight 8 battles on grid maps full of rocks and cover. Move first, then attack. Archers and mages strike from range, while enemies such as the axe-wielding brute test your positioning. Think a few moves ahead and win without losing your heroes.
+
+FEATURES
+- Earn 1 to 3 stars on each level to unlock the next one
+- Guided tutorial at the start, easy to learn
+- Double speed button for faster waves
+- Relaxing music and a charming isometric look
+- Works fully offline, play anywhere
+- No lives, no energy, no waiting timers
+- No in-app purchases
+- Available in 16 languages
+
+FREE WITH OPTIONAL ADS
+Bastiora is free to play and supported by ads. Video ads are always optional: you choose whether to watch one.
+
+Download Bastiora and defend your islands today. Recommended for ages 13+.

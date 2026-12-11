@@ -1,0 +1,32 @@
+Bảo vệ những hòn đảo lơ lửng và vượt mặt mọi kẻ địch trong Bastiora, một game chiến thuật isometric đầy màu sắc kết hợp thủ thành với chiến thuật theo lượt.
+
+Hai cách chơi trong một game:
+
+THỦ THÀNH
+Xây tháp dọc theo con đường và chặn từng đợt tấn công trước khi chúng tới căn cứ. Chơi 8 bản đồ ở 4 vùng đất: đồng cỏ xanh, rừng mùa thu, sa mạc nắng và núi tuyết. Trụ vững tới 18 đợt trên mỗi bản đồ.
+- Tháp Cung: nhanh và rẻ, hiệu quả với kẻ địch nhẹ
+- Đại bác: bắn chậm, sát thương diện rộng trúng cả nhóm
+- Tháp Băng: làm chậm kẻ địch để các tháp khác bắn trúng nhiều hơn
+- Đám Mây Độc: gây sát thương theo thời gian lên mọi thứ bên trong
+- Tháp Sét: tia sét nhảy từ kẻ địch này sang kẻ địch khác
+Mỗi tháp có thể nâng cấp lên cấp 3.
+
+Hiểu kẻ địch: yêu tinh lao lên phía trước, ork đánh rất đau, ork giáp sắt chống được cung tên và đại bác, dơi bay phía trên con đường nên đại bác và độc không chạm tới, slime tách làm đôi khi chết, pháp sư thầy mo hồi máu cho kẻ khác, và cứ 5 đợt lại có một trùm.
+
+CHIẾN THUẬT THEO LƯỢT
+Chỉ huy đội bốn anh hùng: hiệp sĩ, cung thủ, pháp sư và trinh sát. Tham gia 8 trận đánh trên bản đồ ô vuông đầy đá. Di chuyển trước, rồi mới tấn công. Cung thủ và pháp sư tấn công từ xa, còn những kẻ địch như gã to xác cầm rìu sẽ thử thách cách bố trí của bạn. Nghĩ trước vài nước đi và chiến thắng mà không mất anh hùng nào.
+
+TÍNH NĂNG
+- Nhận 1 đến 3 sao ở mỗi màn để mở màn tiếp theo
+- Hướng dẫn từng bước ở đầu game, dễ làm quen
+- Nút tăng tốc x2 cho các đợt nhanh hơn
+- Nhạc thư giãn và đồ họa isometric đáng yêu
+- Chơi hoàn toàn offline, ở bất cứ đâu
+- Không có mạng sống, không có năng lượng, không phải chờ
+- Không có mua hàng trong ứng dụng
+- Có 16 ngôn ngữ
+
+MIỄN PHÍ, QUẢNG CÁO TÙY CHỌN
+Bastiora miễn phí và được hỗ trợ bằng quảng cáo. Quảng cáo video luôn là tùy chọn: bạn tự quyết định có xem hay không.
+
+Tải Bastiora và bảo vệ các hòn đảo của bạn ngay hôm nay. Khuyến nghị từ 13 tuổi trở lên.
