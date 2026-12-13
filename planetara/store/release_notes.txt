@@ -1,0 +1,48 @@
+<en-US>
+First release of Planetara: build your space colony, train fleets and grow a galactic empire on 5 planets. Daily gifts, tasks, weekly events and the Galaxy challenge with friends. Works offline.
+</en-US>
+<it-IT>
+Prima versione di Planetara: costruisci la tua colonia spaziale, addestra le flotte e fai crescere un impero galattico su 5 pianeti. Regali giornalieri, incarichi, eventi settimanali e la Sfida della galassia con gli amici. Funziona offline.
+</it-IT>
+<es-ES>
+Primera versión de Planetara: construye tu colonia espacial, entrena flotas y haz crecer un imperio galáctico en 5 planetas. Regalos diarios, tareas, eventos semanales y el Desafío de la galaxia con amigos. Funciona sin conexión.
+</es-ES>
+<fr-FR>
+Première version de Planetara : bâtis ta colonie spatiale, entraîne tes flottes et agrandis un empire galactique sur 5 planètes. Cadeaux quotidiens, missions, événements hebdomadaires et le Défi de la galaxie entre amis. Fonctionne hors ligne.
+</fr-FR>
+<de-DE>
+Erste Version von Planetara: Baue deine Weltraumkolonie, bilde Flotten aus und lass ein galaktisches Imperium auf 5 Planeten wachsen. Tägliche Geschenke, Aufgaben, Wochenevents und die Galaxie-Herausforderung mit Freunden. Funktioniert offline.
+</de-DE>
+<pt-BR>
+Primeira versão de Planetara: construa sua colônia espacial, treine frotas e faça crescer um império galáctico em 5 planetas. Presentes diários, tarefas, eventos semanais e o Desafio da galáxia com amigos. Funciona offline.
+</pt-BR>
+<ru-RU>
+Первая версия Planetara: строй космическую колонию, обучай флоты и расширяй галактическую империю на 5 планетах. Ежедневные подарки, задания, еженедельные события и Испытание галактики с друзьями. Работает без интернета.
+</ru-RU>
+<tr-TR>
+Planetara'nın ilk sürümü: uzay koloni kur, filolar eğit ve 5 gezegende galaktik imparatorluğunu büyüt. Günlük hediyeler, görevler, haftalık etkinlikler ve arkadaşlarla Galaksi mücadelesi. Çevrimdışı çalışır.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Planetary: buduj kolonię kosmiczną, szkol floty i rozwijaj galaktyczne imperium na 5 planetach. Codzienne prezenty, zadania, cotygodniowe wydarzenia i Wyzwanie galaktyki ze znajomymi. Działa offline.
+</pl-PL>
+<nl-NL>
+Eerste versie van Planetara: bouw je ruimtekolonie, train vloten en laat een galactisch rijk groeien op 5 planeten. Dagelijkse cadeaus, opdrachten, wekelijkse evenementen en de Melkwegwedstrijd met vrienden. Werkt offline.
+</nl-NL>
+<uk>
+Перша версія Planetara: будуй космічну колонію, навчай флоти та розширюй галактичну імперію на 5 планетах. Щоденні подарунки, завдання, щотижневі події та Виклик галактики з друзями. Працює без інтернету.
+</uk>
+<id>
+Versi pertama Planetara: bangun koloni luar angkasamu, latih armada, dan kembangkan kekaisaran galaksi di 5 planet. Hadiah harian, tugas, acara mingguan, dan Tantangan Galaksi bersama teman. Bisa dimainkan offline.
+</id>
+<vi>
+Phiên bản đầu tiên của Planetara: xây thuộc địa không gian, huấn luyện hạm đội và mở rộng đế chế thiên hà trên 5 hành tinh. Quà hằng ngày, nhiệm vụ, sự kiện hằng tuần và Thử thách thiên hà cùng bạn bè. Chơi ngoại tuyến.
+</vi>
+<ja-JP>
+Planetara 最初のバージョン：宇宙コロニーを築き、艦隊を育て、5つの惑星で銀河帝国を広げよう。毎日のプレゼント、任務、週替わりイベント、友達との銀河チャレンジ。オフラインで遊べます。
+</ja-JP>
+<ko-KR>
+Planetara 첫 번째 버전: 우주 식민지를 건설하고 함대를 훈련하며 5개 행성에서 은하 제국을 키우세요. 매일 선물, 임무, 주간 이벤트, 친구와 함께하는 은하 챌린지. 오프라인으로 플레이할 수 있습니다.
+</ko-KR>
+<zh-CN>
+Planetara 首个版本：建设太空殖民地，训练舰队，在5颗星球上壮大银河帝国。每日礼物、任务、每周活动以及与好友的银河挑战。可离线游玩。
+</zh-CN>
