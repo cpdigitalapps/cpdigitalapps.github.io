@@ -1,0 +1,44 @@
+TITLE:
+Sagomino: Puzzle de Blocs
+
+SHORT:
+Remplissez la forme avec des pièces : 2000 puzzles zen, hors ligne, sans vies
+
+FULL:
+Sagomino est un puzzle de blocs relaxant à l'idée simple : faites glisser les pièces colorées dans la forme jusqu'à remplir toutes les cases. Touchez une pièce pour la tourner, réfléchissez à l'avance et regardez le dessin prendre vie.
+
+2000 PUZZLES, TOUS RÉSOLUBLES
+Des petits échauffements aux grandes formes retorses : cœurs, maisons, chats, fusées, châteaux et bien d'autres. Les 2000 niveaux ont tous été vérifiés par un solveur, il y a donc toujours une solution. Le défi grandit doucement, avec un niveau boss tous les 50 niveaux.
+
+UNE RAISON DE REVENIR CHAQUE JOUR
+- Forme du jour : le même puzzle pour tout le monde, nouveau chaque jour. Gardez votre série !
+- Cadeau quotidien avec calendrier de 7 jours.
+- 3 missions par jour et 1 mission par semaine avec des pièces en récompense.
+- Événement hebdomadaire avec 20 niveaux à thème et un thème exclusif à gagner.
+
+PLUS DE FAÇONS DE JOUER
+- Contre la montre : combien de formes résoudrez-vous en 3 minutes ?
+- Zen : des formes à l'infini, sans se presser.
+- Défis : pièces grises fixes ou pièces impossibles à tourner.
+
+COLLECTIONNEZ ET CONSTRUISEZ
+- Gagnez jusqu'à 3 étoiles par niveau : sans indice et sans reposer de pièce.
+- Dépensez vos pièces pour des thèmes de blocs (bois, verre, bonbon, gemmes, pastel) et des fonds.
+- Trouvez tous les dessins de l'album.
+- Chaque étoile ajoute un bloc à votre ville : construisez 8 bâtiments.
+- 20 médailles à débloquer.
+
+CONÇU POUR SE DÉTENDRE
+- Pas de vies, pas d'attente, pas de pression.
+- Fonctionne entièrement hors ligne.
+- Léger pour votre téléphone et votre batterie.
+- Une musique calme composée pour le jeu.
+- Disponible en 16 langues.
+
+DES PUBS RAISONNABLES
+Sagomino est gratuit et affiche peu de publicités : une bannière uniquement dans les menus et de courtes pauses entre les niveaux (jamais dans vos premières parties ni pendant que vous jouez). Les vidéos sont toujours un choix, avec un bouton clair « Voir une pub », et offrent de vraies récompenses : indices, pièces doublées ou un thème à essayer pendant 24 heures.
+
+Détendez-vous, réfléchissez et remplissez la forme avec Sagomino !
+
+RELEASE NOTES:
+Première version de Sagomino : 2000 puzzles, forme du jour avec séries, missions, événements hebdomadaires, 4 modes de jeu, thèmes, album, ville à construire et musique relaxante.

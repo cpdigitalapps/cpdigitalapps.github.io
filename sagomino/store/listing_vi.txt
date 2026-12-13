@@ -1,0 +1,44 @@
+TITLE:
+Sagomino: Xếp Khối Lấp Hình
+
+SHORT:
+Lấp đầy hình bằng các khối: 2000 câu đố thư giãn, offline, không mất mạng
+
+FULL:
+Sagomino là trò xếp khối thư giãn với ý tưởng đơn giản: kéo các mảnh nhiều màu vào hình cho đến khi mọi ô đều được lấp đầy. Chạm vào mảnh để xoay, suy nghĩ trước vài bước và xem bức tranh dần hiện ra.
+
+2000 CÂU ĐỐ, CÂU NÀO CŨNG GIẢI ĐƯỢC
+Từ những bài khởi động nhỏ đến các hình lớn hóc búa: trái tim, ngôi nhà, chú mèo, tên lửa, lâu đài và nhiều hơn nữa. Cả 2000 màn chơi đều đã được chương trình giải kiểm tra, nên luôn có lời giải. Độ khó tăng dần, cứ 50 màn lại có một màn trùm.
+
+LÝ DO ĐỂ QUAY LẠI MỖI NGÀY
+- Hình của ngày: cùng một câu đố cho mọi người, mỗi ngày một hình mới. Hãy giữ chuỗi ngày của bạn!
+- Quà hằng ngày với lịch 7 ngày.
+- 3 nhiệm vụ mỗi ngày và 1 nhiệm vụ mỗi tuần với phần thưởng xu.
+- Sự kiện hằng tuần với 20 màn theo chủ đề và giao diện độc quyền làm giải thưởng.
+
+NHIỀU CÁCH CHƠI HƠN
+- Chạy đua thời gian: bạn giải được bao nhiêu hình trong 3 phút?
+- Thiền: hình bất tận, không phải vội.
+- Thử thách: các mảnh xám cố định, hoặc các mảnh không thể xoay.
+
+SƯU TẦM VÀ XÂY DỰNG
+- Nhận tối đa 3 sao mỗi màn: không dùng gợi ý và không đặt mảnh quay lại.
+- Dùng xu để mua giao diện khối (gỗ, kính, kẹo, đá quý, pastel) và hình nền.
+- Tìm đủ các bức vẽ trong album.
+- Mỗi ngôi sao thêm một khối vào thành phố của bạn: hãy xây 8 tòa nhà.
+- 20 huy chương để mở khóa.
+
+SINH RA ĐỂ THƯ GIÃN
+- Không mất mạng, không phải chờ, không áp lực.
+- Chơi hoàn toàn offline.
+- Nhẹ cho điện thoại và pin.
+- Nhạc êm dịu sáng tác riêng cho trò chơi.
+- Có sẵn 16 ngôn ngữ.
+
+QUẢNG CÁO CÔNG BẰNG
+Sagomino miễn phí và chỉ hiển thị ít quảng cáo: biểu ngữ chỉ ở menu và những lần nghỉ ngắn giữa các màn (không bao giờ trong những ván đầu và không bao giờ khi bạn đang chơi). Video luôn do bạn chọn, với nút "Xem quảng cáo" rõ ràng, và mang lại phần thưởng thật như gợi ý, xu nhân đôi hoặc một giao diện dùng thử trong 24 giờ.
+
+Thư giãn, suy nghĩ và lấp đầy hình cùng Sagomino!
+
+RELEASE NOTES:
+Bản phát hành đầu tiên của Sagomino: 2000 câu đố, hình của ngày với chuỗi ngày, nhiệm vụ, sự kiện hằng tuần, 4 chế độ chơi, giao diện, album, thành phố để xây dựng và nhạc thư giãn.

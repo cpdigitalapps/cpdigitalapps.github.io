@@ -1,0 +1,44 @@
+TITLE:
+Sagomino: Puzzle z klocków
+
+SHORT:
+Wypełnij kształt klockami: 2000 relaksujących łamigłówek, offline, bez żyć
+
+FULL:
+Sagomino to relaksująca łamigłówka z klockami o prostym pomyśle: przeciągaj kolorowe elementy do kształtu, aż każde pole będzie wypełnione. Dotknij elementu, aby go obrócić, myśl kilka ruchów naprzód i patrz, jak obrazek ożywa.
+
+2000 ŁAMIGŁÓWEK, KAŻDA MA ROZWIĄZANIE
+Od małych rozgrzewek po duże, podchwytliwe kształty: serca, domy, koty, rakiety, zamki i wiele więcej. Każdy z 2000 poziomów został sprawdzony przez program rozwiązujący, więc rozwiązanie zawsze istnieje. Trudność rośnie powoli, a co 50 poziomów czeka na ciebie poziom z bossem.
+
+POWÓD, BY WRACAĆ CODZIENNIE
+- Kształt dnia: ta sama łamigłówka dla wszystkich, codziennie nowa. Podtrzymuj swoją serię!
+- Codzienny prezent z kalendarzem na 7 dni.
+- 3 zadania dzienne i 1 tygodniowe z nagrodami w monetach.
+- Wydarzenie tygodniowe z 20 tematycznymi poziomami i wyjątkowym motywem w nagrodzie.
+
+WIĘCEJ SPOSOBÓW GRY
+- Na czas: ile kształtów rozwiążesz w 3 minuty?
+- Zen: nieskończone kształty, bez pośpiechu.
+- Wyzwania: stałe szare elementy albo elementy, których nie można obracać.
+
+ZBIERAJ I BUDUJ
+- Zdobywaj do 3 gwiazdek za poziom: bez podpowiedzi i bez cofania elementów.
+- Wydawaj monety na motywy klocków (drewno, szkło, cukierki, klejnoty, pastele) i tła.
+- Odnajdź wszystkie rysunki w albumie.
+- Każda gwiazdka dodaje klocek do twojego miasta: zbuduj 8 budynków.
+- 20 medali do odblokowania.
+
+STWORZONA DO ODPOCZYNKU
+- Bez żyć, bez czekania, bez presji.
+- Gra w pełni offline.
+- Lekka dla telefonu i baterii.
+- Spokojna muzyka skomponowana do gry.
+- Dostępna w 16 językach.
+
+UCZCIWE REKLAMY
+Sagomino jest darmowa i pokazuje niewiele reklam: baner tylko w menu oraz krótkie przerwy między poziomami (nigdy w pierwszych grach i nigdy w trakcie gry). Filmy zawsze są twoim wyborem, z wyraźnym przyciskiem "Obejrzyj reklamę", i dają prawdziwe nagrody, takie jak podpowiedzi, podwójne monety czy motyw do wypróbowania przez 24 godziny.
+
+Odpręż się, pomyśl i wypełniaj kształty w Sagomino!
+
+RELEASE NOTES:
+Pierwsza wersja Sagomino: 2000 łamigłówek, kształt dnia z seriami, zadania, wydarzenia tygodniowe, 4 tryby gry, motywy, album, miasto do zbudowania i relaksująca muzyka.

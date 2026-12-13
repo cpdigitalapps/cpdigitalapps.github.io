@@ -1,0 +1,44 @@
+TITLE:
+Sagomino: Blok Bulmaca Oyunu
+
+SHORT:
+Şekli bloklarla doldur: 2000 rahatlatıcı bulmaca, çevrimdışı, can yok
+
+FULL:
+Sagomino basit bir fikre dayanan rahatlatıcı bir blok bulmacasıdır: renkli parçaları şeklin içine sürükle, tüm kareler dolana kadar devam et. Bir parçaya dokunarak döndür, bir adım önceden düşün ve resmin canlanışını izle.
+
+2000 BULMACA, HEPSİNİN ÇÖZÜMÜ VAR
+Küçük ısınma bulmacalarından büyük ve zorlu şekillere kadar: kalpler, evler, kediler, roketler, kaleler ve çok daha fazlası. 2000 seviyenin her biri bir çözücü tarafından kontrol edildi, yani her zaman bir çözüm vardır. Zorluk yavaş yavaş artar ve her 50 seviyede bir patron seviyesi seni bekler.
+
+HER GÜN GERİ GELMEK İÇİN BİR SEBEP
+- Günün şekli: herkes için aynı bulmaca, her gün yeni. Serini sürdür!
+- 7 günlük takvimli günlük hediye.
+- Jeton ödüllü 3 günlük görev ve 1 haftalık görev.
+- 20 temalı seviye ve ödül olarak özel bir tema sunan haftalık etkinlik.
+
+DAHA FAZLA OYNAMA YOLU
+- Zamana karşı: 3 dakikada kaç şekil çözebilirsin?
+- Zen: sonsuz şekiller, acele yok.
+- Meydan okumalar: sabit gri parçalar veya döndürülemeyen parçalar.
+
+TOPLA VE İNŞA ET
+- Her seviyede en fazla 3 yıldız kazan: ipucu yok, parça geri alma yok.
+- Jetonlarını blok temalarına (ahşap, cam, şeker, mücevher, pastel) ve arka planlara harca.
+- Albümdeki tüm çizimleri bul.
+- Her yıldız şehrine bir blok ekler: 8 bina inşa et.
+- Açılacak 20 madalya.
+
+RAHATLAMAK İÇİN YAPILDI
+- Can yok, bekleme yok, baskı yok.
+- Tamamen çevrimdışı oynanır.
+- Telefonuna ve bataryana hafif.
+- Oyun için bestelenmiş sakin müzik.
+- 16 dilde kullanılabilir.
+
+ADİL REKLAMLAR
+Sagomino ücretsizdir ve az sayıda reklam gösterir: yalnızca menülerde bir banner ve seviyeler arasında kısa molalar (ilk oyunlarında asla, oynarken de asla). Videolar her zaman senin seçimindir, net bir "Reklam izle" düğmesiyle sunulur ve ipucu, çift jeton veya 24 saat deneyebileceğin bir tema gibi gerçek ödüller verir.
+
+Rahatla, düşün ve Sagomino ile şekilleri doldur!
+
+RELEASE NOTES:
+Sagomino ilk sürüm: 2000 bulmaca, seri takibi olan günün şekli, görevler, haftalık etkinlikler, 4 oyun modu, temalar, albüm, inşa edilecek şehir ve rahatlatıcı müzik.
