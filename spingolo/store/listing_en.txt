@@ -1,0 +1,39 @@
+TITLE:
+Spingolo: Push Box Puzzle
+
+SHORT:
+Push the crates onto the flowers: 2000 relaxing puzzles, offline and no lives
+
+FULL:
+Spingolo is a calm push box puzzle. Guide a little badger with a red scarf, push every crate onto a flower and finish the level. You can only push, never pull: think one step ahead!
+
+2000 LEVELS, ALL SOLVABLE
+Every level was solved by a computer that found the fewest moves, so there are no impossible puzzles. Difficulty grows slowly, with a harder level every 5 and an easy one right after, to keep the fun going.
+
+PLAY YOUR WAY
+- Swipe, use the arrows or tap a square to walk there.
+- Free and unlimited Undo.
+- Hint makes the next right push for you, and takes you back if you went the wrong way.
+- A stuck crate flashes red, so you know when to undo.
+- Finish with the fewest moves for 3 stars.
+
+COME BACK EVERY DAY
+- Daily gift and days-in-a-row bonus.
+- A new daily level, the same for everyone.
+- 3 new missions every day.
+- Race against time, Exact moves and 50 Master levels.
+
+YOUR GARDEN AND WARDROBE
+Earn coins and dress the badger with scarves and hats, change the crates and decorate a garden that grows with your stars.
+
+MADE TO RELAX
+- No lives, no waiting.
+- Plays fully offline.
+- Relaxing music composed for the game.
+- Available in 16 languages.
+
+FAIR ADS
+Spingolo is free with a few ads: a banner only in the menus and short breaks between levels (never in your first games). Videos are always your choice, with a clear "Watch an ad" button.
+
+RELEASE NOTES:
+First release of Spingolo: 2000 verified levels, daily level and missions, three challenge modes, wardrobe, garden and relaxing music.

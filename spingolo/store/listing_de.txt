@@ -1,0 +1,39 @@
+TITLE:
+Spingolo: Kisten Schieben
+
+SHORT:
+Schiebe Kisten auf die Blumen: 2000 entspannte Rätsel, offline und ohne Leben
+
+FULL:
+Spingolo ist ein ruhiges Schieberätsel. Führe einen kleinen Dachs mit rotem Schal, schiebe jede Kiste auf eine Blume und schaffe das Level. Du kannst nur schieben, nie ziehen: denk einen Schritt voraus!
+
+2000 LEVEL, ALLE LÖSBAR
+Ein Computer hat jedes Level gelöst und die wenigsten Züge gefunden: keine unlösbaren Rätsel. Die Schwierigkeit steigt langsam, mit einem schwereren Level alle 5 und gleich danach einem leichten.
+
+SPIEL, WIE DU WILLST
+- Wischen, Pfeile benutzen oder auf ein Feld tippen, um dorthin zu laufen.
+- Zurück gratis und ohne Grenzen.
+- Der Tipp macht für dich den nächsten richtigen Schub und bringt dich zurück, wenn du falsch gelaufen bist.
+- Eine festsitzende Kiste blinkt rot: so weißt du, wann du zurückgehen solltest.
+- Schaffe es mit den wenigsten Zügen für 3 Sterne.
+
+KOMM JEDEN TAG WIEDER
+- Tagesgeschenk und Bonus für Tage in Folge.
+- Ein neues Level des Tages, für alle gleich.
+- 3 neue Missionen jeden Tag.
+- Wettlauf gegen die Zeit, Genaue Züge und 50 Meisterlevel.
+
+DEIN GARTEN UND KLEIDERSCHRANK
+Verdiene Münzen, zieh dem Dachs Schals und Hüte an, wechsle die Kisten und schmücke einen Garten, der mit deinen Sternen wächst.
+
+ZUM ENTSPANNEN GEMACHT
+- Keine Leben, kein Warten.
+- Läuft komplett offline.
+- Entspannende Musik, extra für das Spiel komponiert.
+- In 16 Sprachen.
+
+FAIRE WERBUNG
+Spingolo ist kostenlos mit wenig Werbung: ein Banner nur in den Menüs und kurze Pausen zwischen den Leveln (nie in deinen ersten Spielen). Videos sind immer deine Wahl, mit einem klaren Knopf "Werbung ansehen".
+
+RELEASE NOTES:
+Erste Version von Spingolo: 2000 geprüfte Level, Level des Tages und Missionen, drei Herausforderungen, Kleiderschrank, Garten und entspannende Musik.

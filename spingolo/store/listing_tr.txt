@@ -1,0 +1,39 @@
+TITLE:
+Spingolo: Kutu İtme Bulmaca
+
+SHORT:
+Kutuları çiçeklerin üstüne it: 2000 rahatlatıcı bulmaca, internetsiz ve can yok
+
+FULL:
+Spingolo, kutu ittiğin sakin bir bulmaca oyunu. Kırmızı atkılı küçük bir porsuğu yönet, her kutuyu bir çiçeğin üstüne it ve seviyeyi bitir. Sadece itebilirsin, asla çekemezsin: bir adım önden düşün!
+
+2000 SEVİYE, HEPSİ ÇÖZÜLEBİLİR
+Her seviyeyi bir bilgisayar çözdü ve en az hamleyi buldu: imkansız bulmaca yok. Zorluk yavaşça artar; her 5 seviyede bir daha zor bir seviye, hemen ardından kolay bir seviye gelir.
+
+İSTEDİĞİN GİBİ OYNA
+- Kaydır, okları kullan ya da gitmek istediğin kareye dokun.
+- Ücretsiz ve sınırsız Geri al.
+- İpucu senin yerine doğru itişi yapar, yanlış yoldaysan seni geri götürür.
+- Sıkışan kutu kırmızı yanıp söner: ne zaman geri alacağını bilirsin.
+- 3 yıldız için en az hamleyle bitir.
+
+HER GÜN GEL
+- Günün hediyesi ve üst üste günler için ödül.
+- Herkes için aynı, yeni bir günün seviyesi.
+- Her gün 3 yeni görev.
+- Zamana karşı, Tam hamle ve 50 usta seviyesi.
+
+BAHÇEN VE GARDIROBUN
+Altın kazan, porsuğa atkı ve şapka giydir, kutuları değiştir ve yıldızlarınla büyüyen bir bahçeyi süsle.
+
+RAHATLAMAK İÇİN
+- Can yok, bekleme yok.
+- Tamamen internetsiz çalışır.
+- Oyun için bestelenmiş rahatlatıcı müzik.
+- 16 dilde.
+
+ADİL REKLAMLAR
+Spingolo ücretsizdir ve az reklam gösterir: sadece menülerde bir banner ve seviyeler arasında kısa molalar (ilk oyunlarında asla). Videolar her zaman senin seçimin, net bir "Reklam izle" düğmesiyle.
+
+RELEASE NOTES:
+Spingolo'nun ilk sürümü: 2000 doğrulanmış seviye, günün seviyesi ve görevler, üç meydan okuma, gardırop, bahçe ve rahatlatıcı müzik.

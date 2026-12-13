@@ -1,0 +1,39 @@
+TITLE:
+Spingolo: Đẩy Thùng
+
+SHORT:
+Đẩy thùng lên hoa: 2000 câu đố thư giãn, chơi offline, không mạng sống
+
+FULL:
+Spingolo là trò chơi đẩy thùng nhẹ nhàng. Điều khiển chú lửng nhỏ quàng khăn đỏ, đẩy từng thùng lên một bông hoa để qua màn. Bạn chỉ có thể đẩy, không thể kéo: hãy tính trước một bước!
+
+2000 MÀN, MÀN NÀO CŨNG GIẢI ĐƯỢC
+Máy tính đã giải từng màn và tìm ra số bước ít nhất: không có câu đố bất khả thi. Độ khó tăng dần, cứ 5 màn có một màn khó hơn và ngay sau đó là một màn dễ.
+
+CHƠI THEO CÁCH CỦA BẠN
+- Vuốt, dùng phím mũi tên hoặc chạm vào một ô để đi tới đó.
+- Hoàn tác miễn phí, không giới hạn.
+- Gợi ý sẽ đẩy giúp bạn bước đúng tiếp theo và đưa bạn quay lại nếu đi sai.
+- Thùng bị kẹt sẽ nháy đỏ: bạn biết khi nào cần hoàn tác.
+- Hoàn thành với số bước ít nhất để được 3 sao.
+
+QUAY LẠI MỖI NGÀY
+- Quà mỗi ngày và thưởng cho các ngày liên tiếp.
+- Màn hôm nay mới, giống nhau cho mọi người.
+- 3 nhiệm vụ mới mỗi ngày.
+- Đua với thời gian, Đúng số bước và 50 màn bậc thầy.
+
+KHU VƯỜN VÀ TỦ ĐỒ
+Kiếm xu, mặc khăn và mũ cho chú lửng, đổi kiểu thùng và trang trí khu vườn lớn lên theo số sao của bạn.
+
+ĐỂ THƯ GIÃN
+- Không mạng sống, không chờ đợi.
+- Chơi hoàn toàn offline.
+- Nhạc thư giãn sáng tác riêng cho trò chơi.
+- Có 16 ngôn ngữ.
+
+QUẢNG CÁO CÔNG BẰNG
+Spingolo miễn phí với ít quảng cáo: banner chỉ ở menu và vài lần nghỉ ngắn giữa các màn (không bao giờ trong những lần chơi đầu). Video luôn do bạn chọn, với nút rõ ràng "Xem quảng cáo".
+
+RELEASE NOTES:
+Phiên bản đầu tiên của Spingolo: 2000 màn đã kiểm tra, màn hôm nay và nhiệm vụ, ba thử thách, tủ đồ, khu vườn và nhạc thư giãn.

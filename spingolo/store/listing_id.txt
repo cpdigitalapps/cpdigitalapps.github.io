@@ -1,0 +1,39 @@
+TITLE:
+Spingolo: Dorong Peti
+
+SHORT:
+Dorong peti ke atas bunga: 2000 teka-teki santai, offline dan tanpa nyawa
+
+FULL:
+Spingolo adalah teka-teki santai mendorong peti. Pandu seekor luak kecil bersyal merah, dorong setiap peti ke atas bunga dan selesaikan levelnya. Kamu hanya bisa mendorong, tidak bisa menarik: pikirkan satu langkah ke depan!
+
+2000 LEVEL, SEMUA BISA DISELESAIKAN
+Komputer sudah menyelesaikan setiap level dan menemukan langkah paling sedikit: tidak ada teka-teki yang mustahil. Kesulitan naik perlahan, dengan level lebih sulit setiap 5 level dan level mudah tepat sesudahnya.
+
+MAIN SESUKAMU
+- Geser, pakai panah, atau ketuk kotak untuk berjalan ke sana.
+- Batal gratis tanpa batas.
+- Petunjuk melakukan dorongan benar berikutnya dan membawamu kembali jika salah jalan.
+- Peti yang macet berkedip merah: kamu tahu kapan harus membatalkan.
+- Selesaikan dengan langkah paling sedikit untuk 3 bintang.
+
+KEMBALI SETIAP HARI
+- Hadiah harian dan bonus hari berturut-turut.
+- Level harian baru, sama untuk semua.
+- 3 misi baru setiap hari.
+- Balapan waktu, Langkah pas, dan 50 level master.
+
+TAMAN DAN LEMARIMU
+Kumpulkan koin, dandani luak dengan syal dan topi, ganti petinya, dan hias taman yang tumbuh bersama bintangmu.
+
+DIBUAT UNTUK SANTAI
+- Tanpa nyawa, tanpa menunggu.
+- Berjalan sepenuhnya offline.
+- Musik santai yang dibuat untuk game ini.
+- Tersedia dalam 16 bahasa.
+
+IKLAN YANG ADIL
+Spingolo gratis dengan sedikit iklan: banner hanya di menu dan jeda singkat antar level (tidak pernah di permainan pertamamu). Video selalu pilihanmu, dengan tombol jelas "Tonton iklan".
+
+RELEASE NOTES:
+Versi pertama Spingolo: 2000 level terverifikasi, level harian dan misi, tiga tantangan, lemari, taman, dan musik santai.

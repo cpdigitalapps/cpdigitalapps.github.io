@@ -1,0 +1,39 @@
+TITLE:
+Spingolo: Pchaj Skrzynie
+
+SHORT:
+Pchaj skrzynie na kwiaty: 2000 relaksujących łamigłówek, offline i bez żyć
+
+FULL:
+Spingolo to spokojna łamigłówka z pchaniem skrzyń. Prowadź małego borsuka w czerwonym szaliku, wepchnij każdą skrzynię na kwiat i ukończ poziom. Możesz tylko pchać, nigdy ciągnąć: myśl krok do przodu!
+
+2000 POZIOMÓW, KAŻDY DO ROZWIĄZANIA
+Komputer rozwiązał każdy poziom i znalazł najmniejszą liczbę ruchów: żadnych niemożliwych łamigłówek. Trudność rośnie powoli, co 5 poziomów trudniejszy, a zaraz po nim łatwy.
+
+GRAJ PO SWOJEMU
+- Przesuwaj palcem, używaj strzałek albo dotknij pola, aby tam dojść.
+- Cofnij za darmo i bez limitu.
+- Podpowiedź wykona za ciebie następne dobre pchnięcie i cofnie cię, jeśli zboczyłeś z drogi.
+- Zablokowana skrzynia miga na czerwono: wiesz, kiedy cofnąć.
+- Skończ najmniejszą liczbą ruchów, by zdobyć 3 gwiazdki.
+
+WRACAJ CODZIENNIE
+- Dzienny prezent i bonus za dni z rzędu.
+- Nowy poziom dnia, taki sam dla wszystkich.
+- 3 nowe misje każdego dnia.
+- Wyścig z czasem, Dokładne ruchy i 50 poziomów mistrza.
+
+TWÓJ OGRÓD I SZAFA
+Zdobywaj monety, ubieraj borsuka w szaliki i czapki, zmieniaj skrzynie i ozdabiaj ogród, który rośnie razem z twoimi gwiazdkami.
+
+DLA RELAKSU
+- Bez żyć, bez czekania.
+- Działa w pełni offline.
+- Relaksująca muzyka skomponowana do gry.
+- 16 języków.
+
+UCZCIWE REKLAMY
+Spingolo jest darmowe i ma mało reklam: baner tylko w menu i krótkie przerwy między poziomami (nigdy w pierwszych grach). Filmy to zawsze twój wybór, z wyraźnym przyciskiem "Obejrzyj reklamę".
+
+RELEASE NOTES:
+Pierwsza wersja Spingolo: 2000 sprawdzonych poziomów, poziom dnia i misje, trzy wyzwania, szafa, ogród i relaksująca muzyka.
