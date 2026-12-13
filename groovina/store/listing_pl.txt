@@ -1,0 +1,49 @@
+TITLE (max 30)
+Groovina: Muzyka i Beaty
+
+SHORT DESCRIPTION (max 80)
+Twórz beaty i piosenki w każdym gatunku: pady, piano roll, wokal, offline
+
+FULL DESCRIPTION (max 4000)
+Twórz własną muzykę w dowolnym gatunku, nawet jeśli nie znasz nut. Groovina to kompletne studio muzyczne w telefonie: perkusja, bas, akordy, melodie i Twój głos, ścieżka po ścieżce. Wszystko działa offline, piosenki zapisują się same, a eksport jest darmowy.
+
+START JEDNYM DOTKNIĘCIEM
+Wybierz gatunek, a gotowy podkład zacznie grać: Pop, Rock, Trap, House, Lo-fi, Techno, Jazz, Reggaeton, Blues, Trance, EDM, Acid, Drum & bass, Dubstep, Synthwave, Afrobeat, K-pop, Italian rap i Soundtrack. Potem zmień wszystko, co chcesz.
+
+PRAWDZIWE STUDIO, PROSTE W OBSŁUDZE
+• Siatka perkusji: dotykaj pól, aby układać stopę, werbel, clap i hi-haty, z siłą uderzenia dla każdego dźwięku
+• Piano roll: rysuj nuty, przeciągaj, by je wydłużyć lub przesunąć, zmieniaj oktawę
+• Części utworu: Intro, Verse, Chorus, Bridge, Drop i Outro; kopiuj, wklejaj, duplikuj i przesuwaj
+• Cofnij i ponów dla każdej zmiany
+• Mikser dla każdej ścieżki: głośność, lewo/prawo, pogłos, echo, filtr i przester
+
+GRAJ NA ŻYWO
+• 16 kolorowych padów z perkusją, risersami, impactami i akordami
+• Klawiatura tylko z dźwiękami Twojej skali: każdy klawisz brzmi dobrze
+• Gdy utwór gra, to, co zagrasz, zapisuje się na ścieżce
+
+POMYSŁY, GDY UTKNIESZ
+Przycisk Pomysł pisze nową melodię, linię basu lub rytm, zawsze w dobrej tonacji. 5 darmowych pomysłów dziennie.
+
+ŚPIEWAJ DO SWOJEGO UTWORU
+Nagraj głos na podkładzie (zalecane słuchawki) i dodaj efekt: Autotune, Robot lub Radio.
+
+DŹWIĘKI ELEKTRONICZNE
+Supersaw, akordy trance, plucki, bas acid, sub bas, rozmarzone pady, risery i impacty, wszystko z własnego syntezatora aplikacji.
+
+UCZ SIĘ GRAJĄC
+Krótki kurs wyjaśnia takty, rytm, bas i akordy, melodię, części utworu i miksowanie, a do każdej lekcji jest przykład do wypróbowania. Codzienne wyzwanie podaje gatunek i regułę: skończ w 3 minuty i utrzymaj serię.
+
+EKSPORT I UDOSTĘPNIANIE
+Zapisz utwór jako plik audio w folderze Muzyka i udostępnij jednym dotknięciem. Wysokiej jakości WAV 24 bit odblokujesz, oglądając reklamę.
+
+DARMOWA, Z REKLAMAMI, KTÓRE WYBIERASZ
+Groovina jest darmowa. Aplikację wspierają małe banery. Filmy zawsze są Twoim wyborem: dodatkowe pomysły, pakiety dźwięków na 24 godziny, eksport wysokiej jakości lub 30 minut bez reklam. Podstawowe dźwięki i zwykły eksport są zawsze za darmo.
+
+PRYWATNIE
+Bez konta, bez logowania. Piosenki i nagrania zostają w Twoim telefonie. Mikrofon jest używany tylko po naciśnięciu Nagrywaj.
+
+Dostępna w 16 językach.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Groovina: studio muzyczne z 19 gatunkami, siatką perkusji, piano roll, częściami utworu, mikserem, padami, klawiaturą skali, nagrywaniem wokalu z Autotune, minikursem, codziennym wyzwaniem i darmowym eksportem.

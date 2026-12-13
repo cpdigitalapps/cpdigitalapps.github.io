@@ -1,0 +1,49 @@
+TITLE (max 30)
+Groovina: Música e Beats
+
+SHORT DESCRIPTION (max 80)
+Crie beats e músicas de qualquer gênero. Piano roll, voz, offline e grátis
+
+FULL DESCRIPTION (max 4000)
+Crie sua própria música em qualquer gênero, mesmo sem saber ler partitura. O Groovina é um estúdio musical completo para o seu celular: bateria, baixo, acordes, melodias e a sua própria voz, faixa por faixa. Tudo funciona offline, suas músicas se salvam sozinhas e exportar é grátis.
+
+COMECE COM UM TOQUE
+Escolha um gênero e uma base pronta começa a tocar: Pop, Rock, Trap, House, Lo-fi, Techno, Jazz, Reggaeton, Blues, Trance, EDM, Acid, Drum & bass, Dubstep, Synthwave, Afrobeat, K-pop, rap italiano e trilha sonora. Depois mude tudo o que quiser.
+
+UM ESTÚDIO DE VERDADE, FÁCIL DE USAR
+• Grade de bateria: toque nas casas para colocar bumbos, caixas, palmas e hi-hats, com intensidade para cada batida
+• Piano roll: desenhe notas, arraste para alongar ou mover, troque de oitava
+• Partes da música: Intro, Verso, Refrão, Ponte, Drop e Final; copie, cole, duplique e mova
+• Desfazer e refazer em cada mudança
+• Mixer para cada faixa: volume, esquerda/direita, reverb, eco, filtro e distorção
+
+TOQUE AO VIVO
+• 16 pads coloridos com bateria, subidas, impactos e acordes
+• Um teclado só com as notas da sua escala: todas as teclas soam bem
+• Enquanto a música toca, o que você toca é gravado na faixa
+
+IDEIAS QUANDO VOCÊ TRAVAR
+O botão Ideia escreve uma melodia, uma linha de baixo ou um ritmo novos, sempre na tonalidade certa. 5 ideias grátis por dia.
+
+CANTE NA SUA MÚSICA
+Grave sua voz sobre o beat (de preferência com fones) e adicione um efeito: Autotune, Robot ou Radio.
+
+SONS ELETRÔNICOS
+Supersaw, acordes trance, plucks, baixo acid, sub bass, pads sonhadores, subidas e impactos, tudo feito pelo sintetizador do próprio app.
+
+APRENDA ENQUANTO TOCA
+Um curso curto explica compassos, ritmo, baixo e acordes, melodia, partes da música e mixagem, cada um com um exemplo para testar. Um desafio diário dá a você um gênero e uma regra: termine em 3 minutos e mantenha a sua sequência.
+
+EXPORTE E COMPARTILHE
+Salve sua música como arquivo de áudio na pasta Música e compartilhe com um toque. O WAV de alta qualidade em 24 bits é liberado assistindo a um anúncio.
+
+GRÁTIS, COM ANÚNCIOS QUE VOCÊ ESCOLHE
+O Groovina é grátis. Pequenos banners apoiam o app. Os vídeos são sempre uma escolha sua: ideias extras, pacotes de sons por 24 horas, exportação de alta qualidade ou 30 minutos sem anúncios. Os sons básicos e a exportação normal são sempre grátis.
+
+PRIVADO
+Sem conta, sem login. Suas músicas e gravações ficam no seu celular. O microfone só é usado quando você aperta Gravar.
+
+Disponível em 16 idiomas.
+
+RELEASE NOTES (max 500)
+Primeira versão do Groovina: um estúdio musical com 19 gêneros, grade de bateria, piano roll, partes da música, mixer, pads, teclado de escala, gravação de voz com Autotune, um minicurso, desafio diário e exportação grátis.

@@ -1,0 +1,49 @@
+TITLE (max 30)
+Groovina: Buat Musik & Beat
+
+SHORT DESCRIPTION (max 80)
+Buat beat dan lagu semua genre: drum pad, piano roll, vokal, offline, gratis
+
+FULL DESCRIPTION (max 4000)
+Buat musikmu sendiri di genre apa pun, meski kamu tidak bisa membaca not. Groovina adalah studio musik lengkap di ponselmu: drum, bass, chord, melodi, dan suaramu sendiri, track demi track. Semuanya berjalan offline, lagumu tersimpan otomatis, dan ekspor gratis.
+
+MULAI DENGAN SATU KETUKAN
+Pilih genre dan musik dasar siap pakai langsung berputar: Pop, Rock, Trap, House, Lo-fi, Techno, Jazz, Reggaeton, Blues, Trance, EDM, Acid, Drum & bass, Dubstep, Synthwave, Afrobeat, K-pop, Italian rap, dan Soundtrack. Setelah itu ubah apa saja sesukamu.
+
+STUDIO SUNGGUHAN, MUDAH DIPAKAI
+• Grid drum: ketuk kotak untuk menaruh kick, snare, clap, dan hi-hat, dengan kekuatan pukulan untuk tiap bunyi
+• Piano roll: gambar not, geser untuk memperpanjang atau memindahkannya, ganti oktaf
+• Bagian lagu: Intro, Verse, Chorus, Bridge, Drop, dan Outro; salin, tempel, gandakan, dan pindahkan
+• Urungkan dan ulangi untuk setiap perubahan
+• Mixer untuk setiap track: volume, kiri/kanan, reverb, echo, filter, dan distorsi
+
+MAIN LANGSUNG
+• 16 pad berwarna dengan drum, riser, impact, dan chord
+• Keyboard yang hanya berisi not dari skalamu: setiap tuts terdengar enak
+• Saat lagu diputar, apa yang kamu mainkan langsung tertulis di track
+
+IDE SAAT BUNTU
+Tombol Ide menulis melodi, garis bass, atau beat baru, selalu dalam nada yang pas. 5 ide gratis setiap hari.
+
+NYANYI DI ATAS LAGUMU
+Rekam suaramu di atas beat (disarankan memakai headphone) dan tambahkan efek: Autotune, Robot, atau Radio.
+
+SUARA ELEKTRONIK
+Supersaw, chord trance, pluck, acid bass, sub bass, pad melayang, riser, dan impact, semuanya dibuat oleh synthesizer milik aplikasi ini.
+
+BELAJAR SAMBIL BERMAIN
+Kursus singkat menjelaskan birama, ritme, bass dan chord, melodi, bagian lagu, dan mixing, masing-masing dengan contoh untuk dicoba. Tantangan harian memberimu genre dan aturan: selesaikan dalam 3 menit dan jaga rentetan harimu.
+
+EKSPOR DAN BAGIKAN
+Simpan lagumu sebagai file audio di folder Musik dan bagikan dengan satu ketukan. WAV 24-bit berkualitas tinggi dibuka dengan menonton iklan.
+
+GRATIS, DENGAN IKLAN PILIHANMU
+Groovina gratis. Iklan banner kecil mendukung aplikasi ini. Video selalu pilihanmu: ide tambahan, paket suara selama 24 jam, ekspor kualitas tinggi, atau 30 menit tanpa iklan. Suara dasar dan ekspor biasa selalu gratis.
+
+PRIVAT
+Tanpa akun, tanpa login. Lagu dan rekamanmu tetap di ponselmu. Mikrofon hanya dipakai saat kamu menekan Rekam.
+
+Tersedia dalam 16 bahasa.
+
+RELEASE NOTES (max 500)
+Versi pertama Groovina: studio musik dengan 19 genre, grid drum, piano roll, bagian lagu, mixer, pad, keyboard skala, rekaman vokal dengan Autotune, kursus mini, tantangan harian, dan ekspor gratis.

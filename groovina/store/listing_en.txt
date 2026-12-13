@@ -1,0 +1,49 @@
+TITLE (max 30)
+Groovina: Disco Music Maker
+
+SHORT DESCRIPTION (max 80)
+Make beats and songs in any genre, drum pads, piano roll, vocals, offline, free
+
+FULL DESCRIPTION (max 4000)
+Make your own music in any genre, even if you can't read music. Groovina is a complete music studio for your phone: drums, bass, chords, melodies and your own voice, track by track. Everything works offline, your songs save themselves, and exporting is free.
+
+START IN ONE TAP
+Pick a genre and a ready-made base starts playing: Pop, Rock, Trap, House, Lo-fi, Techno, Jazz, Reggaeton, Blues, Trance, EDM, Acid, Drum & bass, Dubstep, Synthwave, Afrobeat, K-pop, Italian rap and Soundtrack. Then change everything you like.
+
+A REAL STUDIO, SIMPLE TO USE
+• Drum grid: tap the cells to place kicks, snares, claps and hi-hats, with velocity for every hit
+• Piano roll: draw notes, drag to lengthen or move them, change octave
+• Song parts: Intro, Verse, Chorus, Bridge, Drop and Outro, copy, paste, duplicate and move them
+• Undo and redo for every change
+• Mixer for every track: volume, left/right, reverb, echo, filter and distortion
+
+PLAY LIVE
+• 16 colorful pads with drums, risers, impacts and chords
+• A keyboard with only the notes of your scale: every key sounds good
+• While the song plays, what you play is written into the track
+
+IDEAS WHEN YOU ARE STUCK
+The Idea button writes a new melody, bass line or beat, always in the right key. 5 free ideas every day.
+
+SING ON YOUR SONG
+Record your voice over the beat (headphones recommended) and add an effect: Autotune, Robot or Radio.
+
+ELECTRONIC SOUNDS
+Supersaw, trance chords, plucks, acid bass, sub bass, dreamy pads, risers and impacts, all made by the app's own synthesizer.
+
+LEARN AS YOU PLAY
+A short course explains bars, rhythm, bass and chords, melody, song parts and mixing, each with an example to try. A daily challenge gives you a genre and a rule: finish in 3 minutes and keep your streak going.
+
+EXPORT AND SHARE
+Save your song as an audio file in your Music folder and share it in one tap. High quality 24-bit WAV is unlocked by watching an ad.
+
+FREE, WITH ADS YOU CHOOSE
+Groovina is free. Small banner ads support the app. Videos are always your choice: extra ideas, sound packs for 24 hours, high quality export or 30 minutes without ads. Basic sounds and normal export are always free.
+
+PRIVATE
+No account, no sign-in. Your songs and recordings stay on your phone. The microphone is used only when you press Record.
+
+Available in 16 languages.
+
+RELEASE NOTES (max 500)
+First version of Groovina: a music studio with 19 genres, drum grid, piano roll, song parts, mixer, pads, scale keyboard, vocal recording with Autotune, a mini course, daily challenge and free export.

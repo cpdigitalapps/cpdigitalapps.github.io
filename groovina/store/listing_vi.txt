@@ -1,0 +1,49 @@
+TITLE (max 30)
+Groovina: Làm nhạc & Beat
+
+SHORT DESCRIPTION (max 80)
+Làm beat và bài hát mọi thể loại, drum pad, piano roll, thu giọng hát, offline
+
+FULL DESCRIPTION (max 4000)
+Tự làm nhạc ở bất kỳ thể loại nào, kể cả khi bạn không biết đọc nhạc. Groovina là một phòng thu hoàn chỉnh trên điện thoại: trống, bass, hợp âm, giai điệu và giọng hát của bạn, từng track một. Mọi thứ hoạt động offline, bài hát tự động lưu và việc xuất file hoàn toàn miễn phí.
+
+BẮT ĐẦU CHỈ VỚI MỘT CHẠM
+Chọn một thể loại và nền nhạc dựng sẵn sẽ phát ngay: Pop, Rock, Trap, House, Lo-fi, Techno, Jazz, Reggaeton, Blues, Trance, EDM, Acid, Drum & bass, Dubstep, Synthwave, Afrobeat, K-pop, rap Ý và nhạc phim (Soundtrack). Sau đó bạn muốn thay đổi gì cũng được.
+
+PHÒNG THU THẬT, DỄ DÙNG
+• Lưới trống: chạm vào ô để đặt kick, snare, clap và hi-hat, mỗi nhịp có độ mạnh riêng
+• Piano roll: vẽ nốt, kéo để kéo dài hoặc di chuyển, đổi quãng tám
+• Các phần của bài: Intro, Verse, Chorus, Bridge, Drop và Outro, có thể sao chép, dán, nhân đôi và di chuyển
+• Hoàn tác và làm lại cho mọi thay đổi
+• Mixer cho từng track: âm lượng, trái/phải, reverb, echo, filter và distortion
+
+CHƠI TRỰC TIẾP
+• 16 pad nhiều màu với trống, riser, impact và hợp âm
+• Bàn phím chỉ có các nốt của giọng đã chọn: phím nào bấm cũng hay
+• Khi bài đang phát, những gì bạn chơi sẽ được ghi vào track
+
+Ý TƯỞNG KHI BÍ
+Nút Idea tạo ra giai điệu, đường bass hoặc beat mới, luôn đúng tông. Mỗi ngày có 5 ý tưởng miễn phí.
+
+HÁT TRÊN BÀI CỦA BẠN
+Thu giọng hát lên beat (nên dùng tai nghe) và thêm hiệu ứng: Autotune, Robot hoặc Radio.
+
+ÂM THANH ĐIỆN TỬ
+Supersaw, hợp âm trance, pluck, acid bass, sub bass, pad mơ màng, riser và impact, tất cả do bộ tổng hợp âm thanh của ứng dụng tạo ra.
+
+VỪA CHƠI VỪA HỌC
+Một khóa học ngắn giải thích ô nhịp, tiết tấu, bass và hợp âm, giai điệu, các phần của bài và cách mix, mỗi bài đều có ví dụ để thử. Thử thách mỗi ngày đưa ra một thể loại và một quy tắc: hoàn thành trong 3 phút và giữ chuỗi ngày liên tiếp.
+
+XUẤT FILE VÀ CHIA SẺ
+Lưu bài hát thành file âm thanh trong thư mục Music và chia sẻ chỉ với một chạm. WAV 24 bit chất lượng cao được mở khóa bằng cách xem một quảng cáo.
+
+MIỄN PHÍ, QUẢNG CÁO DO BẠN CHỌN
+Groovina miễn phí. Các banner quảng cáo nhỏ giúp duy trì ứng dụng. Video luôn do bạn quyết định xem hay không: thêm ý tưởng, gói âm thanh dùng 24 giờ, xuất chất lượng cao hoặc 30 phút không quảng cáo. Âm thanh cơ bản và xuất file thông thường luôn miễn phí.
+
+RIÊNG TƯ
+Không cần tài khoản, không cần đăng nhập. Bài hát và bản thu nằm ngay trên điện thoại của bạn. Micro chỉ được dùng khi bạn nhấn Ghi âm.
+
+Có sẵn trong 16 ngôn ngữ.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Groovina: phòng thu âm nhạc với 19 thể loại, lưới trống, piano roll, các phần của bài, mixer, pad, bàn phím theo giọng, thu giọng hát với Autotune, khóa học nhỏ, thử thách mỗi ngày và xuất file miễn phí.
