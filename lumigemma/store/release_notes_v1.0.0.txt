@@ -1,0 +1,48 @@
+<en-US>
+First release of Lumigemma: 15000 levels in 150 crystal mines, three goals (gems, rocks, score), daily gift, missions, rare gem collection, crystal grotto, Endless mode and new music.
+</en-US>
+<it-IT>
+Prima versione di Lumigemma: 15000 livelli in 150 miniere di cristallo, tre obiettivi (gemme, rocce, punti), regalo del giorno, missioni, collezione di gemme rare, grotta di cristallo, modalità Senza fine e musiche nuove.
+</it-IT>
+<es-ES>
+Primera versión de Lumigemma: 15000 niveles en 150 minas de cristal, tres objetivos (gemas, rocas, puntos), regalo diario, misiones, colección de gemas raras, gruta de cristal, modo Sin fin y música nueva.
+</es-ES>
+<fr-FR>
+Première version de Lumigemma: 15000 niveaux dans 150 mines de cristal, trois objectifs (gemmes, rochers, score), cadeau du jour, missions, collection de gemmes rares, grotte de cristal, mode Sans fin et nouvelle musique.
+</fr-FR>
+<de-DE>
+Erste Version von Lumigemma: 15000 Level in 150 Kristallminen, drei Ziele (Edelsteine, Felsen, Punkte), Tagesgeschenk, Missionen, Sammlung seltener Edelsteine, Kristallgrotte, Endlos-Modus und neue Musik.
+</de-DE>
+<pt-BR>
+Primeira versão do Lumigemma: 15000 fases em 150 minas de cristal, três objetivos (gemas, rochas, pontos), presente diário, missões, coleção de gemas raras, gruta de cristal, modo Sem fim e músicas novas.
+</pt-BR>
+<ru-RU>
+Первый выпуск Lumigemma: 15000 уровней в 150 кристальных шахтах, три вида целей (самоцветы, камни, очки), подарок дня, задания, коллекция редких самоцветов, кристальная пещера, бесконечный режим и новая музыка.
+</ru-RU>
+<tr-TR>
+Lumigemma'nın ilk sürümü: 150 kristal madende 15000 seviye, üç hedef (mücevher, kaya, puan), günlük hediye, görevler, nadir mücevher koleksiyonu, kristal mağara, Sonsuz mod ve yeni müzikler.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Lumigemma: 15000 poziomów w 150 kryształowych kopalniach, trzy cele (klejnoty, skały, punkty), prezent dnia, misje, kolekcja rzadkich klejnotów, kryształowa grota, tryb bez końca i nowa muzyka.
+</pl-PL>
+<nl-NL>
+Eerste versie van Lumigemma: 15000 levels in 150 kristalmijnen, drie doelen (edelstenen, rotsen, score), dagelijks cadeau, missies, collectie zeldzame edelstenen, kristalgrot, eindeloze modus en nieuwe muziek.
+</nl-NL>
+<uk>
+Перший випуск Lumigemma: 15000 рівнів у 150 кришталевих шахтах, три види цілей (самоцвіти, каміння, очки), подарунок дня, завдання, колекція рідкісних самоцвітів, кришталева печера, нескінченний режим і нова музика.
+</uk>
+<id>
+Rilis pertama Lumigemma: 15000 level di 150 tambang kristal, tiga tujuan (permata, batu, skor), hadiah harian, misi, koleksi permata langka, gua kristal, mode Tanpa akhir, dan musik baru.
+</id>
+<vi>
+Bản phát hành đầu tiên của Lumigemma: 15000 màn trong 150 mỏ pha lê, ba loại mục tiêu (đá quý, đá, điểm số), quà mỗi ngày, nhiệm vụ, bộ sưu tập đá quý hiếm, hang pha lê, chế độ không giới hạn và nhạc mới.
+</vi>
+<ja-JP>
+Lumigemma初のリリース:150のクリスタル鉱山に15000レベル、3種類の目標(宝石、岩、スコア)、デイリーギフト、ミッション、レア宝石コレクション、クリスタルの洞窟、エンドレスモード、新しい音楽。
+</ja-JP>
+<ko-KR>
+Lumigemma 첫 출시: 150개 수정 광산에 15000개 레벨, 세 가지 목표(보석, 바위, 점수), 일일 선물, 미션, 희귀 보석 수집, 수정 동굴, 무한 모드, 새로운 음악.
+</ko-KR>
+<zh-CN>
+Lumigemma首次发布：150座水晶矿山中的15000个关卡，三种目标（宝石、岩石、分数），每日礼物，任务，稀有宝石收集，水晶洞穴，无尽模式和全新音乐。
+</zh-CN>
