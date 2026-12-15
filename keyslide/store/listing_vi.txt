@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Trượt Khối Giải Đố
+
+SHORT:
+Trượt khối, giải thoát chìa khóa: 2000 câu đố, nhẹ, offline, không tốn mạng
+
+FULL:
+Keyslide là trò giải đố trượt khối nhẹ nhàng và thông minh. Trượt các khối gỗ lên, xuống, trái, phải để mở đường, rồi đưa khối chìa khóa đỏ tới lối ra. Dễ làm quen, khó thành thạo: mỗi câu đố chỉ có một mục tiêu nhưng có nhiều cách để đạt được.
+
+2000 MÀN CHƠI
+Hai mươi thế giới với những câu đố ngắn, đã tay, từ 2 nước đi đến 35 nước đi. Độ khó tăng dần, thỉnh thoảng có màn khó hơn và ngay sau đó là một màn dễ. Mọi màn đều được trình giải kiểm tra: không có câu đố bất khả thi. Hoàn thành với số nước đi tối thiểu để nhận 3 sao.
+
+MỖI NGÀY MỘT CÂU ĐỐ MỚI
+- Câu đố hằng ngày: cùng một câu đố cho mọi người mỗi ngày. Giải xong nhận 50 xu và chia sẻ kết quả với bạn bè.
+- Chuỗi ngày chơi liên tiếp và quà 7 ngày tăng dần mỗi ngày.
+- 3 nhiệm vụ mới mỗi ngày.
+
+NHIỀU CÁCH CHƠI HƠN
+- Đua thời gian: giải càng nhiều màn càng tốt trong 3 phút.
+- Giới hạn nước đi: giải mỗi màn trong số nước tối thiểu cộng thêm 2. Bạn đi được bao xa?
+- Zen: các màn thư giãn, không đồng hồ, không tính điểm.
+- Bậc thầy: 200 màn khó với các khối xám không bao giờ di chuyển.
+
+SƯU TẦM VÀ MỞ KHÓA
+- 8 giao diện bàn chơi mở bằng sao: gỗ, băng, đá cẩm thạch, neon, kẹo, vàng và nhiều hơn nữa.
+- 8 kiểu chìa khóa để mua bằng xu.
+- 50 huy chương để giành lấy.
+
+SINH RA ĐỂ THƯ GIÃN TÂM TRÍ
+- Không tốn mạng, không chờ đợi, không vội vàng.
+- Hoàn tác, chơi lại và gợi ý chỉ ra nước đi tiếp theo tốt nhất.
+- Chơi hoàn toàn offline, nhẹ cho điện thoại và pin.
+- Nhạc nhẹ nhàng được làm riêng cho trò chơi, có thể tắt.
+- Có sẵn 16 ngôn ngữ.
+
+QUẢNG CÁO CÔNG BẰNG
+Keyslide miễn phí. Một biểu ngữ nhỏ nằm ở cuối màn hình, bên dưới bàn chơi, và quảng cáo ngắn chỉ xuất hiện giữa các màn. Video luôn do bạn lựa chọn, qua nút "Xem quảng cáo", và mang lại phần thưởng thật như thêm xu hoặc gợi ý.
+
+Trượt, suy nghĩ và mở lối ra cùng Keyslide!
+
+RELEASE NOTES:
+Phiên bản đầu tiên của Keyslide: 2000 màn chơi, câu đố hằng ngày, nhiệm vụ, đua thời gian, giới hạn nước đi, chế độ Zen và Bậc thầy, 8 giao diện bàn chơi, 8 kiểu chìa khóa và 50 huy chương.

@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Sliding Block Puzzle
+
+SHORT:
+Slide the blocks and free the key: 2000 logic puzzles, light, offline, no lives
+
+FULL:
+Keyslide is a calm and clever sliding block puzzle. Slide the wooden blocks up, down, left and right to open a path, then guide the red key block to the exit. Easy to learn, hard to master: every puzzle has one goal and many ways to get there.
+
+2000 LEVELS
+Twenty worlds of short, satisfying puzzles, from 2 moves to 35. The difficulty grows slowly, with harder levels now and then and an easy one right after. Every level was checked by a solver: no impossible puzzles. Solve it in the minimum number of moves to earn 3 stars.
+
+A NEW PUZZLE EVERY DAY
+- Daily puzzle: the same puzzle for everyone, every day. Solve it for 50 coins and share your result with friends.
+- Daily streak and a 7-day gift that grows every day.
+- 3 new missions every day.
+
+MORE WAYS TO PLAY
+- Time attack: solve as many levels as you can in 3 minutes.
+- Move limit: solve each level within the minimum moves plus 2. How far can you go?
+- Zen: relaxing levels with no timer and no score.
+- Master: 200 hard levels with grey blocks that never move.
+
+COLLECT AND UNLOCK
+- 8 board themes unlocked with your stars: wood, ice, marble, neon, candy, gold and more.
+- 8 key shapes to buy with your coins.
+- 50 medals to earn.
+
+MADE TO RELAX YOUR MIND
+- No lives, no waiting, no hurry.
+- Undo, restart and a hint that shows the best next move.
+- Plays fully offline, light on your phone and battery.
+- Soft music made for the game, which you can turn off.
+- Available in 16 languages.
+
+FAIR ADS
+Keyslide is free. A small banner sits at the bottom of the screen, below the board, and short ads appear only between levels. Videos are always your choice, with a "Watch an ad" button, and give real rewards like more coins or hints.
+
+Slide, think and unlock the exit with Keyslide!
+
+RELEASE NOTES:
+First version of Keyslide: 2000 levels, daily puzzle, missions, time attack, move limit, Zen and Master modes, 8 board themes, 8 key shapes and 50 medals.

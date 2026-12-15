@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Puzzle Geser Balok
+
+SHORT:
+Geser balok, bebaskan kunci: 2000 puzzle logika, ringan, offline, tanpa nyawa
+
+FULL:
+Keyslide adalah puzzle geser balok yang tenang dan menantang. Geser balok kayu ke atas, bawah, kiri dan kanan untuk membuka jalan, lalu antar balok kunci merah ke pintu keluar. Mudah dipelajari, sulit dikuasai: setiap puzzle punya satu tujuan dan banyak cara untuk mencapainya.
+
+2000 LEVEL
+Dua puluh dunia berisi puzzle singkat yang memuaskan, dari 2 langkah hingga 35 langkah. Kesulitan naik perlahan, dengan level yang lebih sulit sesekali dan satu level mudah sesudahnya. Setiap level sudah diperiksa oleh solver: tidak ada puzzle yang mustahil. Selesaikan dengan jumlah langkah minimum untuk mendapat 3 bintang.
+
+PUZZLE BARU SETIAP HARI
+- Puzzle harian: puzzle yang sama untuk semua orang, setiap hari. Selesaikan untuk mendapat 50 koin dan bagikan hasilnya ke teman.
+- Rangkaian hari bermain dan hadiah 7 hari yang makin besar setiap hari.
+- 3 misi baru setiap hari.
+
+LEBIH BANYAK CARA BERMAIN
+- Adu waktu: selesaikan sebanyak mungkin level dalam 3 menit.
+- Batas langkah: selesaikan tiap level dengan langkah minimum ditambah 2. Seberapa jauh kamu bisa melangkah?
+- Zen: level santai tanpa timer dan tanpa skor.
+- Master: 200 level sulit dengan balok abu-abu yang tidak bisa bergerak.
+
+KOLEKSI DAN BUKA KUNCI
+- 8 tema papan yang dibuka dengan bintang: kayu, es, marmer, neon, permen, emas dan lainnya.
+- 8 bentuk kunci yang bisa dibeli dengan koin.
+- 50 medali untuk diraih.
+
+DIBUAT UNTUK MENENANGKAN PIKIRAN
+- Tanpa nyawa, tanpa menunggu, tanpa terburu-buru.
+- Batalkan langkah, mulai ulang, dan petunjuk yang menunjukkan langkah terbaik berikutnya.
+- Bisa dimainkan sepenuhnya offline, ringan untuk ponsel dan baterai.
+- Musik lembut yang dibuat khusus untuk game ini, bisa dimatikan.
+- Tersedia dalam 16 bahasa.
+
+IKLAN YANG ADIL
+Keyslide gratis. Banner kecil ada di bagian bawah layar, di bawah papan, dan iklan singkat hanya muncul di antara level. Video selalu pilihanmu, lewat tombol "Tonton iklan", dan memberi hadiah nyata seperti koin atau petunjuk tambahan.
+
+Geser, berpikir, dan buka pintu keluar dengan Keyslide!
+
+RELEASE NOTES:
+Versi pertama Keyslide: 2000 level, puzzle harian, misi, adu waktu, batas langkah, mode Zen dan Master, 8 tema papan, 8 bentuk kunci, dan 50 medali.

@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Schiebe-Puzzle
+
+SHORT:
+Schiebe die Blöcke und befreie den Schlüssel: 2000 Rätsel, offline, ohne Leben
+
+FULL:
+Keyslide ist ein ruhiges und kluges Schiebeblock-Puzzle. Schiebe die Holzblöcke nach oben, unten, links und rechts, um einen Weg freizumachen, und führe dann den roten Schlüsselblock zum Ausgang. Leicht zu lernen, schwer zu meistern: Jedes Rätsel hat ein Ziel und viele Wege dorthin.
+
+2000 LEVEL
+Zwanzig Welten mit kurzen, befriedigenden Rätseln, von 2 bis zu 35 Zügen. Der Schwierigkeitsgrad steigt langsam, ab und zu kommt ein schwereres Level, direkt danach wieder ein leichtes. Jedes Level wurde von einem Löser geprüft: keine unmöglichen Rätsel. Löse es mit der minimalen Zugzahl und erhalte 3 Sterne.
+
+JEDEN TAG EIN NEUES RÄTSEL
+- Tagesrätsel: jeden Tag dasselbe Rätsel für alle. Löse es für 50 Münzen und teile dein Ergebnis mit Freunden.
+- Serie aufeinanderfolgender Tage und ein 7-Tage-Geschenk, das jeden Tag wächst.
+- Jeden Tag 3 neue Missionen.
+
+MEHR SPIELMODI
+- Zeitangriff: Löse in 3 Minuten so viele Level wie möglich.
+- Zugbegrenzung: Löse jedes Level mit dem Minimum an Zügen plus 2. Wie weit kommst du?
+- Zen: entspannte Level ohne Timer und ohne Punkte.
+- Meister: 200 schwere Level mit grauen Blöcken, die sich nie bewegen.
+
+SAMMELN UND FREISCHALTEN
+- 8 Spielbrett-Designs, die du mit deinen Sternen freischaltest: Holz, Eis, Marmor, Neon, Bonbon, Gold und mehr.
+- 8 Schlüsselformen, die du mit deinen Münzen kaufst.
+- 50 Medaillen zu verdienen.
+
+ZUM ENTSPANNEN GEMACHT
+- Keine Leben, keine Wartezeiten, keine Eile.
+- Rückgängig, Neustart und ein Tipp, der den besten nächsten Zug zeigt.
+- Läuft komplett offline, schonend für dein Handy und deinen Akku.
+- Sanfte Musik, extra für das Spiel gemacht, die du ausschalten kannst.
+- In 16 Sprachen verfügbar.
+
+FAIRE WERBUNG
+Keyslide ist kostenlos. Ein kleines Banner liegt unten am Bildschirm, unter dem Spielbrett, und kurze Anzeigen erscheinen nur zwischen den Leveln. Videos sind immer deine Entscheidung, mit dem Button "Werbung ansehen", und bringen echte Belohnungen wie mehr Münzen oder Tipps.
+
+Schiebe, denke nach und öffne den Ausgang mit Keyslide!
+
+RELEASE NOTES:
+Erste Version von Keyslide: 2000 Level, Tagesrätsel, Missionen, Modi Zeitangriff, Zugbegrenzung, Zen und Meister, 8 Spielbrett-Designs, 8 Schlüsselformen und 50 Medaillen.

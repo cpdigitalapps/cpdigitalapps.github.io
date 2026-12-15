@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Schuifblokken puzzel
+
+SHORT:
+Schuif de blokken en bevrijd de sleutel, 2000 puzzels, offline, geen levens
+
+FULL:
+Keyslide is een rustige en slimme schuifpuzzel met blokken. Schuif de houten blokken omhoog, omlaag, naar links en naar rechts om een pad vrij te maken, en breng dan het rode sleutelblok naar de uitgang. Makkelijk te leren, moeilijk te beheersen: elke puzzel heeft één doel en veel manieren om het te bereiken.
+
+2000 LEVELS
+Twintig werelden met korte, bevredigende puzzels, van 2 tot 35 zetten. De moeilijkheid groeit langzaam, met af en toe een moeilijker level en daarna meteen een makkelijk. Elk level is gecontroleerd door een solver: geen onmogelijke puzzels. Los het op in het minimale aantal zetten en verdien 3 sterren.
+
+ELKE DAG EEN NIEUWE PUZZEL
+- Dagelijkse puzzel: dezelfde puzzel voor iedereen, elke dag. Los hem op voor 50 munten en deel je resultaat met vrienden.
+- Dagelijkse reeks en een cadeau van 7 dagen dat elke dag groter wordt.
+- Elke dag 3 nieuwe missies.
+
+MEER MANIEREN OM TE SPELEN
+- Tijdrace: los in 3 minuten zoveel mogelijk levels op.
+- Zettenlimiet: los elk level op binnen het minimale aantal zetten plus 2. Hoe ver kom je?
+- Zen: ontspannen levels zonder timer en zonder score.
+- Meester: 200 moeilijke levels met grijze blokken die nooit bewegen.
+
+VERZAMEL EN ONTGRENDEL
+- 8 bordthema's die je ontgrendelt met je sterren: hout, ijs, marmer, neon, snoep, goud en meer.
+- 8 sleutelvormen om met je munten te kopen.
+- 50 medailles om te verdienen.
+
+GEMAAKT OM TE ONTSPANNEN
+- Geen levens, geen wachttijd, geen haast.
+- Ongedaan maken, opnieuw beginnen en een hint die de beste volgende zet toont.
+- Werkt volledig offline en is licht voor je telefoon en batterij.
+- Zachte muziek die voor het spel is gemaakt en die je kunt uitzetten.
+- Beschikbaar in 16 talen.
+
+EERLIJKE ADVERTENTIES
+Keyslide is gratis. Onderaan het scherm, onder het bord, staat een kleine banner en korte advertenties verschijnen alleen tussen levels. Video's kies je altijd zelf, met de knop "Bekijk een advertentie", en ze geven echte beloningen zoals meer munten of hints.
+
+Schuif, denk na en ontgrendel de uitgang met Keyslide!
+
+RELEASE NOTES:
+Eerste versie van Keyslide: 2000 levels, dagelijkse puzzel, missies, de modi Tijdrace, Zettenlimiet, Zen en Meester, 8 bordthema's, 8 sleutelvormen en 50 medailles.

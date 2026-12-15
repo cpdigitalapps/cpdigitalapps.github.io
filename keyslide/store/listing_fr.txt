@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Puzzle de Blocs
+
+SHORT:
+Fais glisser les blocs et libère la clé: 2000 énigmes, hors ligne, sans vies
+
+FULL:
+Keyslide est un puzzle de blocs coulissants, calme et malin. Fais glisser les blocs de bois vers le haut, le bas, la gauche et la droite pour ouvrir un passage, puis guide le bloc rouge avec la clé jusqu'à la sortie. Facile à comprendre, difficile à maîtriser : chaque puzzle a un seul but et de nombreuses façons de l'atteindre.
+
+2000 NIVEAUX
+Vingt mondes de puzzles courts et satisfaisants, de 2 coups à 35. La difficulté monte doucement, avec des niveaux plus durs de temps en temps et un niveau facile juste après. Chaque niveau a été vérifié par un solveur : aucun puzzle impossible. Résous-le avec le minimum de coups pour obtenir 3 étoiles.
+
+UN NOUVEAU PUZZLE CHAQUE JOUR
+- Puzzle du jour : le même puzzle pour tout le monde, chaque jour. Résous-le pour gagner 50 pièces et partage ton résultat avec tes amis.
+- Série de jours consécutifs et cadeau sur 7 jours qui grandit chaque jour.
+- 3 nouvelles missions chaque jour.
+
+PLUS DE FAÇONS DE JOUER
+- Contre la montre : résous autant de niveaux que possible en 3 minutes.
+- Coups limités : résous chaque niveau en un minimum de coups plus 2. Jusqu'où iras-tu ?
+- Zen : des niveaux relaxants, sans chrono et sans score.
+- Maître : 200 niveaux difficiles avec des blocs gris qui ne bougent jamais.
+
+COLLECTIONNE ET DÉBLOQUE
+- 8 thèmes de plateau à débloquer avec tes étoiles : bois, glace, marbre, néon, bonbon, or et plus encore.
+- 8 formes de clé à acheter avec tes pièces.
+- 50 médailles à gagner.
+
+CONÇU POUR DÉTENDRE L'ESPRIT
+- Pas de vies, pas d'attente, pas de pression.
+- Annuler, recommencer et un indice qui montre le meilleur coup suivant.
+- Fonctionne entièrement hors ligne, léger pour ton téléphone et ta batterie.
+- Une musique douce composée pour le jeu, que tu peux couper.
+- Disponible en 16 langues.
+
+PUBLICITÉS ÉQUITABLES
+Keyslide est gratuit. Une petite bannière reste en bas de l'écran, sous le plateau, et de courtes publicités n'apparaissent qu'entre les niveaux. Les vidéos sont toujours un choix de ta part, avec le bouton « Regarder une publicité », et donnent de vraies récompenses comme plus de pièces ou d'indices.
+
+Fais glisser, réfléchis et ouvre la sortie avec Keyslide !
+
+RELEASE NOTES:
+Première version de Keyslide : 2000 niveaux, puzzle du jour, missions, modes Contre la montre, Coups limités, Zen et Maître, 8 thèmes de plateau, 8 formes de clé et 50 médailles.

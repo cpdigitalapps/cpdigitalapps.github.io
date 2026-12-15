@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Kaydırmalı Bulmaca
+
+SHORT:
+Blokları kaydır, anahtarı kurtar, 2000 bulmaca, çevrimdışı, can yok
+
+FULL:
+Keyslide, sakin ve zekice bir kaydırmalı blok bulmacasıdır. Yolu açmak için tahta blokları yukarı, aşağı, sola ve sağa kaydır, sonra kırmızı anahtar bloğunu çıkışa ulaştır. Öğrenmesi kolay, ustalaşması zor: her bulmacanın tek bir hedefi ve oraya giden birçok yolu var.
+
+2000 SEVİYE
+2 hamleden 35 hamleye kadar, kısa ve tatmin edici bulmacalardan oluşan yirmi dünya. Zorluk yavaş yavaş artar: arada zor seviyeler çıkar, hemen ardından kolay bir seviye gelir. Her seviye bir çözücü tarafından kontrol edildi, yani imkansız bulmaca yok. Seviyeyi en az hamleyle çözerek 3 yıldız kazan.
+
+HER GÜN YENİ BİR BULMACA
+- Günün bulmacası: her gün herkes için aynı bulmaca. Çöz, 50 jeton kazan ve sonucunu arkadaşlarınla paylaş.
+- Günlük seri ve her gün büyüyen 7 günlük hediye.
+- Her gün 3 yeni görev.
+
+DAHA FAZLA OYNAMA YOLU
+- Zamana karşı: 3 dakikada olabildiğince çok seviye çöz.
+- Hamle sınırı: her seviyeyi en az hamle artı 2 hamlede çöz. Ne kadar ileri gidebilirsin?
+- Zen: zamanlayıcısız ve puansız, rahatlatıcı seviyeler.
+- Usta: asla hareket etmeyen gri bloklu 200 zor seviye.
+
+TOPLA VE AÇ
+- Yıldızlarınla açılan 8 tahta teması: ahşap, buz, mermer, neon, şeker, altın ve daha fazlası.
+- Jetonlarla satın alabileceğin 8 anahtar şekli.
+- Kazanabileceğin 50 madalya.
+
+ZİHNİNİ DİNLENDİRMEK İÇİN
+- Can yok, bekleme yok, acele yok.
+- Geri alma, yeniden başlatma ve en iyi sonraki hamleyi gösteren ipucu.
+- Tamamen çevrimdışı çalışır, telefonunu ve pilini yormaz.
+- Oyun için hazırlanmış, kapatabileceğin yumuşak müzik.
+- 16 dilde mevcut.
+
+DÜRÜST REKLAMLAR
+Keyslide ücretsizdir. Ekranın altında, tahtanın altında küçük bir banner bulunur ve kısa reklamlar yalnızca seviyeler arasında görünür. Videoları her zaman sen seçersin, "Reklam izle" düğmesiyle, ve karşılığında daha fazla jeton veya ipucu gibi gerçek ödüller kazanırsın.
+
+Kaydır, düşün ve Keyslide ile çıkışın kilidini aç!
+
+RELEASE NOTES:
+Keyslide'ın ilk sürümü: 2000 seviye, günün bulmacası, görevler, Zamana Karşı, Hamle Sınırı, Zen ve Usta modları, 8 tahta teması, 8 anahtar şekli ve 50 madalya.

@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Puzzle de Bloques
+
+SHORT:
+Desliza los bloques y libera la llave: 2000 puzzles, sin conexión, sin vidas
+
+FULL:
+Keyslide es un puzzle de bloques deslizantes tranquilo e ingenioso. Desliza los bloques de madera hacia arriba, abajo, izquierda y derecha para abrir camino y guía el bloque rojo con la llave hasta la salida. Fácil de aprender, difícil de dominar: cada puzzle tiene un único objetivo y muchas formas de lograrlo.
+
+2000 NIVELES
+Veinte mundos de puzzles cortos y satisfactorios, desde 2 movimientos hasta 35. La dificultad crece poco a poco, con algún nivel más duro de vez en cuando y uno fácil justo después. Todos los niveles han sido comprobados por un solucionador: no hay puzzles imposibles. Resuélvelo con el mínimo de movimientos para conseguir 3 estrellas.
+
+UN PUZZLE NUEVO CADA DÍA
+- Puzzle del día: el mismo puzzle para todos, cada día. Resuélvelo para ganar 50 monedas y comparte tu resultado con tus amigos.
+- Racha de días seguidos y un regalo de 7 días que crece cada día.
+- 3 misiones nuevas cada día.
+
+MÁS FORMAS DE JUGAR
+- Contrarreloj: resuelve todos los niveles que puedas en 3 minutos.
+- Movimientos limitados: resuelve cada nivel en el mínimo de movimientos más 2. ¿Hasta dónde llegarás?
+- Zen: niveles relajantes, sin temporizador y sin puntuación.
+- Maestro: 200 niveles difíciles con bloques grises que nunca se mueven.
+
+COLECCIONA Y DESBLOQUEA
+- 8 temas del tablero que se desbloquean con tus estrellas: madera, hielo, mármol, neón, caramelo, oro y más.
+- 8 formas de llave que puedes comprar con tus monedas.
+- 50 medallas por conseguir.
+
+PENSADO PARA RELAJAR LA MENTE
+- Sin vidas, sin esperas, sin prisas.
+- Deshacer, reiniciar y una pista que te muestra el mejor siguiente movimiento.
+- Se juega totalmente sin conexión, ligero para tu móvil y tu batería.
+- Música suave creada para el juego, que puedes desactivar.
+- Disponible en 16 idiomas.
+
+ANUNCIOS JUSTOS
+Keyslide es gratis. Un pequeño banner se queda en la parte inferior de la pantalla, debajo del tablero, y los anuncios breves aparecen solo entre niveles. Los vídeos son siempre cosa tuya, con el botón "Ver un anuncio", y dan recompensas reales como más monedas o pistas.
+
+¡Desliza, piensa y abre la salida con Keyslide!
+
+RELEASE NOTES:
+Primera versión de Keyslide: 2000 niveles, puzzle del día, misiones, modos Contrarreloj, Movimientos limitados, Zen y Maestro, 8 temas del tablero, 8 formas de llave y 50 medallas.

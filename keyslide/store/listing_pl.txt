@@ -1,0 +1,42 @@
+TITLE:
+Keyslide: Przesuwane klocki
+
+SHORT:
+Przesuwaj klocki i uwolnij klucz, 2000 łamigłówek, offline, bez żyć
+
+FULL:
+Keyslide to spokojna i sprytna łamigłówka z przesuwanymi klockami. Przesuwaj drewniane klocki w górę, w dół, w lewo i w prawo, aby otworzyć drogę, a potem doprowadź czerwony klocek-klucz do wyjścia. Łatwo zacząć, trudno opanować: każda łamigłówka ma jeden cel i wiele dróg, które do niego prowadzą.
+
+2000 POZIOMÓW
+Dwadzieścia światów krótkich i satysfakcjonujących łamigłówek, od 2 do 35 ruchów. Trudność rośnie powoli: co jakiś czas trafia się trudniejszy poziom, a zaraz po nim łatwy. Każdy poziom sprawdził solver, więc nie ma niemożliwych łamigłówek. Rozwiąż poziom w minimalnej liczbie ruchów, aby zdobyć 3 gwiazdki.
+
+NOWA ŁAMIGŁÓWKA KAŻDEGO DNIA
+- Łamigłówka dnia: taka sama dla wszystkich, każdego dnia. Rozwiąż ją, zdobądź 50 monet i pochwal się wynikiem przed znajomymi.
+- Seria dni i 7-dniowy prezent, który rośnie z każdym dniem.
+- 3 nowe misje codziennie.
+
+WIĘCEJ SPOSOBÓW GRY
+- Na czas: rozwiąż jak najwięcej poziomów w 3 minuty.
+- Limit ruchów: rozwiązuj każdy poziom w minimalnej liczbie ruchów plus 2. Jak daleko zajdziesz?
+- Zen: relaksujące poziomy bez timera i bez punktacji.
+- Mistrz: 200 trudnych poziomów z szarymi klockami, które nigdy się nie ruszają.
+
+ZBIERAJ I ODBLOKOWUJ
+- 8 motywów planszy odblokowywanych za gwiazdki: drewno, lód, marmur, neon, cukierki, złoto i inne.
+- 8 kształtów klucza do kupienia za monety.
+- 50 medali do zdobycia.
+
+STWORZONA DLA ODPOCZYNKU
+- Bez żyć, bez czekania, bez pośpiechu.
+- Cofanie, restart i podpowiedź pokazująca najlepszy następny ruch.
+- Działa w pełni offline, jest lekka dla telefonu i baterii.
+- Spokojna muzyka stworzona do tej gry, którą możesz wyłączyć.
+- Dostępna w 16 językach.
+
+UCZCIWE REKLAMY
+Keyslide jest darmowa. Mały baner znajduje się na dole ekranu, pod planszą, a krótkie reklamy pojawiają się tylko między poziomami. Filmy zawsze wybierasz sam, przyciskiem „Obejrzyj reklamę”, i dostajesz za nie prawdziwe nagrody, takie jak więcej monet lub podpowiedzi.
+
+Przesuwaj, myśl i otwieraj wyjście z Keyslide!
+
+RELEASE NOTES:
+Pierwsza wersja Keyslide: 2000 poziomów, łamigłówka dnia, misje, tryby Na czas, Limit ruchów, Zen i Mistrz, 8 motywów planszy, 8 kształtów klucza i 50 medali.
