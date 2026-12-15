@@ -1,0 +1,40 @@
+TITLE:
+Scaffalina: Susun Rak
+
+SHORT:
+Susun barang di rak, cocokkan tiga, dan hias rumah Nenek Rosa
+
+FULL:
+Scaffalina adalah teka-teki menyusun yang santai dan nyaman. Seret barang-barang di sebuah toko kecil dari satu rak ke rak lain: tiga barang yang sama di rak yang sama akan menghilang, dan barang yang tersembunyi di belakang maju ke depan. Kosongkan semua rak sebelum waktu habis dan raih hingga 3 bintang.
+
+600 LEVEL
+Level singkat satu atau dua menit, dengan tantangan yang naik perlahan. Satu level sulit setiap sepuluh level, lalu satu level mudah sesudahnya. Sebuah robot telah memainkan setiap level: tidak ada teka-teki yang mustahil.
+
+RINTANGAN BARU
+Rantai yang terbuka setelah beberapa tiga serangkai, es yang mencair saat kamu mengosongkan rak di sebelahnya, kotak tertutup yang menyembunyikan barangnya. Setiap rintangan baru dijelaskan saat pertama kali muncul.
+
+HIAS 24 RUANGAN
+Dengan bintangmu, kamu menghidupkan kembali rumah Nenek Rosa: toko, dapur, ruang tamu, kamar tidur, taman, dan masih banyak lagi. Setiap perabot punya 3 gaya untuk dipilih, dan setiap ruangan menceritakan sepotong kisah.
+
+KEMBALI SETIAP HARI
+- Hadiah harian dengan kalender 7 hari.
+- 3 misi baru setiap hari.
+- Tantangan harian dengan hadiah tambahan.
+- Album 24 barang untuk dikoleksi.
+- Pesta akhir pekan dengan ruangan musiman dan koin ganda.
+
+PEMBANTU
+Palu, acak, dan +20 detik: beli dengan koin yang kamu menangkan, atau dapatkan gratis dengan memilih menonton iklan.
+
+DIBUAT UNTUKMU
+- Tanpa nyawa dan tanpa menunggu.
+- Bisa dimainkan sepenuhnya offline.
+- Ringan untuk ponsel dan baterai.
+- Tersedia dalam 16 bahasa.
+
+Iklan menjaga game tetap gratis: banner kecil di bawah dan jeda singkat di antara level, tidak pernah di level-level awal. Video selalu menjadi pilihanmu, pada tombol bertuliskan "Tonton iklan".
+
+Susun, cocokkan, bersantai, dan hias bersama Scaffalina!
+
+RELEASE NOTES:
+Versi pertama Scaffalina: 600 level, rintangan, 24 ruangan untuk dihias, hadiah harian, misi, tantangan harian, album, dan pesta akhir pekan.
