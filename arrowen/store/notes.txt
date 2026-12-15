@@ -1,0 +1,48 @@
+<ja-JP>
+Arrowen最初のバージョン：150章、ヒーロー4人、仲間6人、進化する10匹のペット、再建するキャンプ、ポーション、デイリーミッション、シーズンパス、イベント、友達と遊ぶモード。
+</ja-JP>
+<ru-RU>
+Первая версия Arrowen: 150 глав, 4 героя, 6 спутников, 10 эволюционирующих питомцев, лагерь для восстановления, зелья, ежедневные задания, сезонный пропуск, события и игра с друзьями.
+</ru-RU>
+<es-ES>
+Primera versión de Arrowen: 150 capítulos, 4 héroes, 6 compañeros, 10 mascotas que evolucionan, campamento por reconstruir, pociones, misiones diarias, pase de temporada, eventos y juego con amigos.
+</es-ES>
+<fr-FR>
+Première version d'Arrowen : 150 chapitres, 4 héros, 6 compagnons, 10 familiers qui évoluent, camp à reconstruire, potions, missions quotidiennes, pass de saison, événements et jeu entre amis.
+</fr-FR>
+<de-DE>
+Erste Version von Arrowen: 150 Kapitel, 4 Helden, 6 Gefährten, 10 Tiere mit Entwicklung, Lager zum Wiederaufbau, Tränke, tägliche Aufträge, Saisonpass, Events und Spielen mit Freunden.
+</de-DE>
+<uk>
+Перша версія Arrowen: 150 розділів, 4 герої, 6 супутників, 10 улюбленців, що еволюціонують, табір для відбудови, зілля, щоденні завдання, сезонна перепустка, події та гра з друзями.
+</uk>
+<nl-NL>
+Eerste versie van Arrowen: 150 hoofdstukken, 4 helden, 6 metgezellen, 10 evoluerende huisdieren, kamp om op te bouwen, drankjes, dagelijkse missies, seizoenspas, evenementen en spelen met vrienden.
+</nl-NL>
+<id>
+Versi pertama Arrowen: 150 bab, 4 hero, 6 rekan, 10 peliharaan yang berevolusi, markas untuk dibangun, ramuan, misi harian, pass musim, acara, dan bermain bersama teman.
+</id>
+<en-US>
+First version of Arrowen: 150 chapters, 4 heroes, 6 companions, 10 pets that evolve, camp to rebuild, potions, daily missions, season pass, events and play with friends.
+</en-US>
+<it-IT>
+Prima versione di Arrowen: 150 capitoli, 4 eroi, 6 compagni, 10 animaletti che si evolvono, accampamento da ricostruire, pozioni, missioni del giorno, pass della stagione, eventi e gioco con gli amici.
+</it-IT>
+<pt-BR>
+Primeira versão de Arrowen: 150 capítulos, 4 heróis, 6 companheiros, 10 pets que evoluem, acampamento para reconstruir, poções, missões diárias, passe de temporada, eventos e jogo com amigos.
+</pt-BR>
+<tr-TR>
+Arrowen'in ilk sürümü: 150 bölüm, 4 kahraman, 6 yoldaş, evrim geçiren 10 dost, yeniden kurulacak kamp, iksirler, günlük görevler, sezon bileti, etkinlikler ve arkadaşlarla oyun.
+</tr-TR>
+<ko-KR>
+Arrowen 첫 버전: 150개 챕터, 영웅 4명, 동료 6명, 진화하는 펫 10종, 재건할 캠프, 물약, 일일 미션, 시즌 패스, 이벤트, 친구와 함께 플레이.
+</ko-KR>
+<vi>
+Phiên bản đầu tiên của Arrowen: 150 chương, 4 anh hùng, 6 đồng đội, 10 thú cưng tiến hóa, trại để xây lại, thuốc, nhiệm vụ hằng ngày, thẻ mùa, sự kiện và chơi cùng bạn bè.
+</vi>
+<pl-PL>
+Pierwsza wersja Arrowen: 150 rozdziałów, 4 bohaterowie, 6 towarzyszy, 10 ewoluujących zwierzaków, obóz do odbudowy, eliksiry, codzienne zadania, przepustka sezonowa, wydarzenia i gra ze znajomymi.
+</pl-PL>
+<zh-CN>
+Arrowen 首个版本：150个章节、4位英雄、6位伙伴、10只可进化宠物、待重建的营地、药水、每日任务、赛季通行证、活动和好友同玩。
+</zh-CN>
