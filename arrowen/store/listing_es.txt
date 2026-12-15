@@ -1,0 +1,43 @@
+TITLE:
+Arrowen: Héroe Arquero RPG
+
+SHORT:
+RPG de arquero: apunta, esquiva, mejora tu campamento y mascotas. Sin conexión
+
+FULL:
+Arrowen es un RPG de acción para jugar con una mano: mueve a tu arquero con el dedo, detente para disparar y limpia sala tras sala de monstruos en tu camino al castillo del dragón. Cada partida dura un par de minutos, pero tu aventura crece durante cientos de horas.
+
+CÓMO SE JUEGA
+- Arrastra para moverte y esquivar; cuando te detienes, tu arquero dispara solo.
+- Tras cada sala elige 1 de 3 habilidades: disparo múltiple, flechas rebotantes, fuego, hielo, más velocidad, curación y más.
+- Llega a la sala 10 y derrota al jefe del capítulo.
+
+150 CAPÍTULOS DE AVENTURA
+Bosques, pantanos neblinosos, ruinas antiguas, desiertos y glaciares, con decenas de monstruos, enemigos de élite y jefes gigantes. Consigue hasta 3 estrellas en cada capítulo.
+
+RECONSTRUYE TU CAMPAMENTO
+El campamento de los arqueros fue destruido: reconstruye la tienda del capitán, la forja, la cocina, la torre de vigilancia y más. Cada edificio te hace más fuerte para siempre, y el campamento sigue trabajando mientras no estás.
+
+HÉROES, COMPAÑEROS Y MASCOTAS FANTÁSTICAS
+- 4 héroes arqueros por desbloquear.
+- 6 compañeros que caminan contigo: un caballero, una sanadora, un mago con rayos, un bardo, un gnomo con bombas y una exploradora.
+- 10 mascotas fantásticas que disparan por ti: búho, zorro, fuego fatuo, dragoncito, slime, zorro espíritu, unicornio, gólem, grifo y fénix. ¡Las mascotas evolucionan en el nivel 5 y 10!
+- Reúne materiales, prepara pociones en el taller y conoce a viajeros que te dejan regalos.
+
+SIEMPRE HAY ALGO QUE HACER
+- Regalo de los 7 días, misiones diarias y semanales, un pase de temporada gratis y más de 50 medallas.
+- Eventos semanales, modo sin fin, desafío diario y caza de jefes.
+- Talentos, equipo para mejorar y fusionar, trajes de colores para tu héroe.
+
+JUEGA CON AMIGOS
+De 2 a 4 jugadores en el mismo móvil, o cada uno en su móvil con la misma Wi-Fi. No hace falta internet ni chat.
+
+LIGERO Y JUSTO
+- Se juega totalmente sin conexión, sin vidas y sin esperas para jugar.
+- Música y sonidos hechos para el juego, disponible en 16 idiomas.
+- Gratis con anuncios: un pequeño banner en los menús y anuncios cortos solo entre partidas. Los vídeos siempre son tu elección, con un botón "Ver un anuncio", y dan recompensas reales como una segunda vida o monedas dobles.
+
+¡Tensa tu arco y conviértete en la leyenda de Arrowen!
+
+RELEASE NOTES:
+Primera versión de Arrowen: 150 capítulos, 4 héroes, 6 compañeros, 10 mascotas que evolucionan, campamento por reconstruir, pociones, misiones diarias, pase de temporada, eventos y juego con amigos.

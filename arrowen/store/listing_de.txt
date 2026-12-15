@@ -1,0 +1,43 @@
+TITLE:
+Arrowen: Bogenschütze RPG
+
+SHORT:
+Bogenschützen-RPG: zielen, ausweichen, Lager und Tiere stärken. Offline spielbar
+
+FULL:
+Arrowen ist ein Action-RPG für eine Hand: Bewege deinen Bogenschützen mit dem Finger, bleib stehen zum Schießen und räume Raum für Raum voller Monster auf dem Weg zur Burg des Drachen. Jede Runde dauert nur ein paar Minuten, doch dein Abenteuer wächst über hunderte Stunden.
+
+SO WIRD GESPIELT
+- Ziehe, um dich zu bewegen und auszuweichen; sobald du stehen bleibst, schießt dein Bogenschütze von selbst.
+- Wähle nach jedem Raum 1 von 3 Fähigkeiten: Mehrfachschuss, abprallende Pfeile, Feuer, Frost, mehr Tempo, Heilung und mehr.
+- Erreiche Raum 10 und besiege den Boss des Kapitels.
+
+150 ABENTEUER-KAPITEL
+Wälder, nebelige Sümpfe, antike Ruinen, Wüsten und Gletscher mit Dutzenden Monstern, Elite-Gegnern und riesigen Bossen. Sammle in jedem Kapitel bis zu 3 Sterne.
+
+BAUE DEIN LAGER WIEDER AUF
+Das Lager der Bogenschützen wurde zerstört: Baue das Zelt des Hauptmanns, die Schmiede, die Küche, den Wachturm und mehr wieder auf. Jedes Gebäude macht dich für immer stärker, und das Lager arbeitet weiter, während du weg bist.
+
+HELDEN, GEFÄHRTEN UND FANTASTISCHE TIERE
+- 4 Bogenschützen-Helden zum Freischalten.
+- 6 Gefährten, die mit dir laufen: ein Ritter, eine Heilerin, ein Magier mit Blitzen, ein Barde, ein Gnom mit Bomben und eine Späherin.
+- 10 fantastische Tiere, die für dich schießen: Eule, Fuchs, Irrlicht, kleiner Drache, Schleim, Geisterfuchs, Einhorn, Golem, Greif und Phönix. Tiere entwickeln sich auf Stufe 5 und 10 weiter!
+- Sammle Materialien, braue Tränke in der Werkstatt und triff Reisende, die dir Geschenke hinterlassen.
+
+IMMER ETWAS ZU TUN
+- Geschenk der 7 Tage, tägliche und wöchentliche Aufträge, ein kostenloser Saisonpass und über 50 Medaillen.
+- Wöchentliche Events, Endlos-Modus, tägliche Herausforderung und Bossjagd.
+- Talente, Ausrüstung zum Verbessern und Verschmelzen, bunte Outfits für deinen Helden.
+
+SPIELE MIT FREUNDEN
+2 bis 4 Spieler am selben Handy oder jeder am eigenen Handy im selben WLAN. Kein Internet und kein Chat nötig.
+
+LEICHT UND FAIR
+- Läuft komplett offline, ohne Leben und ohne Wartezeiten.
+- Für das Spiel gemachte Musik und Sounds, verfügbar in 16 Sprachen.
+- Kostenlos mit Werbung: ein kleines Banner in den Menüs und kurze Anzeigen nur zwischen den Runden. Videos sind immer deine Entscheidung, mit einem Button "Werbung ansehen", und geben echte Belohnungen wie ein zweites Leben oder doppelte Münzen.
+
+Spanne deinen Bogen und werde zur Legende von Arrowen!
+
+RELEASE NOTES:
+Erste Version von Arrowen: 150 Kapitel, 4 Helden, 6 Gefährten, 10 Tiere mit Entwicklung, Lager zum Wiederaufbau, Tränke, tägliche Aufträge, Saisonpass, Events und Spielen mit Freunden.
