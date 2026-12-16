@@ -1,0 +1,48 @@
+<en-US>
+First release of Toteville: 16 worlds with 96 zones, workshops and helpers, 64 buildings, portal guardians, character creator, album, crew, daily gifts and missions, weekly events, offline earnings and play with friends nearby.
+</en-US>
+<it-IT>
+Prima versione di Toteville: 16 mondi con 96 zone, botteghe e aiutanti, 64 edifici, guardiani del portale, creazione del personaggio, album, squadra, regali e missioni del giorno, eventi della settimana, guadagni offline e gioco con gli amici vicini.
+</it-IT>
+<es-ES>
+Primera versión de Toteville: 16 mundos con 96 zonas, talleres y ayudantes, 64 edificios, guardianes del portal, creador de personaje, álbum, equipo, regalos y misiones diarias, eventos semanales, ganancias sin conexión y juego con amigos cercanos.
+</es-ES>
+<fr-FR>
+Première version de Toteville : 16 mondes avec 96 zones, ateliers et assistants, 64 bâtiments, gardiens du portail, création de personnage, album, équipe, cadeaux et missions quotidiens, événements hebdomadaires, gains hors ligne et jeu avec des amis à proximité.
+</fr-FR>
+<de-DE>
+Erste Version von Toteville: 16 Welten mit 96 Zonen, Werkstätten und Helfer, 64 Gebäude, Portalwächter, Figuren-Editor, Album, Team, tägliche Geschenke und Aufgaben, wöchentliche Events, Offline-Einnahmen und Spielen mit Freunden in der Nähe.
+</de-DE>
+<pt-BR>
+Primeira versão de Toteville: 16 mundos com 96 zonas, oficinas e ajudantes, 64 edifícios, guardiões do portal, criador de personagem, álbum, equipe, presentes e missões diários, eventos semanais, ganhos offline e jogo com amigos por perto.
+</pt-BR>
+<ru-RU>
+Первая версия Toteville: 16 миров с 96 зонами, мастерские и помощники, 64 здания, стражи порталов, создание героя, альбом, команда, ежедневные подарки и задания, еженедельные события, доход без интернета и игра с друзьями рядом.
+</ru-RU>
+<tr-TR>
+Toteville'in ilk sürümü: 96 bölgeli 16 dünya, atölyeler ve yardımcılar, 64 bina, portal koruyucuları, karakter oluşturma, albüm, ekip, günlük hediyeler ve görevler, haftalık etkinlikler, çevrimdışı kazanç ve yakındaki arkadaşlarla oyun.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Toteville: 16 światów z 96 strefami, warsztaty i pomocnicy, 64 budynki, strażnicy portali, kreator postaci, album, drużyna, codzienne prezenty i misje, wydarzenia tygodniowe, zarobki offline i gra ze znajomymi w pobliżu.
+</pl-PL>
+<nl-NL>
+Eerste versie van Toteville: 16 werelden met 96 zones, werkplaatsen en helpers, 64 gebouwen, poortwachters, personagemaker, album, team, dagelijkse cadeaus en missies, wekelijkse evenementen, offline-opbrengst en spelen met vrienden in de buurt.
+</nl-NL>
+<uk>
+Перша версія Toteville: 16 світів із 96 зонами, майстерні та помічники, 64 будівлі, стражі порталів, створення героя, альбом, команда, щоденні подарунки та завдання, щотижневі події, дохід без інтернету та гра з друзями поруч.
+</uk>
+<id>
+Rilis pertama Toteville: 16 dunia dengan 96 zona, bengkel dan pembantu, 64 bangunan, penjaga portal, pembuat karakter, album, tim, hadiah dan misi harian, acara mingguan, penghasilan offline, dan bermain bersama teman di dekatmu.
+</id>
+<vi>
+Phiên bản đầu tiên của Toteville: 16 thế giới với 96 khu vực, xưởng và người giúp việc, 64 công trình, người canh giữ cổng, tạo nhân vật, album, đội, quà và nhiệm vụ hằng ngày, sự kiện hằng tuần, thu nhập offline và chơi cùng bạn bè ở gần.
+</vi>
+<ja-JP>
+Totevilleの最初のバージョン:96エリアの16ワールド、工房とお手伝い、64棟の建物、ポータルの番人、キャラクター作成、アルバム、チーム、デイリーギフトとミッション、週替わりイベント、オフライン収入、近くの友だちとの遊び。
+</ja-JP>
+<ko-KR>
+Toteville 첫 번째 버전: 96개 구역의 16개 월드, 작업장과 도우미, 건물 64채, 포털 수호자, 캐릭터 만들기, 앨범, 팀, 일일 선물과 미션, 주간 이벤트, 오프라인 수익, 가까운 친구와 함께 플레이.
+</ko-KR>
+<zh-CN>
+Toteville 首个版本：16个世界共96个区域、工坊与帮手、64座建筑、传送门守卫、角色创建、图鉴、团队、每日礼物与任务、每周活动、离线收益，以及与附近朋友一起玩。
+</zh-CN>
