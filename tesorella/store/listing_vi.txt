@@ -1,0 +1,47 @@
+TITLE:
+Tesorella: Xếp 3 Ngọc Quý
+
+SHORT:
+Ghép 3 ngọc tìm kho báu hải tặc, không mất mạng, không chờ, miễn phí, offline
+
+FULL:
+Tesorella là trò chơi xếp ngọc thư giãn trên hành trình tìm kho báu của hải tặc. Hoán đổi những viên ngọc lấp lánh, xếp thẳng hàng ba viên trở lên và giong buồm từ đảo này sang đảo khác qua 780 màn chơi. Không có mạng sống, không phải chờ đợi, không cần tài khoản và không cần internet.
+
+CÁCH CHƠI
+Kéo một viên ngọc về phía viên bên cạnh, hoặc chạm vào một viên ngọc rồi chạm viên kế bên. Nếu việc hoán đổi tạo thành hàng 3 viên giống nhau trở lên, chúng sẽ vỡ ra và ngọc mới rơi xuống từ phía trên. Nếu không có gì trùng khớp, các viên ngọc trở về chỗ cũ và lượt đi không bị tính. Mỗi màn chơi có số lượt giới hạn và một hoặc nhiều mục tiêu: hoàn thành trước khi hết lượt để chiến thắng và nhận tối đa ba sao.
+
+SÁU LOẠI NGỌC, SÁU HÌNH DẠNG
+Hồng ngọc, ngọc bích, lục bảo, hoàng ngọc, thạch anh tím và sao hổ phách. Mỗi viên ngọc có hình dạng riêng bên cạnh màu sắc riêng, nên bạn nhận ra chúng ngay trong nháy mắt.
+
+NGỌC ĐẶC BIỆT VÀ SIÊU COMBO
+Ghép 4 viên để tạo ngọc sọc, xóa cả một hàng hoặc một cột. Ghép 5 viên theo hình chữ L hoặc chữ T để có ngọc bong bóng nổ hai lần. Ghép 5 viên thẳng hàng để có quả cầu cầu vồng, xóa mọi viên ngọc cùng một màu. Hoán đổi hai ngọc đặc biệt với nhau để tạo siêu combo và xem cả bàn chơi nổ tung theo chuỗi phản ứng.
+
+MỤC TIÊU VÀ CHƯỚNG NGẠI VẬT
+Thu thập ngọc, dọn lớp cát vàng (một hoặc hai lớp), mở rương hải tặc (từ một đến ba ổ khóa), đưa đồng tiền vàng xuống đáy bàn chơi hoặc phá những sợi xích giữ ngọc tại chỗ. Nhiều màn chơi kết hợp nhiều mục tiêu, còn các bàn chơi có hình dạng lạ và những lỗ trống buộc bạn suy nghĩ trước mỗi lần hoán đổi.
+
+780 MÀN CHƠI TRÊN 52 HÒN ĐẢO
+Giong buồm trên tấm hải đồ kho báu vẽ tay: bãi cát vàng, rạn san hô, vịnh hoàng hôn, rừng rậm, hang động pha lê, sông băng, sa mạc, núi lửa, biển bão và những ngôi đền thắp đèn lồng. Mỗi hòn đảo có hình nền vẽ tay với hiệu ứng chuyển động nhẹ nhàng và âm nhạc riêng. Các hướng dẫn ngắn giải thích từng yếu tố mới, và những màn khó được đánh dấu rõ ràng để bạn luôn biết điều gì đang chờ phía trước.
+
+KHO BÁU MỖI NGÀY
+- Lịch quà tặng 7 ngày
+- Nhiệm vụ hằng ngày và hằng tuần
+- Màn thử thách mỗi ngày
+- Xây lại Đảo Kho Báu bằng số sao bạn kiếm được
+- Album cổ vật với 6 bộ sưu tập để hoàn thành
+- Sự kiện hằng tuần và mùa giải miễn phí 30 ngày có phần thưởng
+
+CHƠI CÙNG BẠN BÈ
+Chơi cùng những người bạn đang ở ngay cạnh bạn, từ điện thoại sang điện thoại, không cần tài khoản và không có trò chuyện.
+
+KHÔNG MẤT MẠNG, KHÔNG PHẢI CHỜ
+Thua một màn? Chạm Thử lại và chơi ngay, bao nhiêu lần tùy thích. Mỗi màn chơi đã được một robot thử nghiệm chơi rất nhiều lần, nên không có màn nào bất khả thi. Ngọc mới xuất hiện ngẫu nhiên: trò chơi không bao giờ quyết định lúc nào bạn phải thua.
+
+NHẸ, OFFLINE VÀ TRUNG THỰC
+- Hoạt động 100% offline, không cần tài khoản
+- Không có giao dịch mua trong ứng dụng
+- Video tùy chọn để được trợ giúp thêm luôn do bạn quyết định và được ghi rõ là xem quảng cáo
+- Tiến trình được lưu ngay trên thiết bị của bạn
+- Nhạc và hiệu ứng âm thanh độc quyền
+- Có sẵn trong 16 ngôn ngữ
+
+Tesorella dành cho bất cứ ai yêu thích một trò giải đố nhẹ nhàng, nhiều màu sắc với độ thử thách vừa đủ. Hãy tải về và bắt đầu cuộc săn kho báu của bạn!

@@ -1,0 +1,48 @@
+<en>
+First version: 780 levels on 52 islands, 6 gems, special gems and super combos, golden sand, pirate chests, gold coins and chains, plus hammer, shuffle and +5 moves. Daily treasures, missions, Treasure Island, relic album, weekly event and season. Play with friends nearby. No lives, no waiting, works offline, 16 languages.
+</en>
+<it>
+Prima versione: 780 livelli su 52 isole, 6 gemme, gemme speciali e super combo, sabbia dorata, forzieri dei pirati, monete d'oro e catene, più martello, rimescola e +5 mosse. Tesori di ogni giorno, missioni, Isola del tesoro, album delle reliquie, evento della settimana e stagione. Gioca con gli amici vicini. Niente vite, niente attese, funziona offline, 16 lingue.
+</it>
+<es>
+Primera versión: 780 niveles en 52 islas, 6 gemas, gemas especiales y super combos, arena dorada, cofres piratas, monedas de oro y cadenas, además de martillo, mezcla y +5 movimientos. Tesoros diarios, misiones, Isla del tesoro, álbum de reliquias, evento semanal y temporada. Juega con amigos cercanos. Sin vidas, sin esperas, funciona sin conexión, 16 idiomas.
+</es>
+<fr>
+Première version : 780 niveaux sur 52 îles, 6 gemmes, gemmes spéciales et super combos, sable doré, coffres de pirates, pièces d'or et chaînes, plus marteau, mélange et +5 coups. Trésors du jour, missions, Île au trésor, album de reliques, événement de la semaine et saison. Joue avec des amis proches. Pas de vies, pas d'attente, fonctionne hors ligne, 16 langues.
+</fr>
+<de>
+Erste Version: 780 Level auf 52 Inseln, 6 Edelsteine, Spezialsteine und Super-Kombos, Goldsand, Piratentruhen, Goldmünzen und Ketten, dazu Hammer, Mischen und +5 Züge. Tägliche Schätze, Missionen, Schatzinsel, Relikt-Album, Wochenevent und Saison. Spiele mit Freunden in der Nähe. Keine Leben, kein Warten, funktioniert offline, 16 Sprachen.
+</de>
+<pt>
+Primeira versão: 780 fases em 52 ilhas, 6 gemas, gemas especiais e super combos, areia dourada, baús de piratas, moedas de ouro e correntes, além de martelo, embaralhar e +5 jogadas. Tesouros diários, missões, Ilha do tesouro, álbum de relíquias, evento da semana e temporada. Jogue com amigos por perto. Sem vidas, sem espera, funciona offline, 16 idiomas.
+</pt>
+<ru>
+Первая версия: 780 уровней на 52 островах, 6 самоцветов, особые самоцветы и суперкомбо, золотой песок, пиратские сундуки, золотые монеты и цепи, а также молоток, перемешивание и +5 ходов. Ежедневные сокровища, задания, Остров сокровищ, альбом реликвий, еженедельное событие и сезон. Игра с друзьями рядом. Без жизней и ожидания, работает офлайн, 16 языков.
+</ru>
+<tr>
+İlk sürüm: 52 adada 780 seviye, 6 mücevher, özel mücevherler ve süper kombolar, altın kum, korsan sandıkları, altın paralar ve zincirler; ayrıca çekiç, karıştırma ve +5 hamle. Günlük hazineler, görevler, Hazine Adası, kalıntı albümü, haftalık etkinlik ve sezon. Yakındaki arkadaşlarla oyun. Can yok, bekleme yok, çevrimdışı çalışır, 16 dil.
+</tr>
+<pl>
+Pierwsza wersja: 780 poziomów na 52 wyspach, 6 klejnotów, klejnoty specjalne i super kombinacje, złoty piasek, piracie skrzynie, złote monety i łańcuchy, a do tego młotek, tasowanie i +5 ruchów. Codzienne skarby, misje, Wyspa Skarbów, album relikwii, wydarzenie tygodnia i sezon. Gra ze znajomymi w pobliżu. Bez żyć, bez czekania, działa offline, 16 języków.
+</pl>
+<nl>
+Eerste versie: 780 levels op 52 eilanden, 6 edelstenen, speciale stenen en supercombo's, gouden zand, piratenkisten, gouden munten en kettingen, plus hamer, schudden en +5 zetten. Dagelijkse schatten, missies, Schateiland, relikwieënalbum, weekevenement en seizoen. Speel met vrienden in de buurt. Geen levens, geen wachten, werkt offline, 16 talen.
+</nl>
+<uk>
+Перша версія: 780 рівнів на 52 островах, 6 самоцвітів, спеціальні самоцвіти й суперкомбо, золотий пісок, піратські скрині, золоті монети та ланцюги, а також молоток, перемішування й +5 ходів. Щоденні скарби, завдання, Острів скарбів, альбом реліквій, щотижнева подія й сезон. Гра з друзями поруч. Без життів, без очікування, працює офлайн, 16 мов.
+</uk>
+<id>
+Versi pertama: 780 level di 52 pulau, 6 permata, permata spesial dan kombo super, pasir emas, peti bajak laut, koin emas dan rantai, plus palu, acak ulang, dan +5 langkah. Harta harian, misi, Pulau Harta, album relik, acara mingguan, dan musim. Main bersama teman di dekatmu. Tanpa nyawa, tanpa menunggu, bisa offline, 16 bahasa.
+</id>
+<vi>
+Phiên bản đầu tiên: 780 màn chơi trên 52 hòn đảo, 6 loại ngọc, ngọc đặc biệt và siêu combo, cát vàng, rương hải tặc, đồng tiền vàng và xích, cùng búa, xáo trộn và +5 lượt. Kho báu mỗi ngày, nhiệm vụ, Đảo Kho Báu, album cổ vật, sự kiện tuần và mùa giải. Chơi cùng bạn bè ở gần. Không mất mạng, không chờ đợi, chơi offline, 16 ngôn ngữ.
+</vi>
+<ja>
+初回バージョン：52の島に780ステージ、6種類の宝石、特別な宝石とスーパーコンボ、金色の砂、海賊の宝箱、金貨と鎖、ハンマー、シャッフル、+5手。毎日の宝、ミッション、宝島、遺物アルバム、週替わりイベントとシーズン。近くのともだちと遊べます。ライフなし、待ち時間なし、オフライン対応、16言語。
+</ja>
+<ko>
+첫 버전: 52개 섬에 780개 레벨, 보석 6종, 특수 보석과 슈퍼 콤보, 황금 모래, 해적 보물상자, 금화, 사슬, 그리고 망치, 섞기, +5 이동. 매일의 보물, 미션, 보물섬, 유물 도감, 주간 이벤트와 시즌. 가까운 친구와 함께 플레이. 생명도 기다림도 없고, 오프라인으로 작동하며, 16개 언어를 지원합니다.
+</ko>
+<zh>
+首个版本：52 座岛屿上的 780 个关卡，6 种宝石，特殊宝石和超级连击，黄金沙、海盗宝箱、金币和锁链，以及锤子、重新洗牌和 +5 步。每日宝藏、任务、宝藏岛、遗物图鉴、每周活动和赛季。可与身边的朋友一起玩。没有体力，无需等待，可离线运行，支持 16 种语言。
+</zh>
