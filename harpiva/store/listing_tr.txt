@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Mızıka Öğren
+
+SHORT DESCRIPTION (max 80)
+Sıfırdan mızıka dersleri, tablar, bending, şarkılar ve mikrofonlu akort
+
+FULL DESCRIPTION (max 4000)
+Diyatonik mızıka çalmayı sıfırdan öğrenin, günde birkaç dakika. Harpiva sizi mikrofonla dinler ve notanın doğru olup olmadığını delik delik söyler, bend yaparken bile. Ücretsizdir ve internet olmadan çalışır.
+
+SIFIRDAN BİR KURS
+Net bir sırayla 12 kısa ders: mızıka nasıl tutulur, her seferinde tek nota, üfleme ve çekme, Do gamı, pes ve tiz sesler, ilk bendiniz, 3. ve 2. delikler, ikinci pozisyon (cross harp), blues gamı ve üfleme bendleri. Örneği dinleyin, sonra çalın: uygulama her notayı bekler ve doğru çaldığınızda ilerler.
+
+MIZIKANIZI TANIYAN BİR MİKROFON
+Dinle ekranı hangi deliği çaldığınızı, üfleme mi çekme mi olduğunu, nota adını ve kaç sent alçak ya da yüksek olduğunuzu gösterir. Bend yapılmış notaları da tanır.
+
+BENDING ANTRENÖRÜ
+Bending blues sesidir ve öğrenmesi en zor şeydir. Bend yapılmış bir nota seçin, bir çubuk ne kadar indiğinizi göstersin: yeşil çizgiye ulaşın ve orada tutun.
+
+TABLI ŞARKILAR
+Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells ve Sol'de bir blues gibi telifsiz melodiler. Örneği istediğiniz hızda dinleyin, sonra mikrofonla nota nota çalın.
+
+ÇALIŞMA MODLARI
+- Kulak eğitimi: uygulama bir nota çalar, siz deliği bulursunuz (3 seviye)
+- 60 saniye: bir dakikada olabildiğince çok delik çalın
+- Uzun nota: temiz bir notayı mümkün olduğunca uzun tutun
+- Serbest çalma: ekranda akorlu bir mızıka
+- Günlük görev: her gün yeni bir cümle ve gün serisi
+
+DELİK HARİTASI
+10 deliğin hepsi, üfleme, çekme ve bend notalarıyla. Duymak için bir deliğe dokunun.
+
+SİZİN İÇİN YAPILDI
+- Do, Sol, La, Si bemol, Re, Mi ve Fa mızıkalar
+- Örnek hızı yüzde 50 ile yüzde 150 arası
+- Sıkılık, mikrofon hassasiyeti, geri sayım
+- Notaları tab (4, -4), nota adı veya ikisi birden göster
+- 16 dil
+- Hesap yok, abonelik yok
+
+Mikrofon sesi telefonunuzda analiz edilir, asla kaydedilmez ve gönderilmez.
+
+Harpiva ücretsizdir ve reklamlarla desteklenir. Reklamlar siz çalarken asla görünmez.
+
+RELEASE NOTES (max 500)
+Harpiva'nın ilk sürümü: 12 derslik mızıka kursu, her deliği ve her bendi tanıyan mikrofon, bending antrenörü, tablı şarkılar, 5 çalışma modu ve 7 mızıka tonu. Harpiva ile öğrendiğiniz için teşekkürler.

@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Mondharmonica leren
+
+SHORT DESCRIPTION (max 80)
+Mondharmonica leren vanaf nul met tabs, bendtrainer, liedjes en microfoon
+
+FULL DESCRIPTION (max 4000)
+Leer de diatonische mondharmonica spelen vanaf nul, een paar minuten per dag. Harpiva luistert met de microfoon mee en zegt of de noot klopt, gat voor gat, ook als je bendt. De app is gratis en werkt offline.
+
+EEN CURSUS VANAF NUL
+12 korte lessen in een duidelijke volgorde: hoe je de mondharmonica vasthoudt, één noot tegelijk, blazen en zuigen, de C-toonladder, lage en hoge noten, je eerste bend, gat 3 en 2, tweede positie (cross harp), de bluesladder en blow bends. Luister naar het voorbeeld en speel dan: de app wacht op elke noot en gaat verder als je hem goed speelt.
+
+EEN MICROFOON DIE JE MONDHARMONICA KENT
+Het scherm Luisteren toont in welk gat je speelt, blazen of zuigen, de notennaam en hoeveel cent je te laag of te hoog zit. Ook gebende noten worden herkend.
+
+BENDTRAINER
+Bending is het geluid van de blues en het moeilijkste om te leren. Kies een gebende noot en een balk toont hoe ver je omlaag bent gegaan: bereik de groene lijn en houd vast.
+
+LIEDJES MET TABS
+Melodieën uit het publiek domein, zoals Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells en een blues in G. Luister naar het voorbeeld in het tempo dat je wilt en speel dan noot voor noot met de microfoon.
+
+OEFENMODI
+- Gehoortraining: de app speelt een noot, jij zoekt het gat (3 niveaus)
+- 60 seconden: speel zoveel gaten als je kunt in één minuut
+- Lange noot: houd een zuivere noot zo lang mogelijk vast
+- Vrij spelen: een mondharmonica op het scherm, met akkoorden
+- Dagelijkse uitdaging: elke dag een nieuwe frase en een reeks dagen op rij
+
+HET GATENSCHEMA
+Alle 10 gaten met blaas-, zuig- en gebogen noten. Tik op een gat om het te horen.
+
+OP JOUW MAAT
+- Mondharmonica's in C, G, A, Bb, D, E en F
+- Tempo van het voorbeeld van 50% tot 150%
+- Hoe streng, microfoongevoeligheid, aftelling
+- Noten tonen als tabs (4, -4), notennamen of beide
+- 16 talen
+- Geen account, geen abonnement
+
+Het geluid van de microfoon wordt op je telefoon geanalyseerd en nooit opgenomen of verzonden.
+
+Harpiva is gratis en wordt gefinancierd met advertenties. Advertenties verschijnen nooit tijdens het spelen.
+
+RELEASE NOTES (max 500)
+Eerste versie van Harpiva: een mondharmonicacursus met 12 lessen, een microfoon die elk gat en elke bend herkent, een bendtrainer, liedjes met tabs, 5 oefenmodi en 7 mondharmonicatoonsoorten. Bedankt voor het leren met Harpiva!

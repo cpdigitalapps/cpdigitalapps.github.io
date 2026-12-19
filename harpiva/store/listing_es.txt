@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Aprende Armónica
+
+SHORT DESCRIPTION (max 80)
+Lecciones de armónica desde cero con tablaturas, bending, canciones y afinador
+
+FULL DESCRIPTION (max 4000)
+Aprende a tocar la armónica diatónica desde cero, unos minutos al día. Harpiva te escucha con el micrófono y te dice si la nota es correcta, agujero por agujero, incluso cuando haces un bend. Es gratis y funciona sin conexión.
+
+UN CURSO DESDE CERO
+12 lecciones cortas en un orden claro: cómo sujetar la armónica, una nota cada vez, soplar y aspirar, la escala de Do, notas graves y agudas, tu primer bend, los agujeros 3 y 2, segunda posición (cross harp), la escala de blues y los bends de soplido. Escucha el ejemplo y toca: la app espera cada nota y avanza cuando la tocas bien.
+
+UN MICRÓFONO QUE CONOCE TU ARMÓNICA
+La pantalla Escuchar muestra qué agujero tocas, si soplas o aspiras, el nombre de la nota y cuántos cents te quedas bajo o alto. También reconoce las notas con bend.
+
+ENTRENADOR DE BENDING
+El bending es el sonido del blues y lo más difícil de aprender. Elige una nota con bend y una barra muestra cuánto has bajado: llega a la línea verde y mantenla.
+
+CANCIONES CON TABLATURAS
+Melodías de dominio público como Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells y un blues en Sol. Escucha el ejemplo a la velocidad que quieras y toca nota a nota con el micrófono.
+
+MODOS DE PRÁCTICA
+- Entrena el oído: la app toca una nota y tú encuentras el agujero (3 niveles)
+- 60 segundos: toca todos los agujeros que puedas en un minuto
+- Nota larga: mantén una nota limpia el mayor tiempo posible
+- Toque libre: una armónica en la pantalla, con acordes
+- Reto diario: una frase nueva cada día y una racha de días
+
+EL MAPA DE AGUJEROS
+Los 10 agujeros con notas de soplido, aspiración y bends. Toca un agujero para oírlo.
+
+HECHA PARA TI
+- Armónicas en Do, Sol, La, Si bemol, Re, Mi y Fa
+- Velocidad del ejemplo del 50% al 150%
+- Nivel de exigencia, sensibilidad del micrófono y cuenta atrás
+- Notas como tablaturas (4, -4), nombres de nota o ambos
+- 16 idiomas
+- Sin cuenta y sin suscripción
+
+El sonido del micrófono se analiza en tu teléfono y nunca se graba ni se envía.
+
+Harpiva es gratis y se financia con anuncios. Los anuncios nunca aparecen mientras tocas.
+
+RELEASE NOTES (max 500)
+Primera versión de Harpiva: un curso de armónica de 12 lecciones, un micrófono que reconoce cada agujero y cada bend, un entrenador de bending, canciones con tablaturas, 5 modos de práctica y 7 tonalidades de armónica. Gracias por aprender con Harpiva.

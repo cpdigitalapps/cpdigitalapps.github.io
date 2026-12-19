@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Aprender Harmónica
+
+SHORT DESCRIPTION (max 80)
+Lições de harmónica do zero com tablaturas, bending, músicas e afinador
+
+FULL DESCRIPTION (max 4000)
+Aprende a tocar harmónica diatónica do zero, uns minutos por dia. A Harpiva ouve-te através do microfone e diz-te se a nota está certa, buraco a buraco, mesmo quando fazes um bend. É grátis e funciona sem ligação à internet.
+
+UM CURSO DO ZERO
+12 lições curtas numa ordem clara: como segurar a harmónica, uma nota de cada vez, soprar e aspirar, a escala de Dó, notas graves e agudas, o teu primeiro bend, os buracos 3 e 2, segunda posição (cross harp), a escala de blues e os bends de sopro. Ouve o exemplo e toca: a app espera por cada nota e avança quando a tocas bem.
+
+UM MICROFONE QUE CONHECE A TUA HARMÓNICA
+O ecrã Ouvir mostra que buraco estás a tocar, se sopras ou aspiras, o nome da nota e quantos cents estás abaixo ou acima. Reconhece também as notas com bend.
+
+TREINADOR DE BENDING
+O bending é o som do blues e o mais difícil de aprender. Escolhe uma nota com bend e uma barra mostra até onde desceste: chega à linha verde e mantém.
+
+MÚSICAS COM TABLATURAS
+Melodias de domínio público como Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells e um blues em Sol. Ouve o exemplo à velocidade que quiseres e toca nota a nota com o microfone.
+
+MODOS DE PRÁTICA
+- Treino de ouvido: a app toca uma nota e tu encontras o buraco (3 níveis)
+- 60 segundos: toca o máximo de buracos que conseguires num minuto
+- Nota longa: mantém uma nota limpa o mais tempo possível
+- Toque livre: uma harmónica no ecrã, com acordes
+- Desafio diário: uma frase nova todos os dias e uma sequência de dias
+
+O MAPA DOS BURACOS
+Os 10 buracos com notas de sopro, aspiração e bends. Toca num buraco para o ouvires.
+
+FEITA PARA TI
+- Harmónicas em Dó, Sol, Lá, Si bemol, Ré, Mi e Fá
+- Velocidade do exemplo de 50% a 150%
+- Nível de exigência, sensibilidade do microfone e contagem decrescente
+- Notas como tablaturas (4, -4), nomes de notas ou ambos
+- 16 idiomas
+- Sem conta e sem subscrição
+
+O som do microfone é analisado no teu telemóvel e nunca é gravado nem enviado.
+
+A Harpiva é grátis e é financiada por anúncios. Os anúncios nunca aparecem enquanto tocas.
+
+RELEASE NOTES (max 500)
+Primeira versão da Harpiva: um curso de harmónica com 12 lições, um microfone que reconhece cada buraco e cada bend, um treinador de bending, músicas com tablaturas, 5 modos de prática e 7 tonalidades de harmónica. Obrigado por aprenderes com a Harpiva.

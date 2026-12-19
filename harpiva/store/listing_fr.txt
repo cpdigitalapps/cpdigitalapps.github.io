@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Apprendre l'harmonica
+
+SHORT DESCRIPTION (max 80)
+Cours d'harmonica de zéro avec tablatures, bends, morceaux et accordeur micro
+
+FULL DESCRIPTION (max 4000)
+Apprenez à jouer de l'harmonica diatonique de zéro, quelques minutes par jour. Harpiva vous écoute avec le microphone et vous dit si la note est juste, trou par trou, même quand vous faites un bend. Elle est gratuite et fonctionne hors ligne.
+
+UN COURS DE ZÉRO
+12 leçons courtes dans un ordre clair : comment tenir l'harmonica, une note à la fois, souffler et aspirer, la gamme de Do, notes graves et aiguës, votre premier bend, les trous 3 et 2, deuxième position (cross harp), la gamme blues et les bends en soufflé. Écoutez l'exemple, puis jouez : l'appli attend chaque note et passe à la suite quand vous la jouez juste.
+
+UN MICRO QUI CONNAÎT VOTRE HARMONICA
+L'écran Écouter indique quel trou vous jouez, soufflé ou aspiré, le nom de la note et de combien de cents vous êtes trop bas ou trop haut. Il reconnaît aussi les notes bendées.
+
+ENTRAÎNEUR DE BENDING
+Le bending, c'est le son du blues, et c'est le plus difficile à apprendre. Choisissez une note bendée et une barre montre jusqu'où vous êtes descendu : atteignez la ligne verte et tenez-la.
+
+MORCEAUX AVEC TABLATURES
+Des mélodies du domaine public comme Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells et un blues en Sol. Écoutez l'exemple à la vitesse de votre choix, puis jouez note par note avec le microphone.
+
+MODES D'ENTRAÎNEMENT
+- Oreille : l'appli joue une note, vous trouvez le trou (3 niveaux)
+- 60 secondes : jouez un maximum de trous en une minute
+- Note longue : tenez une note propre le plus longtemps possible
+- Jeu libre : une harmonica à l'écran, avec des accords
+- Défi du jour : une nouvelle phrase chaque jour et une série de jours
+
+LA CARTE DES TROUS
+Les 10 trous avec les notes soufflées, aspirées et bendées. Touchez un trou pour l'entendre.
+
+FAITE POUR VOUS
+- Harmonicas en Do, Sol, La, Si bémol, Ré, Mi et Fa
+- Vitesse de l'exemple de 50 % à 150 %
+- Niveau d'exigence, sensibilité du micro, compte à rebours
+- Notes en tablatures (4, -4), en noms de notes ou les deux
+- 16 langues
+- Sans compte, sans abonnement
+
+Le son du microphone est analysé sur votre téléphone et n'est jamais enregistré ni envoyé.
+
+Harpiva est gratuite et financée par la publicité. Les publicités n'apparaissent jamais pendant que vous jouez.
+
+RELEASE NOTES (max 500)
+Première version de Harpiva : un cours d'harmonica de 12 leçons, un micro qui reconnaît chaque trou et chaque bend, un entraîneur de bending, des morceaux avec tablatures, 5 modes d'entraînement et 7 tonalités d'harmonica. Merci d'apprendre avec Harpiva.

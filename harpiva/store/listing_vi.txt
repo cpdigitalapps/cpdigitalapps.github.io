@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Học kèn harmonica
+
+SHORT DESCRIPTION (max 80)
+Học kèn harmonica từ đầu với tab, luyện bẻ nốt, bài hát và chỉnh âm bằng mic
+
+FULL DESCRIPTION (max 4000)
+Học chơi kèn harmonica diatonic từ con số không, chỉ vài phút mỗi ngày. Harpiva lắng nghe qua micro và cho biết nốt đúng hay sai, từng lỗ một, kể cả khi bạn bẻ nốt (bend). Ứng dụng miễn phí và hoạt động ngoại tuyến.
+
+KHÓA HỌC TỪ ĐẦU
+12 bài học ngắn theo thứ tự rõ ràng: cách cầm kèn, từng nốt một, thổi và hít, gam Đô trưởng, nốt thấp và nốt cao, lần bẻ nốt đầu tiên, lỗ 3 và lỗ 2, vị trí thứ hai (cross harp), gam blues và bẻ nốt khi thổi. Nghe ví dụ rồi chơi: ứng dụng chờ từng nốt và chuyển tiếp khi bạn chơi đúng.
+
+MICRO HIỂU CÂY KÈN CỦA BẠN
+Màn hình Nghe cho biết bạn đang chơi lỗ nào, thổi hay hít, tên nốt và lệch thấp hay cao bao nhiêu cent. Các nốt bẻ cũng được nhận diện.
+
+BÀI TẬP BẺ NỐT
+Bẻ nốt là âm thanh của blues và cũng là kỹ thuật khó học nhất. Chọn một nốt bẻ và thanh chỉ báo cho thấy bạn hạ xuống bao nhiêu: chạm vạch xanh và giữ vững.
+
+BÀI HÁT CÓ TAB
+Giai điệu thuộc phạm vi công cộng như Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells và một bài blues cung Sol. Nghe ví dụ với tốc độ bạn muốn, rồi chơi từng nốt với micro.
+
+CHẾ ĐỘ LUYỆN TẬP
+- Luyện tai: ứng dụng phát một nốt, bạn tìm đúng lỗ (3 cấp độ)
+- 60 giây: chơi được bao nhiêu lỗ trong một phút
+- Nốt dài: giữ một nốt sạch càng lâu càng tốt
+- Chơi tự do: một cây kèn trên màn hình, kèm hợp âm
+- Thử thách hằng ngày: mỗi ngày một câu mới và chuỗi ngày liên tiếp
+
+SƠ ĐỒ CÁC LỖ
+Cả 10 lỗ với nốt thổi, nốt hít và nốt bẻ. Chạm vào một lỗ để nghe thử.
+
+TÙY CHỈNH THEO Ý BẠN
+- Kèn harmonica các tông C, G, A, Bb, D, E và F
+- Tốc độ ví dụ từ 50% đến 150%
+- Độ nghiêm ngặt, độ nhạy micro, đếm ngược
+- Hiển thị nốt dạng tab (4, -4), tên nốt hoặc cả hai
+- 16 ngôn ngữ
+- Không cần tài khoản, không đăng ký trả phí
+
+Âm thanh từ micro được phân tích ngay trên điện thoại và không bao giờ bị ghi lại hay gửi đi.
+
+Harpiva miễn phí và được hỗ trợ bởi quảng cáo. Quảng cáo không bao giờ xuất hiện khi bạn đang chơi.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Harpiva: khóa học harmonica 12 bài, micro nhận diện mọi lỗ và nốt bẻ, bài tập bẻ nốt, bài hát có tab, 5 chế độ luyện tập và 7 tông kèn. Cảm ơn bạn đã học cùng Harpiva!

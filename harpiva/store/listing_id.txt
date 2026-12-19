@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Belajar Harmonika
+
+SHORT DESCRIPTION (max 80)
+Belajar harmonika dari nol dengan tab, latihan bending, lagu, tuner mikrofon
+
+FULL DESCRIPTION (max 4000)
+Belajar memainkan harmonika diatonis dari nol, hanya beberapa menit sehari. Harpiva mendengarkan lewat mikrofon dan memberi tahu apakah nadanya benar, lubang demi lubang, bahkan saat Anda melakukan bending. Gratis dan bisa dipakai offline.
+
+KURSUS DARI NOL
+12 pelajaran singkat dengan urutan jelas: cara memegang harmonika, satu nada setiap kali, tiup dan hisap, tangga nada C, nada rendah dan tinggi, bending pertama, lubang 3 dan 2, posisi kedua (cross harp), tangga nada blues, dan blow bend. Dengarkan contohnya, lalu mainkan: aplikasi menunggu setiap nada dan lanjut saat Anda memainkannya dengan benar.
+
+MIKROFON YANG MENGENAL HARMONIKA ANDA
+Layar Dengar menunjukkan lubang yang sedang dimainkan, tiup atau hisap, nama nada, dan berapa cent nadanya terlalu rendah atau tinggi. Nada hasil bending juga dikenali.
+
+PELATIH BENDING
+Bending adalah suara blues, dan hal tersulit untuk dipelajari. Pilih nada bending dan sebuah bar menunjukkan seberapa jauh nada turun: capai garis hijau lalu tahan.
+
+LAGU DENGAN TAB
+Melodi domain publik seperti Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells, dan blues dalam nada G. Dengarkan contohnya dengan kecepatan yang Anda mau, lalu mainkan nada demi nada dengan mikrofon.
+
+MODE LATIHAN
+- Latihan telinga: aplikasi memainkan satu nada, Anda mencari lubangnya (3 level)
+- 60 detik: mainkan sebanyak mungkin lubang dalam satu menit
+- Nada panjang: tahan satu nada bersih selama mungkin
+- Main bebas: harmonika di layar, lengkap dengan akor
+- Tantangan harian: frasa baru setiap hari dan rangkaian hari berturut-turut
+
+BAGAN LUBANG
+Semua 10 lubang dengan nada tiup, hisap, dan bending. Ketuk lubang untuk mendengarnya.
+
+SESUAI KEBUTUHAN ANDA
+- Harmonika dalam nada C, G, A, Bb, D, E, dan F
+- Kecepatan contoh dari 50% sampai 150%
+- Tingkat ketelitian, sensitivitas mikrofon, hitung mundur
+- Tampilkan nada sebagai tab (4, -4), nama nada, atau keduanya
+- 16 bahasa
+- Tanpa akun, tanpa langganan
+
+Suara mikrofon dianalisis di ponsel Anda dan tidak pernah direkam atau dikirim.
+
+Harpiva gratis dan didukung iklan. Iklan tidak pernah muncul saat Anda bermain.
+
+RELEASE NOTES (max 500)
+Versi pertama Harpiva: kursus harmonika 12 pelajaran, mikrofon yang mengenali setiap lubang dan bending, pelatih bending, lagu dengan tab, 5 mode latihan, dan 7 nada dasar harmonika. Terima kasih sudah belajar bersama Harpiva!

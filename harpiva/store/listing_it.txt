@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Impara l'Armonica
+
+SHORT DESCRIPTION (max 80)
+Lezioni di armonica da zero con tablature, bending, brani e accordatore col mic
+
+FULL DESCRIPTION (max 4000)
+Impara a suonare l'armonica diatonica da zero, pochi minuti al giorno. Harpiva ti ascolta col microfono e ti dice se la nota è giusta, foro per foro, anche quando la pieghi (bending). È gratis e funziona offline.
+
+UN CORSO DA ZERO
+12 lezioni brevi in ordine chiaro: come si tiene l'armonica, una nota alla volta, soffiare e aspirare, la scala di Do, le note basse e alte, il primo bending, i fori 3 e 2, la seconda posizione (cross harp), la scala blues e i bending soffiati. Ascolta l'esempio, poi suona: l'app aspetta ogni nota e va avanti quando la suoni giusta.
+
+UN MICROFONO CHE CONOSCE LA TUA ARMONICA
+La schermata Ascolta mostra quale foro stai suonando, soffiato o aspirato, il nome della nota e di quanti centesimi sei calante o crescente. Riconosce anche le note piegate.
+
+ALLENATORE DI BENDING
+Il bending è il suono del blues, e la cosa più difficile da imparare. Scegli una nota piegata e una barra mostra quanto sei sceso: arriva sulla linea verde e tienila.
+
+BRANI CON LE TABLATURE
+Melodie di pubblico dominio come Inno alla gioia, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells e un blues in Sol. Ascolta l'esempio alla velocità che vuoi, poi suona nota per nota col microfono.
+
+MODALITÀ DI ESERCIZIO
+- Allena l'orecchio: l'app suona una nota, tu trovi il foro (3 livelli)
+- 60 secondi: suona più fori che puoi in un minuto
+- Nota lunga: tieni una nota pulita il più a lungo possibile
+- Suona libero: un'armonica sullo schermo, con gli accordi
+- Sfida del giorno: una frase nuova ogni giorno e i giorni di fila
+
+LA MAPPA DEI FORI
+Tutti i 10 fori con note soffiate, aspirate e piegate. Tocca un foro per sentirlo.
+
+FATTA PER TE
+- Armoniche in Do, Sol, La, Sib, Re, Mi e Fa
+- Velocità degli esempi dal 50% al 150%
+- Precisione, sensibilità del microfono, conto alla rovescia
+- Note come tablature (4, -4), nomi delle note o entrambi
+- 16 lingue
+- Nessun account, nessun abbonamento
+
+Il suono del microfono viene analizzato sul telefono e non viene mai registrato né inviato.
+
+Harpiva è gratis e si sostiene con la pubblicità. La pubblicità non compare mai mentre suoni.
+
+RELEASE NOTES (max 500)
+Prima versione di Harpiva: un corso di armonica in 12 lezioni, un microfono che riconosce ogni foro e ogni bending, un allenatore di bending, brani con le tablature, 5 modalità di esercizio e 7 tonalità di armonica. Grazie di imparare con Harpiva!

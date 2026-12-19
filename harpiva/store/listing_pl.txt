@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Nauka harmonijki
+
+SHORT DESCRIPTION (max 80)
+Lekcje harmonijki od zera: tabulatury, bending, piosenki i tuner z mikrofonem
+
+FULL DESCRIPTION (max 4000)
+Naucz się grać na harmonijce diatonicznej od zera, kilka minut dziennie. Harpiva słucha Cię przez mikrofon i mówi, czy dźwięk jest dobry, otwór po otworze, nawet gdy robisz bend. Aplikacja jest darmowa i działa offline.
+
+KURS OD ZERA
+12 krótkich lekcji w jasnej kolejności: jak trzymać harmonijkę, jeden dźwięk naraz, dmuchanie i ciągnięcie, gama C-dur, niskie i wysokie dźwięki, Twój pierwszy bend, otwory 3 i 2, druga pozycja (cross harp), skala bluesowa i bendy na dmuchu. Posłuchaj przykładu, a potem zagraj: aplikacja czeka na każdy dźwięk i idzie dalej, gdy zagrasz go dobrze.
+
+MIKROFON, KTÓRY ZNA TWOJĄ HARMONIJKĘ
+Ekran Słuchaj pokazuje, na którym otworze grasz, czy dmuchasz, czy ciągniesz, nazwę dźwięku i o ile centów jesteś za nisko lub za wysoko. Rozpoznaje też dźwięki z bendem.
+
+TRENER BENDINGU
+Bending to brzmienie bluesa i najtrudniejsza rzecz do nauczenia. Wybierz dźwięk z bendem, a pasek pokaże, jak nisko zeszłaś lub zszedłeś: dojdź do zielonej linii i utrzymaj ją.
+
+PIOSENKI Z TABULATURAMI
+Melodie z domeny publicznej, takie jak Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells oraz blues w G. Posłuchaj przykładu w wybranym tempie, a potem graj dźwięk po dźwięku z mikrofonem.
+
+TRYBY ĆWICZEŃ
+- Trening słuchu: aplikacja gra dźwięk, a Ty znajdujesz otwór (3 poziomy)
+- 60 sekund: zagraj jak najwięcej otworów w minutę
+- Długi dźwięk: utrzymaj czysty dźwięk tak długo, jak się da
+- Swobodna gra: harmonijka na ekranie, z akordami
+- Wyzwanie dnia: nowa fraza każdego dnia i seria dni
+
+MAPA OTWORÓW
+Wszystkie 10 otworów z dźwiękami na dmuchu, na ciągu i z bendami. Dotknij otworu, aby go usłyszeć.
+
+STWORZONA DLA CIEBIE
+- Harmonijki w stroju C, G, A, B (Bb), D, E i F
+- Tempo przykładu od 50% do 150%
+- Surowość oceny, czułość mikrofonu, odliczanie
+- Dźwięki jako tabulatury (4, -4), nazwy nut lub oba naraz
+- 16 języków
+- Bez konta i bez subskrypcji
+
+Dźwięk z mikrofonu jest analizowany na Twoim telefonie i nigdy nie jest nagrywany ani wysyłany.
+
+Harpiva jest darmowa i utrzymuje się z reklam. Reklamy nigdy nie pojawiają się podczas gry.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Harpiva: kurs harmonijki z 12 lekcjami, mikrofon rozpoznający każdy otwór i każdy bend, trener bendingu, piosenki z tabulaturami, 5 trybów ćwiczeń i 7 stroi harmonijek. Dziękujemy, że uczysz się z Harpiva.

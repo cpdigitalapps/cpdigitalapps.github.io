@@ -1,0 +1,45 @@
+TITLE (max 30)
+Harpiva: Mundharmonika lernen
+
+SHORT DESCRIPTION (max 80)
+Mundharmonika von null: Tabs, Bending, Lieder und Stimmgerät per Mikrofon
+
+FULL DESCRIPTION (max 4000)
+Lerne die diatonische Mundharmonika von null, jeden Tag ein paar Minuten. Harpiva hört dir über das Mikrofon zu und sagt dir, ob die Note stimmt, Loch für Loch, auch wenn du die Note bendest. Die App ist kostenlos und funktioniert offline.
+
+EIN KURS VON NULL
+12 kurze Lektionen in klarer Reihenfolge: wie man die Mundharmonika hält, eine Note nach der anderen, Blasen und Ziehen, die C-Dur-Tonleiter, tiefe und hohe Töne, dein erster Bend, die Löcher 3 und 2, zweite Lage (Cross Harp), die Bluesskala und Blasbends. Hör dir das Beispiel an und spiel dann: Die App wartet auf jede Note und geht weiter, sobald du sie richtig spielst.
+
+EIN MIKROFON, DAS DEINE MUNDHARMONIKA KENNT
+Der Bildschirm Zuhören zeigt, welches Loch du spielst, ob geblasen oder gezogen, den Notennamen und um wie viele Cent du zu tief oder zu hoch bist. Auch gebendete Noten werden erkannt.
+
+BENDING-TRAINER
+Bending ist der Sound des Blues und das Schwierigste beim Lernen. Wähle eine gebendete Note, und ein Balken zeigt, wie weit du gekommen bist: Erreiche die grüne Linie und halte sie.
+
+LIEDER MIT TABS
+Gemeinfreie Melodien wie Ode to Joy, When the Saints Go Marching In, Amazing Grace, Oh! Susanna, Jingle Bells und ein Blues in G. Hör dir das Beispiel in der Geschwindigkeit deiner Wahl an und spiel dann Note für Note mit dem Mikrofon.
+
+ÜBUNGSMODI
+- Gehörbildung: Die App spielt eine Note, du findest das Loch (3 Stufen)
+- 60 Sekunden: Spiel in einer Minute so viele Löcher wie möglich
+- Langer Ton: Halte einen sauberen Ton so lange du kannst
+- Freies Spiel: eine Mundharmonika auf dem Bildschirm, mit Akkorden
+- Tagesaufgabe: jeden Tag eine neue Phrase und eine Serie von Tagen
+
+DIE LOCHÜBERSICHT
+Alle 10 Löcher mit Blas, Zug und Bendnoten. Tippe auf ein Loch, um es zu hören.
+
+FÜR DICH GEMACHT
+- Mundharmonikas in C, G, A, B (Bb), D, E und F
+- Beispieltempo von 50 % bis 150 %
+- Strenge, Mikrofonempfindlichkeit, Countdown
+- Noten als Tabs (4, -4), Notennamen oder beides
+- 16 Sprachen
+- Kein Konto, kein Abo
+
+Der Mikrofonton wird auf deinem Telefon analysiert und nie aufgenommen oder gesendet.
+
+Harpiva ist kostenlos und wird durch Werbung finanziert. Werbung erscheint nie, während du spielst.
+
+RELEASE NOTES (max 500)
+Erste Version von Harpiva: ein Mundharmonika-Kurs mit 12 Lektionen, ein Mikrofon, das jedes Loch und jeden Bend erkennt, ein Bending-Trainer, Lieder mit Tabs, 5 Übungsmodi und 7 Mundharmonika-Tonarten. Danke, dass du mit Harpiva lernst.
