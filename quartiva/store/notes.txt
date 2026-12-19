@@ -1,0 +1,48 @@
+<en-US>
+First version of Quartiva: make music with up to 4 musicians, one part at a time. Vocals, guitar, keys and drums, USB instruments, Online stage, play together on the same Wi-Fi, video grid, effects, daily challenge and artist profile.
+</en-US>
+<it-IT>
+Prima versione di Quartiva: fai musica con fino a 4 musicisti, una parte alla volta. Voce, chitarra, tastiera e batteria, strumenti USB, Palco online, suonare insieme sulla stessa Wi-Fi, griglia video, effetti, sfida del giorno e profilo d'artista.
+</it-IT>
+<es-ES>
+Primera versión de Quartiva: haz música con hasta 4 músicos, una parte cada vez. Voz, guitarra, teclado y batería, instrumentos USB, Escenario online, tocar juntos en la misma Wi-Fi, cuadrícula de vídeo, efectos, reto diario y perfil de artista.
+</es-ES>
+<fr-FR>
+Première version de Quartiva : faites de la musique avec jusqu'à 4 musiciens, une partie à la fois. Chant, guitare, clavier et batterie, instruments USB, Scène en ligne, jouer ensemble sur le même Wi-Fi, grille vidéo, effets, défi du jour et profil d'artiste.
+</fr-FR>
+<de-DE>
+Erste Version von Quartiva: Mach Musik mit bis zu 4 Musikern, eine Spur nach der anderen. Gesang, Gitarre, Keyboard und Schlagzeug, USB-Instrumente, Online-Bühne, zusammen im selben WLAN spielen, Video-Raster, Effekte, Tages-Challenge und Künstlerprofil.
+</de-DE>
+<pt-BR>
+Primeira versão do Quartiva: faça música com até 4 músicos, uma parte de cada vez. Voz, guitarra, teclado e bateria, instrumentos USB, Palco online, tocar juntos no mesmo Wi-Fi, grade de vídeo, efeitos, desafio do dia e perfil de artista.
+</pt-BR>
+<ru-RU>
+Первая версия Quartiva: создавайте музыку вместе с 4 музыкантами, по одной партии. Вокал, гитара, клавишные и ударные, USB-инструменты, онлайн-сцена, игра вместе в одной Wi-Fi сети, видеосетка, эффекты, задание дня и профиль артиста.
+</ru-RU>
+<tr-TR>
+Quartiva'nın ilk sürümü: 4 müzisyene kadar, her seferinde bir partiyle müzik yapın. Vokal, gitar, klavye ve davul, USB enstrümanlar, Çevrimiçi sahne, aynı Wi-Fi'de birlikte çalma, video ızgarası, efektler, günün görevi ve sanatçı profili.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Quartiva: twórz muzykę z maksymalnie 4 muzykami, po jednej partii. Wokal, gitara, klawisze i perkusja, instrumenty USB, Scena online, wspólne granie w tej samej sieci Wi-Fi, siatka wideo, efekty, wyzwanie dnia i profil artysty.
+</pl-PL>
+<nl-NL>
+Eerste versie van Quartiva: maak muziek met maximaal 4 muzikanten, één partij tegelijk. Zang, gitaar, keys en drums, USB-instrumenten, Online podium, samen spelen op dezelfde wifi, videoraster, effecten, dagelijkse uitdaging en artiestenprofiel.
+</nl-NL>
+<uk>
+Перша версія Quartiva: створюйте музику разом із 4 музикантами, по одній партії. Вокал, гітара, клавішні та ударні, USB-інструменти, онлайн-сцена, гра разом в одній мережі Wi-Fi, відеосітка, ефекти, завдання дня та профіль артиста.
+</uk>
+<id>
+Versi pertama Quartiva: bermusik bersama hingga 4 musisi, satu bagian setiap kali. Vokal, gitar, keyboard dan drum, instrumen USB, Panggung online, bermain bersama di Wi-Fi yang sama, grid video, efek, tantangan harian, dan profil artis.
+</id>
+<vi>
+Phiên bản đầu tiên của Quartiva: chơi nhạc cùng tối đa 4 nhạc công, từng phần một. Hát, guitar, keyboard và trống, nhạc cụ USB, Sân khấu trực tuyến, chơi cùng nhau trên cùng Wi-Fi, lưới video, hiệu ứng, thử thách hằng ngày và hồ sơ nghệ sĩ.
+</vi>
+<ja-JP>
+Quartivaの最初のバージョン：最大4人のミュージシャンで1パートずつ音楽を作ろう。ボーカル、ギター、キーボード、ドラム、USB楽器、オンラインステージ、同じWi-Fiでいっしょに演奏、ビデオグリッド、エフェクト、今日のチャレンジ、アーティストプロフィール。
+</ja-JP>
+<ko-KR>
+Quartiva 첫 버전: 최대 4명의 뮤지션과 한 파트씩 음악을 만드세요. 보컬, 기타, 키보드, 드럼, USB 악기, 온라인 무대, 같은 Wi-Fi에서 함께 연주, 비디오 그리드, 이펙트, 오늘의 챌린지, 아티스트 프로필.
+</ko-KR>
+<zh-CN>
+Quartiva 首个版本：最多 4 位音乐人一起，一次录一个声部。人声、吉他、键盘和鼓，USB 乐器，在线舞台，同一 Wi-Fi 一起演奏，视频网格，效果，每日挑战和艺人主页。
+</zh-CN>
