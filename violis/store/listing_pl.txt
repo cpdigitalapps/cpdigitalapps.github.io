@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Skrzypce i Stroik
+
+SHORT DESCRIPTION (max 80)
+Lekcje skrzypiec od zera, stroik, który słucha, układ palców i łatwe piosenki
+
+FULL DESCRIPTION (max 4000)
+Naucz się grać na skrzypcach od zera, kilka minut dziennie. Violis słucha Cię przez mikrofon: grasz dźwięk, a aplikacja od razu mówi, czy stroisz, czy jesteś trochę za wysoko, czy trochę za nisko. Działa offline i jest darmowa.
+
+DOKŁADNY STROIK
+Stroj G, D, A i E co do centa. Wskazówka pokazuje, jak daleko jesteś, a aplikacja podpowiada, kiedy użyć stroików, a kiedy kołków. Możesz zmienić wysokość odniesienia (A = 440 Hz lub inną).
+
+KURS OD ZERA
+18 krótkich lekcji w 5 działach: jak trzymać skrzypce i smyczek, strojenie, puste struny, długie pociągnięcia smyczka, rytm, pierwszy, drugi i trzeci palec oraz Twoje pierwsze piosenki. Każde ćwiczenie Cię słucha i daje do 3 gwiazdek.
+
+GDZIE KŁAŚĆ PALCE
+Czytelna podstrunnica w pierwszej pozycji z czterema strunami i ponumerowanymi palcami, z liniami, w których początkujący naklejają znaczniki. Dotknij punktu, aby usłyszeć dźwięk.
+
+GRAJ CZYSTO
+Ćwiczenia intonacji: aplikacja gra dźwięk, Ty go powtarzasz, a wskazówka pokazuje, czy grasz czysto. Skrzypce nie mają progów, więc to najważniejsza umiejętność.
+
+SMYCZEK I RYTM
+Smyczek w dół i w górę w wybranym tempie, z czterema rytmami do ćwiczenia równego, prostego dźwięku.
+
+10 ŁATWYCH PIOSENEK
+Melodie z domeny publicznej, takie jak Wlazł kotek na płotek, Panie Janie, Oda do radości i Menuet. Aplikacja czeka na każdy dźwięk, więc uczysz się we własnym tempie.
+
+WIĘCEJ SPOSOBÓW ĆWICZENIA
+- Wyzwanie dnia: 15 dźwięków, takie same dla wszystkich każdego dnia
+- Gra ze słuchu: znajdź ukryty dźwięk
+- 10 gam w pierwszej pozycji
+- Burdon: stały dźwięk do stroju
+- Metronom z tap tempo
+- Twoje postępy: dni z rzędu, czyste dźwięki, minuty, kalendarz
+
+OPCJE
+Dokładność sprawdzania, czas trzymania dźwięku, czułość mikrofonu, nazwy nut C D E lub Do Re Mi, głośność, wibracje i więcej.
+
+16 języków. Bez konta, bez subskrypcji.
+
+Violis jest darmowa i utrzymuje się z reklam. Reklamy nigdy nie pojawiają się podczas gry.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Violis: dokładny stroik, kurs skrzypiec z 18 lekcjami, który Cię słucha, podstrunnica w pierwszej pozycji, ćwiczenia intonacji, smyczka i rytmu, 10 łatwych piosenek, gamy, burdon, metronom i wyzwanie dnia. Dziękujemy, że uczysz się z Violis!

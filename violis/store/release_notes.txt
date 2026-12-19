@@ -1,0 +1,48 @@
+<en-US>
+First version of Violis: a precise tuner, a violin course of 18 lessons that listens to you, the fingerboard in first position, intonation, bow and rhythm exercises, 10 easy songs, scales, drone, metronome and a daily challenge. Thank you for learning with Violis!
+</en-US>
+<it-IT>
+Prima versione di Violis: un accordatore preciso, un corso di violino di 18 lezioni che ti ascolta, la tastiera in prima posizione, esercizi di intonazione, arco e ritmo, 10 canzoni facili, scale, bordone, metronomo e una sfida del giorno. Grazie per imparare con Violis!
+</it-IT>
+<es-ES>
+Primera versión de Violis: un afinador preciso, un curso de violín de 18 lecciones que te escucha, el diapasón en primera posición, ejercicios de entonación, arco y ritmo, 10 canciones fáciles, escalas, bordón, metrónomo y un reto diario. ¡Gracias por aprender con Violis!
+</es-ES>
+<fr-FR>
+Première version de Violis : un accordeur précis, un cours de violon de 18 leçons qui vous écoute, la touche en première position, exercices de justesse, d'archet et de rythme, 10 morceaux faciles, gammes, bourdon, métronome et un défi quotidien. Merci d'apprendre avec Violis !
+</fr-FR>
+<de-DE>
+Erste Version von Violis: ein präzises Stimmgerät, ein Geigenkurs mit 18 Lektionen, der dir zuhört, das Griffbrett in der ersten Lage, Übungen zu Intonation, Bogen und Rhythmus, 10 leichte Lieder, Tonleitern, Bordun, Metronom und eine Tagesaufgabe. Danke, dass du mit Violis lernst!
+</de-DE>
+<pt-BR>
+Primeira versão do Violis: um afinador preciso, um curso de violino de 18 lições que ouve você, o braço em primeira posição, exercícios de afinação, arco e ritmo, 10 músicas fáceis, escalas, bordão, metrônomo e um desafio diário. Obrigado por aprender com o Violis!
+</pt-BR>
+<ru-RU>
+Первая версия Violis: точный тюнер, курс скрипки из 18 уроков, который слушает вас, гриф в первой позиции, упражнения на интонацию, смычок и ритм, 10 простых песен, гаммы, бурдон, метроном и задание дня. Спасибо, что учитесь с Violis!
+</ru-RU>
+<tr-TR>
+Violis'in ilk sürümü: hassas bir akort aleti, seni dinleyen 18 derslik keman kursu, birinci pozisyonda klavye, entonasyon, yay ve ritim alıştırmaları, 10 kolay şarkı, gamlar, drone, metronom ve günlük görev. Violis ile öğrendiğin için teşekkürler!
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Violis: dokładny stroik, kurs skrzypiec z 18 lekcjami, który Cię słucha, podstrunnica w pierwszej pozycji, ćwiczenia intonacji, smyczka i rytmu, 10 łatwych piosenek, gamy, burdon, metronom i wyzwanie dnia. Dziękujemy, że uczysz się z Violis!
+</pl-PL>
+<nl-NL>
+Eerste versie van Violis: een nauwkeurige stemmer, een vioolcursus van 18 lessen die naar je luistert, de toets in de eerste positie, oefeningen voor intonatie, strijkstok en ritme, 10 makkelijke liedjes, toonladders, bourdon, metronoom en een dagelijkse uitdaging. Bedankt dat je leert met Violis!
+</nl-NL>
+<uk>
+Перша версія Violis: точний тюнер, курс скрипки з 18 уроків, що слухає вас, гриф у першій позиції, вправи на інтонацію, смичок і ритм, 10 простих пісень, гами, бурдон, метроном і завдання дня. Дякуємо, що вчитеся з Violis!
+</uk>
+<id>
+Versi pertama Violis: tuner akurat, kursus biola 18 pelajaran yang mendengarkanmu, papan jari di posisi pertama, latihan intonasi, busur dan ritme, 10 lagu mudah, tangga nada, drone, metronom, dan tantangan harian. Terima kasih sudah belajar bersama Violis!
+</id>
+<vi>
+Phiên bản đầu tiên của Violis: tuner chính xác, khóa học violin 18 bài biết lắng nghe bạn, cần đàn ở vị trí thứ nhất, bài tập cao độ, cung và nhịp điệu, 10 bài hát dễ, các gam, drone, máy đếm nhịp và thử thách mỗi ngày. Cảm ơn bạn đã học cùng Violis!
+</vi>
+<ja-JP>
+Violisの最初のバージョン:正確なチューナー、あなたの演奏を聴く18レッスンのバイオリンコース、第1ポジションの指板、音程・弓・リズムの練習、やさしい曲10曲、音階、ドローン、メトロノーム、今日のチャレンジ。Violisで学んでいただきありがとうございます!
+</ja-JP>
+<ko-KR>
+Violis 첫 버전: 정확한 튜너, 연주를 듣는 18레슨 바이올린 코스, 1포지션 지판, 음정, 활, 리듬 연습, 쉬운 곡 10곡, 음계, 드론, 메트로놈, 오늘의 도전. Violis와 함께 배워 주셔서 감사합니다!
+</ko-KR>
+<zh-CN>
+Violis 首个版本：精准调音器、会聆听你的 18 节小提琴课程、第一把位指板、音准、弓法和节奏练习、10 首简单曲目、音阶、持续音、节拍器和每日挑战。感谢你与 Violis 一起学习！
+</zh-CN>

@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Geige lernen & Tuner
+
+SHORT DESCRIPTION (max 80)
+Geigenunterricht ab null mit hörendem Stimmgerät, Griffbrett und leichte Lieder
+
+FULL DESCRIPTION (max 4000)
+Lerne Geige spielen, von null an, mit wenigen Minuten am Tag. Violis hört dir über das Mikrofon zu: Du spielst einen Ton und die App sagt dir sofort, ob du richtig, etwas zu hoch oder etwas zu tief bist. Sie funktioniert offline und ist kostenlos.
+
+EIN PRÄZISES STIMMGERÄT
+Stimme G, D, A und E auf den Cent genau. Die Nadel zeigt, wie weit du entfernt bist, und die App erklärt, wann du die Feinstimmer und wann die Wirbel benutzt. Du kannst den Kammerton ändern (A = 440 Hz oder anders).
+
+EIN KURS VON NULL AN
+18 kurze Lektionen in 5 Einheiten: Haltung von Geige und Bogen, Stimmen, leere Saiten, lange Bogenstriche, Rhythmus, erster, zweiter und dritter Finger und deine ersten Lieder. Jede Übung hört dir zu und gibt bis zu 3 Sterne.
+
+WOHIN MIT DEN FINGERN
+Ein klares Griffbrett in der ersten Lage mit den vier Saiten und den nummerierten Fingern, mit den Linien, an denen Anfänger Markierungen kleben. Tippe auf einen Punkt, um den Ton zu hören.
+
+SPIEL SAUBER
+Intonationsübungen: Die App spielt einen Ton, du spielst ihn nach und die Nadel zeigt, ob du sauber bist. Die Geige hat keine Bünde, darum ist das die wichtigste Fähigkeit.
+
+BOGEN UND RHYTHMUS
+Abstrich und Aufstrich im Tempo deiner Wahl, mit vier Rhythmen für einen geraden, gleichmäßigen Klang.
+
+10 LEICHTE LIEDER
+Gemeinfreie Melodien wie Morgen kommt der Weihnachtsmann, Bruder Jakob, Ode an die Freude und ein Menuett. Die App wartet auf jeden Ton, so lernst du in deinem Tempo.
+
+WEITERE ÜBUNGEN
+- Tagesaufgabe: 15 Töne, jeden Tag für alle gleich
+- Nach Gehör spielen: finde den versteckten Ton
+- 10 Tonleitern in der ersten Lage
+- Bordun: ein fester Ton zum Mitstimmen
+- Metronom mit Tap-Tempo
+- Dein Fortschritt: Tage in Folge, saubere Töne, Minuten, Kalender
+
+OPTIONEN
+Genauigkeit der Prüfung, Haltedauer jedes Tons, Mikrofonempfindlichkeit, Notennamen C D E oder Do Re Mi, Lautstärke, Vibration und mehr.
+
+16 Sprachen. Kein Konto, kein Abo.
+
+Violis ist kostenlos und wird durch Werbung finanziert. Werbung erscheint nie, während du spielst.
+
+RELEASE NOTES (max 500)
+Erste Version von Violis: ein präzises Stimmgerät, ein Geigenkurs mit 18 Lektionen, der dir zuhört, das Griffbrett in der ersten Lage, Übungen zu Intonation, Bogen und Rhythmus, 10 leichte Lieder, Tonleitern, Bordun, Metronom und eine Tagesaufgabe. Danke, dass du mit Violis lernst!

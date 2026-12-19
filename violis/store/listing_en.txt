@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Learn Violin & Tuner
+
+SHORT DESCRIPTION (max 80)
+Violin lessons from zero with a tuner that listens, finger chart and easy songs
+
+FULL DESCRIPTION (max 4000)
+Learn to play the violin from zero, a few minutes a day. Violis listens to you with the microphone: play a note and it tells you at once if you are in tune, a little high or a little low. It works offline and it is free.
+
+A PRECISE TUNER
+Tune G, D, A and E to the cent. The needle shows how far you are and the app explains when to use the fine tuners and when the pegs. You can change the reference pitch (A = 440 Hz or another).
+
+A COURSE FROM ZERO
+18 short lessons in 5 units: how to hold the violin and the bow, tuning, open strings, long bows, rhythm, the first, second and third finger, and your first songs. Every exercise listens to you and gives up to 3 stars.
+
+WHERE TO PUT THE FINGERS
+A clear fingerboard in first position with the four strings and the numbered fingers, with the lines where beginners put the tapes. Touch a dot to hear the note.
+
+PLAY IN TUNE
+Intonation exercises: the app plays a note, you play it back and the needle shows if you are in tune. The violin has no frets, so this is the most important skill.
+
+BOW AND RHYTHM
+Down bow and up bow at the tempo you choose, with four rhythms to practise a straight, even sound.
+
+10 EASY SONGS
+Public domain tunes such as Twinkle Twinkle, Frère Jacques, Ode to Joy and a Minuet. The app waits for every note, so you learn at your pace.
+
+MORE WAYS TO PRACTISE
+- Daily challenge: 15 notes, the same for everyone each day
+- Play by ear: find the hidden note
+- 10 scales in first position
+- Drone: a fixed note to play in tune against
+- Metronome with tap tempo
+- Your progress: days in a row, notes in tune, minutes, calendar
+
+OPTIONS
+Precision of the check, how long to hold each note, microphone sensitivity, note names C D E or Do Re Mi, volume, vibration and more.
+
+16 languages. No account, no subscription.
+
+Violis is free and is supported by ads. Ads never appear while you are playing.
+
+RELEASE NOTES (max 500)
+First version of Violis: a precise tuner, a violin course of 18 lessons that listens to you, the fingerboard in first position, intonation, bow and rhythm exercises, 10 easy songs, scales, drone, metronome and a daily challenge. Thank you for learning with Violis!

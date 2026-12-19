@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Violín y Afinador
+
+SHORT DESCRIPTION (max 80)
+Clases de violín desde cero con afinador que te escucha, posiciones y canciones
+
+FULL DESCRIPTION (max 4000)
+Aprende a tocar el violín desde cero, en unos minutos al día. Violis te escucha con el micrófono: tocas una nota y te dice al instante si estás afinado, un poco alto o un poco bajo. Funciona sin conexión y es gratis.
+
+UN AFINADOR PRECISO
+Afina Sol, Re, La y Mi al céntimo. La aguja muestra lo lejos que estás y la app explica cuándo usar los afinadores finos y cuándo las clavijas. Puedes cambiar el diapasón (La = 440 Hz u otro).
+
+UN CURSO DESDE CERO
+18 lecciones cortas en 5 unidades: cómo sujetar el violín y el arco, afinación, cuerdas al aire, arcos largos, ritmo, primer, segundo y tercer dedo y tus primeras canciones. Cada ejercicio te escucha y da hasta 3 estrellas.
+
+DÓNDE PONER LOS DEDOS
+Un diapasón claro en primera posición con las cuatro cuerdas y los dedos numerados, con las líneas donde los principiantes ponen las marcas. Toca un punto para oír la nota.
+
+TOCA AFINADO
+Ejercicios de entonación: la app toca una nota, tú la repites y la aguja muestra si estás afinado. El violín no tiene trastes, así que esta es la habilidad más importante.
+
+ARCO Y RITMO
+Arco hacia abajo y hacia arriba al tempo que elijas, con cuatro ritmos para practicar un sonido recto y uniforme.
+
+10 CANCIONES FÁCILES
+Melodías de dominio público como Estrellita, ¿dónde estás?, Fray Santiago, Oda a la alegría y un Minueto. La app espera cada nota, así aprendes a tu ritmo.
+
+MÁS FORMAS DE PRACTICAR
+- Reto del día: 15 notas, iguales para todos cada día
+- Toca de oído: encuentra la nota oculta
+- 10 escalas en primera posición
+- Bordón: una nota fija para afinar contra ella
+- Metrónomo con tap tempo
+- Tu progreso: días seguidos, notas afinadas, minutos, calendario
+
+OPCIONES
+Precisión de la comprobación, duración de cada nota, sensibilidad del micrófono, nombres de notas C D E o Do Re Mi, volumen, vibración y más.
+
+16 idiomas. Sin cuenta, sin suscripción.
+
+Violis es gratis y se mantiene con anuncios. Los anuncios nunca aparecen mientras tocas.
+
+RELEASE NOTES (max 500)
+Primera versión de Violis: un afinador preciso, un curso de violín de 18 lecciones que te escucha, el diapasón en primera posición, ejercicios de entonación, arco y ritmo, 10 canciones fáciles, escalas, bordón, metrónomo y un reto diario. ¡Gracias por aprender con Violis!

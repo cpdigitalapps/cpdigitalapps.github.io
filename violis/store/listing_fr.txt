@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Violon et Accordeur
+
+SHORT DESCRIPTION (max 80)
+Cours de violon dès zéro, accordeur qui écoute, doigtés et morceaux faciles
+
+FULL DESCRIPTION (max 4000)
+Apprenez à jouer du violon dès zéro, en quelques minutes par jour. Violis vous écoute avec le micro : vous jouez une note et il vous dit aussitôt si vous êtes juste, un peu haut ou un peu bas. Il fonctionne hors ligne et il est gratuit.
+
+UN ACCORDEUR PRÉCIS
+Accordez Sol, Ré, La et Mi au centième. L'aiguille montre l'écart et l'appli explique quand utiliser les tendeurs et quand les chevilles. Vous pouvez changer le diapason (La = 440 Hz ou autre).
+
+UN COURS DÈS ZÉRO
+18 leçons courtes en 5 unités : tenir le violon et l'archet, accord, cordes à vide, coups d'archet longs, rythme, premier, deuxième et troisième doigt, et vos premiers morceaux. Chaque exercice vous écoute et donne jusqu'à 3 étoiles.
+
+OÙ POSER LES DOIGTS
+Une touche claire en première position avec les quatre cordes et les doigts numérotés, avec les repères où les débutants collent des marques. Touchez un point pour entendre la note.
+
+JOUEZ JUSTE
+Exercices de justesse : l'appli joue une note, vous la reprenez et l'aiguille montre si vous êtes juste. Le violon n'a pas de frettes, c'est donc la compétence la plus importante.
+
+ARCHET ET RYTHME
+Archet tiré et poussé au tempo de votre choix, avec quatre rythmes pour travailler un son droit et régulier.
+
+10 MORCEAUX FACILES
+Mélodies du domaine public comme Ah ! vous dirai-je, maman, Frère Jacques, l'Ode à la joie et un Menuet. L'appli attend chaque note, vous apprenez à votre rythme.
+
+D'AUTRES FAÇONS DE TRAVAILLER
+- Défi du jour : 15 notes, les mêmes pour tous chaque jour
+- Jouer à l'oreille : trouvez la note cachée
+- 10 gammes en première position
+- Bourdon : une note fixe pour s'accorder dessus
+- Métronome avec tap tempo
+- Votre progression : jours de suite, notes justes, minutes, calendrier
+
+OPTIONS
+Précision du contrôle, durée de chaque note, sensibilité du micro, noms des notes C D E ou Do Ré Mi, volume, vibration et plus.
+
+16 langues. Sans compte, sans abonnement.
+
+Violis est gratuit et financé par la publicité. Les publicités n'apparaissent jamais pendant que vous jouez.
+
+RELEASE NOTES (max 500)
+Première version de Violis : un accordeur précis, un cours de violon de 18 leçons qui vous écoute, la touche en première position, exercices de justesse, d'archet et de rythme, 10 morceaux faciles, gammes, bourdon, métronome et un défi quotidien. Merci d'apprendre avec Violis !

@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Học Violin & Tuner
+
+SHORT DESCRIPTION (max 80)
+Học violin từ đầu với tuner biết lắng nghe, sơ đồ ngón tay và bài hát dễ
+
+FULL DESCRIPTION (max 4000)
+Học chơi violin từ con số không, chỉ vài phút mỗi ngày. Violis lắng nghe bạn qua micro: bạn chơi một nốt và ứng dụng cho biết ngay bạn đã đúng, hơi cao hay hơi thấp. Dùng được không cần mạng và miễn phí.
+
+MÁY TUNER CHÍNH XÁC
+Lên dây Sol, Rê, La và Mi chính xác đến từng cent. Kim chỉ cho thấy bạn lệch bao nhiêu và ứng dụng giải thích khi nào dùng ốc chỉnh tinh, khi nào dùng trục lên dây. Bạn có thể đổi cao độ chuẩn (La = 440 Hz hoặc khác).
+
+KHÓA HỌC TỪ ĐẦU
+18 bài học ngắn trong 5 chương: cách cầm đàn và cung, lên dây, dây buông, kéo cung dài, nhịp điệu, ngón thứ nhất, thứ hai và thứ ba, cùng những bài hát đầu tiên. Mỗi bài tập đều lắng nghe bạn và cho tối đa 3 sao.
+
+ĐẶT NGÓN TAY Ở ĐÂU
+Cần đàn rõ ràng ở vị trí thứ nhất với bốn dây và các ngón có đánh số, cùng các vạch nơi người mới dán dấu. Chạm vào một điểm để nghe nốt.
+
+CHƠI ĐÚNG CAO ĐỘ
+Bài tập cao độ: ứng dụng chơi một nốt, bạn chơi lại và kim chỉ cho biết bạn có đúng không. Violin không có phím đàn, nên đây là kỹ năng quan trọng nhất.
+
+CUNG VÀ NHỊP ĐIỆU
+Kéo cung xuống và đẩy cung lên theo nhịp bạn chọn, với bốn tiết tấu để luyện âm thanh thẳng và đều.
+
+10 BÀI HÁT DỄ
+Các giai điệu thuộc phạm vi công cộng như Twinkle Twinkle Little Star, Frère Jacques, Ode to Joy và một bản Minuet. Ứng dụng chờ từng nốt, nên bạn học theo tốc độ của mình.
+
+NHIỀU CÁCH LUYỆN TẬP KHÁC
+- Thử thách mỗi ngày: 15 nốt, giống nhau cho mọi người
+- Chơi bằng tai: tìm nốt bị ẩn
+- 10 gam ở vị trí thứ nhất
+- Drone: một nốt cố định để lên dây theo
+- Máy đếm nhịp có tap tempo
+- Tiến độ của bạn: số ngày liên tiếp, nốt đúng, số phút, lịch
+
+TÙY CHỌN
+Độ chính xác khi kiểm tra, thời gian giữ mỗi nốt, độ nhạy micro, tên nốt C D E hoặc Do Re Mi, âm lượng, rung và nhiều hơn nữa.
+
+16 ngôn ngữ. Không cần tài khoản, không đăng ký.
+
+Violis miễn phí và được hỗ trợ bởi quảng cáo. Quảng cáo không bao giờ xuất hiện khi bạn đang chơi.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Violis: tuner chính xác, khóa học violin 18 bài biết lắng nghe bạn, cần đàn ở vị trí thứ nhất, bài tập cao độ, cung và nhịp điệu, 10 bài hát dễ, các gam, drone, máy đếm nhịp và thử thách mỗi ngày. Cảm ơn bạn đã học cùng Violis!

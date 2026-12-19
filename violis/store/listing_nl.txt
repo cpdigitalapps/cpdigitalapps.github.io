@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Viool leren & Stemmer
+
+SHORT DESCRIPTION (max 80)
+Vioolles vanaf nul met luisterende stemmer, vingerzetting en makkelijke liedjes
+
+FULL DESCRIPTION (max 4000)
+Leer viool spelen vanaf nul, met een paar minuten per dag. Violis luistert naar je via de microfoon: je speelt een noot en de app zegt meteen of je zuiver bent, een beetje te hoog of een beetje te laag. Werkt offline en is gratis.
+
+EEN NAUWKEURIGE STEMMER
+Stem G, D, A en E tot op de cent. De naald laat zien hoe ver je zit en de app legt uit wanneer je de fijnstemmers gebruikt en wanneer de wervels. Je kunt de stemtoon aanpassen (A = 440 Hz of anders).
+
+EEN CURSUS VANAF NUL
+18 korte lessen in 5 eenheden: hoe je viool en strijkstok vasthoudt, stemmen, lege snaren, lange streken, ritme, de eerste, tweede en derde vinger en je eerste liedjes. Elke oefening luistert naar je en geeft tot 3 sterren.
+
+WAAR DE VINGERS HEEN GAAN
+Een duidelijke toets in de eerste positie met de vier snaren en genummerde vingers, met de lijnen waar beginners plakkers zetten. Tik op een punt om de noot te horen.
+
+SPEEL ZUIVER
+Intonatieoefeningen: de app speelt een noot, jij speelt hem na en de naald laat zien of je zuiver bent. Een viool heeft geen frets, dus dit is de belangrijkste vaardigheid.
+
+STRIJKSTOK EN RITME
+Neerstreek en opstreek in het tempo dat jij kiest, met vier ritmes om een rechte, gelijkmatige toon te oefenen.
+
+10 MAKKELIJKE LIEDJES
+Liedjes uit het publieke domein zoals Altijd is Kortjakje ziek, Broeder Jacob, Ode aan de vreugde en een Menuet. De app wacht op elke noot, zodat je leert in je eigen tempo.
+
+MEER MANIEREN OM TE OEFENEN
+- Dagelijkse uitdaging: 15 noten, elke dag voor iedereen gelijk
+- Op het gehoor spelen: zoek de verborgen noot
+- 10 toonladders in de eerste positie
+- Bourdon: een vaste noot om tegenaan te stemmen
+- Metronoom met tap tempo
+- Je voortgang: dagen achter elkaar, zuivere noten, minuten, kalender
+
+OPTIES
+Nauwkeurigheid van de controle, hoe lang je elke noot aanhoudt, microfoongevoeligheid, notennamen C D E of Do Re Mi, volume, trillen en meer.
+
+16 talen. Geen account, geen abonnement.
+
+Violis is gratis en wordt betaald door advertenties. Advertenties verschijnen nooit terwijl je speelt.
+
+RELEASE NOTES (max 500)
+Eerste versie van Violis: een nauwkeurige stemmer, een vioolcursus van 18 lessen die naar je luistert, de toets in de eerste positie, oefeningen voor intonatie, strijkstok en ritme, 10 makkelijke liedjes, toonladders, bourdon, metronoom en een dagelijkse uitdaging. Bedankt dat je leert met Violis!

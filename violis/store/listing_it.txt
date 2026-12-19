@@ -1,0 +1,44 @@
+TITLE (max 30)
+Violis: Violino e Accordatore
+
+SHORT DESCRIPTION (max 80)
+Lezioni di violino da zero con accordatore che ascolta, diteggiatura e canzoni
+
+FULL DESCRIPTION (max 4000)
+Impara a suonare il violino da zero, in pochi minuti al giorno. Violis ti ascolta con il microfono: suoni una nota e ti dice subito se sei intonato, un po' alto o un po' basso. Funziona offline ed è gratis.
+
+UN ACCORDATORE PRECISO
+Accorda Sol, Re, La e Mi al centesimo. La lancetta mostra quanto sei lontano e l'app spiega quando usare i microaccordatori e quando i piroli. Puoi cambiare il diapason (La = 440 Hz o altro).
+
+UN CORSO DA ZERO
+18 lezioni brevi in 5 unità: come tenere il violino e l'archetto, accordatura, corde vuote, arcate lunghe, ritmo, primo, secondo e terzo dito e le tue prime canzoni. Ogni esercizio ti ascolta e dà fino a 3 stelle.
+
+DOVE METTERE LE DITA
+Una tastiera chiara in prima posizione con le quattro corde e le dita numerate, con le linee dove i principianti mettono i segni. Tocca un punto per sentire la nota.
+
+SUONA INTONATO
+Esercizi di intonazione: l'app suona una nota, tu la ripeti e la lancetta mostra se sei intonato. Il violino non ha tasti, quindi questa è l'abilità più importante.
+
+ARCO E RITMO
+Arco in giù e arco in su al tempo che scegli, con quattro ritmi per esercitare un suono dritto e regolare.
+
+10 CANZONI FACILI
+Melodie di pubblico dominio come Brilla brilla la stellina, Fra Martino, Inno alla gioia e un Minuetto. L'app aspetta ogni nota, così impari al tuo ritmo.
+
+ALTRI MODI DI ESERCITARSI
+- Sfida del giorno: 15 note, uguali per tutti ogni giorno
+- Suona a orecchio: trova la nota nascosta
+- 10 scale in prima posizione
+- Bordone: una nota fissa con cui intonarsi
+- Metronomo con tap tempo
+- I tuoi progressi: giorni di fila, note intonate, minuti, calendario
+
+OPZIONI
+Precisione del controllo, durata di ogni nota, sensibilità del microfono, nomi delle note C D E o Do Re Mi, volume, vibrazione e altro.
+
+16 lingue. Nessun account, nessun abbonamento.
+
+Violis è gratis e si sostiene con la pubblicità. Le pubblicità non compaiono mai mentre suoni.
+
+RELEASE NOTES (max 500)
+Prima versione di Violis: un accordatore preciso, un corso di violino di 18 lezioni che ti ascolta, la tastiera in prima posizione, esercizi di intonazione, arco e ritmo, 10 canzoni facili, scale, bordone, metronomo e una sfida del giorno. Grazie per imparare con Violis!
