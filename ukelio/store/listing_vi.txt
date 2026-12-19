@@ -1,0 +1,41 @@
+TITLE (max 30)
+Ukelio: Học Ukulele & Tuner
+
+SHORT DESCRIPTION (max 80)
+Bài học ukulele miễn phí từ đầu, bộ chỉnh dây, hợp âm và bài hát, dùng offline
+
+FULL DESCRIPTION (max 4000)
+Học chơi ukulele từ con số không, mười phút mỗi ngày. Ukelio là một khóa học ukulele thực thụ, miễn phí và offline, với bộ chỉnh dây, thư viện hợp âm có âm thanh, bài hát và bài tập trong một ứng dụng nhẹ.
+
+KHÓA HỌC TỪ ĐẦU
+35 bài học ngắn trong 7 phần, theo thứ tự rõ ràng: các bộ phận của ukulele, cách cầm đàn, cách lên dây, đọc sơ đồ hợp âm và tab, những hợp âm đầu tiên của bạn (C, Am, F, G), bốn hợp âm thần kỳ, đếm nhịp và quạt, điệu quạt đảo và chuck, những bài hát đầu tiên, giai điệu, fingerpicking, hợp âm bảy, blues 12 ô nhịp, Si giáng và những hợp âm barre đầu tiên, và thang âm ngũ cung. Mỗi bài học giải thích bằng hình ảnh, rồi bạn nghe và chơi theo.
+
+BỘ CHỈNH DÂY MỞ NGAY LẬP TỨC
+Gảy một dây và kim sẽ cho bạn biết dây thấp, cao hay đã đúng. Lên dây chuẩn GCEA với Sol cao, Sol thấp, lên dây Re và baritone DGBE. Cao độ chuẩn từ 430 đến 446 Hz. Chạm vào một dây để nghe nốt và lên dây bằng tai. Micro chỉ lắng nghe: không có gì được ghi âm hay gửi đi.
+
+HỢP ÂM CÓ ÂM THANH
+Mọi giọng và nhiều loại hợp âm: trưởng, thứ, 7, m7, maj7, sus2, sus4, add9, 6, m6, 9, dim, dim7, m7b5 và aug. Nhiều thế bấm trên cần đàn cho mỗi hợp âm, kèm số ngón tay, barre và dây buông, các nốt và âm thanh, quạt cả hợp âm hoặc từng nốt.
+
+BÀI HÁT KHÔNG BAO GIỜ MẤT
+22 bài hát truyền thống và thuộc phạm vi công cộng với hợp âm dễ phía trên lời: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Santa Lucia, Jingle Bells, Happy Birthday và nhiều hơn nữa. Đổi giọng, chọn cỡ chữ và để trang tự cuộn.
+
+BÀI TẬP TẠO NÊN KHÁC BIỆT
+- Chuyển hợp âm trong một phút: chuyển qua lại giữa hai hợp âm và phá kỷ lục của bạn
+- Nhịp điệu: các mẫu quạt với mũi tên sáng lên đúng nhịp và một cây ukulele chơi cùng bạn
+- Nốt trên cần đàn: trò chơi nhanh để học vị trí từng nốt
+- Thang âm: trưởng, thứ, ngũ cung và blues trên toàn cần đàn
+- Luyện tai nghe: trưởng hay thứ?
+
+MÁY ĐẾM NHỊP
+Gõ nhịp bằng ngón tay, từ 2 đến 7 phách mỗi ô nhịp, chia nhỏ phách và nhấn phách đầu.
+
+LÀM RIÊNG CHO BẠN
+- Tên nốt theo cách bạn quen: C D E, Do Re Mi hoặc hệ Đức với H
+- Chế độ tay trái: sơ đồ và cần đàn nhìn từ phía bên kia
+- Ba âm sắc ukulele: soprano, tenor và baritone
+- Chuỗi ngày liên tiếp và số phút luyện tập
+- 16 ngôn ngữ
+- Dùng offline, không cần tài khoản và không đăng ký
+- Bài hát của ngày và lời nhắc tùy chọn, chỉ vào những ngày bạn chưa chơi
+
+Ukelio miễn phí và có quảng cáo. Nếu muốn, bạn có thể xem một video để có 30 phút không quảng cáo.

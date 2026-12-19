@@ -1,0 +1,48 @@
+<en-US>
+First version of Ukelio: a ukulele course from zero with 35 lessons, a tuner, chords with sound, 22 songs, exercises and a metronome. Works offline, in 16 languages.
+</en-US>
+<it-IT>
+Prima versione di Ukelio: un corso di ukulele da zero con 35 lezioni, accordatore, accordi con il suono, 22 canzoni, esercizi e metronomo. Funziona offline, in 16 lingue.
+</it-IT>
+<es-ES>
+Primera versión de Ukelio: un curso de ukelele desde cero con 35 lecciones, afinador, acordes con sonido, 22 canciones, ejercicios y metrónomo. Funciona sin conexión, en 16 idiomas.
+</es-ES>
+<fr-FR>
+Première version d'Ukelio : un cours de ukulélé depuis zéro avec 35 leçons, un accordeur, des accords avec le son, 22 chansons, des exercices et un métronome. Fonctionne hors ligne, en 16 langues.
+</fr-FR>
+<de-DE>
+Erste Version von Ukelio: ein Ukulele-Kurs von null an mit 35 Lektionen, Stimmgerät, Akkorden mit Klang, 22 Liedern, Übungen und Metronom. Funktioniert offline, in 16 Sprachen.
+</de-DE>
+<pt-BR>
+Primeira versão do Ukelio: um curso de ukulele do zero com 35 aulas, afinador, acordes com som, 22 músicas, exercícios e metrônomo. Funciona offline, em 16 idiomas.
+</pt-BR>
+<ru-RU>
+Первая версия Ukelio: курс укулеле с нуля с 35 уроками, тюнером, аккордами со звуком, 22 песнями, упражнениями и метрономом. Работает офлайн, на 16 языках.
+</ru-RU>
+<tr-TR>
+Ukelio ilk sürüm: sıfırdan 35 dersli bir ukulele kursu, akort aleti, sesli akorlar, 22 şarkı, alıştırmalar ve metronom. Çevrimdışı çalışır, 16 dilde.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Ukelio: kurs ukulele od zera z 35 lekcjami, stroikiem, akordami z dźwiękiem, 22 piosenkami, ćwiczeniami i metronomem. Działa offline, w 16 językach.
+</pl-PL>
+<nl-NL>
+Eerste versie van Ukelio: een ukelelecursus vanaf nul met 35 lessen, een stemapparaat, akkoorden met geluid, 22 liedjes, oefeningen en een metronoom. Werkt offline, in 16 talen.
+</nl-NL>
+<uk>
+Перша версія Ukelio: курс укулеле з нуля з 35 уроками, тюнером, акордами зі звуком, 22 піснями, вправами та метрономом. Працює офлайн, 16 мовами.
+</uk>
+<id>
+Versi pertama Ukelio: kursus ukulele dari nol dengan 35 pelajaran, tuner, kunci dengan suara, 22 lagu, latihan, dan metronom. Bisa dipakai offline, dalam 16 bahasa.
+</id>
+<vi>
+Phiên bản đầu tiên của Ukelio: khóa học ukulele từ đầu với 35 bài học, bộ chỉnh dây, hợp âm có âm thanh, 22 bài hát, bài tập và máy đếm nhịp. Dùng offline, 16 ngôn ngữ.
+</vi>
+<ja-JP>
+Ukelio最初のバージョン: ゼロから学べるウクレレコース。35レッスン、チューナー、音が出るコード、22曲、練習問題、メトロノームを収録。オフライン対応、16言語。
+</ja-JP>
+<ko-KR>
+Ukelio 첫 버전: 처음부터 배우는 우쿨렐레 강좌. 35개 레슨, 튜너, 소리가 나는 코드, 22곡, 연습 문제, 메트로놈이 담겨 있습니다. 오프라인 사용 가능, 16개 언어 지원.
+</ko-KR>
+<zh-CN>
+Ukelio 首个版本：从零开始的尤克里里课程，含 35 节课、调音器、带声音的和弦、22 首歌曲、练习和节拍器。可离线使用，支持 16 种语言。
+</zh-CN>

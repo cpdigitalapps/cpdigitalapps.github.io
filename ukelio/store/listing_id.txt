@@ -1,0 +1,41 @@
+TITLE (max 30)
+Ukelio: Ukulele & Tuner
+
+SHORT DESCRIPTION (max 80)
+Pelajaran ukulele gratis dari nol, tuner, kunci, dan lagu, bisa dipakai offline
+
+FULL DESCRIPTION (max 4000)
+Belajar bermain ukulele dari nol, sepuluh menit sehari. Ukelio adalah kursus ukulele sungguhan, gratis dan offline, dengan tuner, perpustakaan kunci dengan suara, lagu, dan latihan dalam satu aplikasi ringan.
+
+KURSUS DARI NOL
+35 pelajaran singkat dalam 7 bagian, dengan urutan yang jelas: bagian-bagian ukulele, cara memegangnya, cara menyetemnya, membaca diagram kunci dan tab, kunci pertama Anda (C, Am, F, G), empat kunci ajaib, berhitung dan strumming, irama pulau dan chuck, lagu pertama Anda, melodi, fingerpicking, kunci septima, blues 12 birama, Bes dan kunci barre pertama, serta tangga nada pentatonik. Setiap pelajaran dijelaskan dengan gambar, lalu Anda mendengarkan dan bermain bersama.
+
+TUNER YANG LANGSUNG TERBUKA
+Petik satu senar dan jarum menunjukkan apakah nadanya rendah, tinggi, atau sudah pas. Stem standar GCEA dengan G tinggi, G rendah, stem D, dan bariton DGBE. Nada acuan 430 sampai 446 Hz. Ketuk satu senar untuk mendengar nadanya dan menyetem dengan telinga. Mikrofon hanya mendengarkan: tidak ada yang direkam atau dikirim.
+
+KUNCI DENGAN SUARA
+Semua tangga nada dan banyak jenis kunci: mayor, minor, 7, m7, maj7, sus2, sus4, add9, 6, m6, 9, dim, dim7, m7b5, dan aug. Beberapa posisi di leher ukulele untuk setiap kunci, dengan nomor jari, barre dan senar kosong, nada dan suaranya, dipetik sekaligus atau nada demi nada.
+
+LAGU YANG TIDAK PERNAH HILANG
+22 lagu tradisional dan domain publik dengan kunci mudah di atas liriknya: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Santa Lucia, Jingle Bells, Happy Birthday dan lainnya. Ubah nada dasar, pilih ukuran teks, dan biarkan halaman bergulir sendiri.
+
+LATIHAN YANG MEMBEDAKAN
+- Pindah kunci dalam satu menit: ganti antara dua kunci dan pecahkan rekor Anda
+- Ritme: pola strumming dengan panah yang menyala tepat waktu dan ukulele yang bermain bersama Anda
+- Nada di leher ukulele: permainan cepat untuk belajar letak setiap nada
+- Tangga nada: mayor, minor, pentatonik, dan blues di seluruh leher
+- Latihan telinga: mayor atau minor?
+
+METRONOM
+Ketuk tempo dengan jari, dari 2 sampai 7 ketukan per birama, subdivisi, dan ketukan pertama yang ditekankan.
+
+DIBUAT UNTUK ANDA
+- Nama nada seperti yang Anda kenal: C D E, Do Re Mi, atau sistem Jerman dengan H
+- Mode kidal: diagram dan leher ukulele dilihat dari sisi lain
+- Tiga suara ukulele: soprano, tenor, dan bariton
+- Rentetan hari berturut-turut dan menit latihan
+- 16 bahasa
+- Bisa dipakai offline, tanpa akun dan tanpa langganan
+- Lagu hari ini dan pengingat opsional, hanya pada hari ketika Anda belum bermain
+
+Ukelio gratis dan menampilkan iklan. Jika mau, Anda bisa menonton video untuk 30 menit tanpa iklan.

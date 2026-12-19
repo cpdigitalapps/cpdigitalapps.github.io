@@ -1,0 +1,41 @@
+TITLE (max 30)
+Ukelio: Ukulele i Stroik
+
+SHORT DESCRIPTION (max 80)
+Darmowe lekcje ukulele od zera, stroik, akordy i piosenki, działa offline
+
+FULL DESCRIPTION (max 4000)
+Naucz się grać na ukulele od zera, po dziesięć minut dziennie. Ukelio to prawdziwy kurs ukulele, darmowy i offline, ze stroikiem, biblioteką akordów z dźwiękiem, piosenkami i ćwiczeniami w jednej lekkiej aplikacji.
+
+KURS OD ZERA
+35 krótkich lekcji w 7 częściach, w jasnej kolejności: części ukulele, jak je trzymać, jak je stroić, czytanie diagramów akordów i tabulatur, twoje pierwsze akordy (C, Am, F, G), cztery magiczne akordy, liczenie i uderzanie, wyspiarski rytm i chuck, pierwsze piosenki, melodie, palcówka, akordy septymowe, 12-taktowy blues, B i pierwsze akordy z barre oraz skala pentatoniczna. Każda lekcja tłumaczy na obrazkach, potem słuchasz i grasz razem z aplikacją.
+
+STROIK, KTÓRY OTWIERA SIĘ OD RAZU
+Szarpnij strunę, a wskazówka pokaże, czy brzmi za nisko, za wysoko, czy jest dobrze nastrojona. Standardowy strój GCEA z wysokim G, niskim G, strój w D oraz baryton DGBE. Dźwięk odniesienia od 430 do 446 Hz. Dotknij struny, aby usłyszeć jej dźwięk i stroić ze słuchu. Mikrofon tylko słucha: nic nie jest nagrywane ani wysyłane.
+
+AKORDY Z DŹWIĘKIEM
+Wszystkie tonacje i wiele rodzajów akordów: dur, moll, 7, m7, maj7, sus2, sus4, add9, 6, m6, 9, dim, dim7, m7b5 i aug. Kilka układów na gryfie dla każdego akordu, z numerami palców, barre i pustymi strunami, nutami i dźwiękiem, uderzanym lub nuta po nucie.
+
+PIOSENKI, KTÓRE NIGDY NIE ZNIKAJĄ
+22 piosenki tradycyjne i z domeny publicznej z łatwymi akordami nad tekstem: When the Saints Go Marching In, Amazing Grace, Red River Valley, Scarborough Fair, Santa Lucia, Jingle Bells, Happy Birthday i inne. Zmieniaj tonację, wybierz rozmiar tekstu i pozwól stronie przewijać się samej.
+
+ĆWICZENIA, KTÓRE ROBIĄ RÓŻNICĘ
+- Zmiany w minutę: przełączaj się między dwoma akordami i pobij swój rekord
+- Rytm: wzory uderzeń ze strzałkami, które zapalają się w rytmie, i ukulele grające razem z tobą
+- Nuty na gryfie: szybka gra, by nauczyć się, gdzie jest każda nuta
+- Skale: dur, moll, pentatonika i blues na całym gryfie
+- Trening słuchu: dur czy moll?
+
+METRONOM
+Wystukaj tempo palcem, od 2 do 7 uderzeń w takcie, podziały i akcent na pierwszą miarę.
+
+STWORZONE DLA CIEBIE
+- Nazwy nut tak, jak je znasz: C D E, Do Re Mi lub system niemiecki z H
+- Tryb dla leworęcznych: diagramy i gryf widziane z drugiej strony
+- Trzy brzmienia ukulele: sopran, tenor i baryton
+- Seria dni z rzędu i minuty ćwiczeń
+- 16 języków
+- Działa offline, bez konta i bez subskrypcji
+- Piosenka dnia i opcjonalne przypomnienie, tylko w dni, w które jeszcze nie grałeś
+
+Ukelio jest darmowe i wyświetla reklamy. Jeśli chcesz, obejrzyj film i miej 30 minut bez reklam.
