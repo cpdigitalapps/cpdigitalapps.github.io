@@ -1,0 +1,43 @@
+TITLE (max 30)
+Flautis: Aprende flauta dulce
+
+SHORT DESCRIPTION (max 80)
+Flauta dulce desde cero: digitación, afinador y canciones con acompañamiento
+
+FULL DESCRIPTION (max 4000)
+Aprende a tocar la flauta dulce desde cero, en unos minutos al día. Flautis es un curso real de flauta dulce con la digitación de cada nota, un afinador, canciones famosas para tocar con una banda de acompañamiento y juegos para entrenar los dedos y el oído. El teléfono escucha con el micrófono y avisa cuando la nota es correcta. Funciona sin conexión y es gratis.
+
+PARA TU FLAUTA
+Soprano, alto o tenor, con digitación barroca o alemana: elige la tuya y la app siempre muestra los agujeros correctos. El La de referencia se puede ajustar de 415 a 443 Hz, también para flautas barrocas.
+
+UN CURSO DESDE CERO
+22 lecciones cortas en 5 unidades: las partes de la flauta, cómo sujetarla, respiración y soplo, las primeras notas (Si, La, Sol), la mano derecha, el pulgar pellizcado para las notas agudas, las notas graves, el picado y las primeras canciones. Toca la nota: se pone verde cuando es correcta.
+
+DIGITACIÓN DE CADA NOTA
+Un dibujo claro de los agujeros para cada nota, del Do grave al Re agudo, con el pulgar pellizcado, medios agujeros y digitaciones alternativas. Toca una nota para ver qué agujeros tapar y oír cómo suena.
+
+25 CANCIONES CON ACOMPAÑAMIENTO
+Melodías famosas de dominio público como Himno a la alegría, Frère Jacques, Jingle Bells, Greensleeves, Para Elisa y Amazing Grace. Tócalas con la banda de acompañamiento (batería, bajo y acordes) al 60 %, 80 % o 100 % de velocidad, o paso a paso, con la app esperando cada nota.
+
+JUEGOS Y EJERCICIOS
+- Reto diario: 8 notas nuevas cada día
+- Adivina la nota: mira los agujeros y elige la nota
+- Encuentra la digitación: tapa los agujeros correctos en el dibujo
+- Escucha y repite: entrena el oído
+- Notas largas: entrena la respiración
+Tres niveles de dificultad y tus récords.
+
+AFINADOR, METRÓNOMO Y GRABADORA
+Un afinador que indica si estás bajo o alto, un metrónomo con tap tempo y una grabadora de voz para escuchar tu sonido. No se guarda ni se envía nada.
+
+HECHA PARA TI
+- Nombres de las notas como los conoces: C D E o Do Re Mi
+- Escucha fácil, normal o estricta
+- Racha de días y progreso del curso
+- 16 idiomas
+- Sin internet, sin cuenta, sin suscripción
+
+Flautis es gratis y se financia con anuncios. Los anuncios nunca aparecen mientras tocas.
+
+RELEASE NOTES (max 500)
+Primera versión de Flautis: un curso de flauta dulce de 22 lecciones, digitaciones barroca y alemana para cada nota, un afinador, 25 canciones con acompañamiento, juegos para dedos y oído y un reto diario. Soprano, alto y tenor. ¡Disfruta de la música!

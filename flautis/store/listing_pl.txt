@@ -1,0 +1,43 @@
+TITLE (max 30)
+Flautis: Flet prosty nauka
+
+SHORT DESCRIPTION (max 80)
+Flet prosty od zera: palcowanie, stroik i utwory z akompaniamentem
+
+FULL DESCRIPTION (max 4000)
+Naucz się grać na flecie prostym od zera, poświęcając kilka minut dziennie. Flautis to prawdziwy kurs fletu prostego z palcowaniem każdego dźwięku, stroikiem, znanymi utworami do grania z zespołem akompaniującym oraz grami, które ćwiczą palce i słuch. Telefon słucha przez mikrofon i mówi, kiedy dźwięk jest poprawny. Działa offline i jest darmowy.
+
+DLA TWOJEGO FLETU
+Sopranowy, altowy lub tenorowy, z palcowaniem barokowym lub niemieckim: wybierz swoje, a aplikacja zawsze pokaże właściwe otwory. Dźwięk odniesienia A można ustawić od 415 do 443 Hz, także dla fletów barokowych.
+
+KURS OD ZERA
+22 krótkie lekcje w 5 działach: części fletu, jak go trzymać, oddech i dmuchanie, pierwsze dźwięki (H, A, G), prawa ręka, przyciśnięty kciuk przy wysokich dźwiękach, niskie dźwięki, artykulacja językiem i pierwsze utwory. Zagraj dźwięk: robi się zielony, gdy jest poprawny.
+
+PALCOWANIE KAŻDEGO DŹWIĘKU
+Czytelny rysunek otworów dla każdego dźwięku, od niskiego C do wysokiego D, z przyciśniętym kciukiem, półotworami i alternatywnym palcowaniem. Dotknij dźwięku, aby zobaczyć, które otwory zakryć, i usłyszeć, jak brzmi.
+
+25 UTWORÓW Z AKOMPANIAMENTEM
+Znane melodie z domeny publicznej, takie jak Oda do radości, Panie Janie, Jingle Bells, Greensleeves, Dla Elizy i Amazing Grace. Graj z zespołem akompaniującym (perkusja, bas i akordy) w tempie 60%, 80% lub 100% albo krok po kroku, gdy aplikacja czeka na każdy dźwięk.
+
+GRY I ĆWICZENIA
+- Wyzwanie dnia: 8 nowych dźwięków każdego dnia
+- Zgadnij dźwięk: spójrz na otwory i wybierz dźwięk
+- Znajdź palcowanie: zakryj właściwe otwory na rysunku
+- Posłuchaj i powtórz: trenuj słuch
+- Długie dźwięki: trenuj oddech
+Trzy poziomy trudności i twoje rekordy.
+
+STROIK, METRONOM I DYKTAFON
+Stroik, który pokazuje, czy grasz za nisko, czy za wysoko, metronom z funkcją tap tempo i dyktafon do odsłuchania własnego brzmienia. Nic nie jest zapisywane ani wysyłane.
+
+STWORZONA DLA CIEBIE
+- Nazwy dźwięków, jakie znasz: C D E lub Do Re Mi
+- Łatwe, normalne lub ścisłe rozpoznawanie
+- Seria dni i postęp w kursie
+- 16 języków
+- Bez internetu, bez konta, bez subskrypcji
+
+Flautis jest darmowy i utrzymuje się z reklam. Reklamy nigdy nie pojawiają się podczas gry.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Flautis: kurs fletu prostego z 22 lekcjami, palcowanie barokowe i niemieckie dla każdego dźwięku, stroik, 25 utworów z akompaniamentem, gry dla palców i słuchu oraz wyzwanie dnia. Sopran, alt i tenor. Miłej muzyki!

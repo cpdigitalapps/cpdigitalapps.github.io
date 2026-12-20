@@ -1,0 +1,43 @@
+TITLE (max 30)
+Flautis: Blockflöte lernen
+
+SHORT DESCRIPTION (max 80)
+Blockflöte von null: Griffe, Stimmgerät und Lieder mit Begleitband
+
+FULL DESCRIPTION (max 4000)
+Lerne Blockflöte von null an, mit wenigen Minuten pro Tag. Flautis ist ein echter Blockflötenkurs mit dem Griff jeder Note, einem Stimmgerät, bekannten Liedern zum Mitspielen mit Begleitband und Spielen, die Finger und Gehör trainieren. Das Handy hört über das Mikrofon zu und sagt dir, wann die Note stimmt. Es funktioniert offline und ist kostenlos.
+
+FÜR DEINE BLOCKFLÖTE
+Sopran, Alt oder Tenor, mit barockem oder deutschem Griffsystem: Wähle deins, und die App zeigt immer die richtigen Löcher. Der Kammerton A lässt sich von 415 bis 443 Hz einstellen, auch für Barockflöten.
+
+EIN KURS VON NULL
+22 kurze Lektionen in 5 Einheiten: die Teile der Blockflöte, die richtige Haltung, Atmung und Anblasen, die ersten Töne (H, A, G), die rechte Hand, der Daumenloch-Griff für hohe Töne, die tiefen Töne, Zungenstoß und die ersten Lieder. Spiele den Ton: Er leuchtet grün, wenn er stimmt.
+
+DER GRIFF JEDER NOTE
+Eine klare Zeichnung der Löcher für jede Note, vom tiefen C bis zum hohen D, mit Daumenloch, halben Löchern und alternativen Griffen. Tippe auf eine Note, um zu sehen, welche Löcher du abdecken musst, und hör, wie sie klingt.
+
+25 LIEDER MIT BEGLEITUNG
+Bekannte gemeinfreie Melodien wie Freude schöner Götterfunken, Bruder Jakob, Jingle Bells, Greensleeves, Für Elise und Amazing Grace. Spiele sie mit der Begleitband (Schlagzeug, Bass und Akkorde) mit 60 %, 80 % oder 100 % Tempo oder Schritt für Schritt, wobei die App auf jede Note wartet.
+
+SPIELE UND ÜBUNGEN
+- Tagesaufgabe: jeden Tag 8 neue Noten
+- Note raten: Löcher ansehen und die Note wählen
+- Griff finden: die richtigen Löcher in der Zeichnung abdecken
+- Hören und nachspielen: das Gehör trainieren
+- Lange Töne: den Atem trainieren
+Drei Schwierigkeitsstufen und deine Rekorde.
+
+STIMMGERÄT, METRONOM UND REKORDER
+Ein Stimmgerät, das zeigt, ob du zu tief oder zu hoch bist, ein Metronom mit Tap-Tempo und ein Sprachrekorder, um deinen Klang anzuhören. Es wird nichts gespeichert oder gesendet.
+
+FÜR DICH GEMACHT
+- Notennamen, wie du sie kennst: C D E oder Do Re Mi
+- Leichtes, normales oder strenges Zuhören
+- Tage in Folge und Kursfortschritt
+- 16 Sprachen
+- Kein Internet, kein Konto, kein Abo
+
+Flautis ist kostenlos und wird durch Werbung finanziert. Werbung erscheint nie, während du spielst.
+
+RELEASE NOTES (max 500)
+Erste Version von Flautis: ein Blockflötenkurs mit 22 Lektionen, barocke und deutsche Griffe für jede Note, ein Stimmgerät, 25 Lieder mit Begleitung, Spiele für Finger und Gehör und eine Tagesaufgabe. Sopran, Alt und Tenor. Viel Freude mit der Musik!
