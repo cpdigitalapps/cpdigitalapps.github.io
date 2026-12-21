@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Garantias e Prazos
+
+SHORT DESCRIPTION (max 80)
+Guarde recibos, garantias e contas com lembretes, tudo offline no seu celular
+
+FULL DESCRIPTION (max 4000)
+O Scadeo reúne suas garantias, recibos e vencimentos de casa em uma lista simples e avisa você antes que acabem. Sem conta e sem nuvem: tudo fica no seu celular.
+
+NUNCA MAIS PERCA UM RECIBO
+Tire uma foto do recibo com a câmera ou escolha da galeria. Informe o produto, a loja, a data da compra e a duração da garantia: o Scadeo calcula a data final e mostra quantos dias faltam.
+
+TODOS OS SEUS VENCIMENTOS
+IPVA, vistoria, seguro, assinaturas, aluguel, mensalidades e qualquer outro prazo. Escolha a repetição (mensal, a cada 3 ou 6 meses, anual, a cada 2 anos) e toque em "Pago / renovado": a próxima data é definida automaticamente.
+
+LEMBRETES NO CELULAR
+Escolha quantos dias antes do fim você quer ser avisado. Nesse dia você recebe uma notificação por volta das 9h, mesmo com o app fechado.
+
+ENCONTRE TUDO EM UM SEGUNDO
+• Busca por produto, loja, número de série ou anotações
+• Filtros para garantias e vencimentos
+• Cores para itens vencidos, a vencer e ativos
+• Um resumo no topo: quantos itens estão vencidos ou prestes a vencer
+
+SEUS DADOS, NO SEU CELULAR
+• Sem conta e sem cadastro
+• Funciona offline
+• Exporte uma planilha (CSV) com todos os seus itens
+• Salve um backup com fotos e restaure em um celular novo
+
+16 IDIOMAS
+Inglês, italiano, espanhol, francês, alemão, português, russo, turco, polonês, holandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês.
+
+O Scadeo é gratuito e mostra um pequeno banner de anúncio.
+
+Perfeito para eletrodomésticos, celulares, notebooks, ferramentas, móveis, o carro e todas as contas da casa.
+
+RELEASE NOTES (max 500)
+Primeira versão do Scadeo: garantias com fotos de recibos pela câmera ou galeria, vencimentos de casa com repetições e "Pago / renovado", lembretes no celular, busca e filtros, exportação CSV, backup com fotos, 16 idiomas.

@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Garansi & Jatuh Tempo
+
+SHORT DESCRIPTION (max 80)
+Simpan struk, garansi, dan tagihan di satu tempat, dengan pengingat, offline
+
+FULL DESCRIPTION (max 4000)
+Scadeo menyimpan garansi, struk, dan jatuh tempo rumah tangga Anda dalam satu daftar sederhana, lalu mengingatkan Anda sebelum berakhir. Tanpa akun, tanpa cloud: semuanya tetap di ponsel Anda.
+
+JANGAN PERNAH KEHILANGAN STRUK LAGI
+Foto struk dengan kamera atau pilih dari galeri. Tambahkan produk, toko, tanggal pembelian, dan lama garansi: Scadeo menghitung tanggal berakhirnya dan menunjukkan berapa hari lagi tersisa.
+
+SEMUA JATUH TEMPO ANDA
+Pajak kendaraan, uji emisi, asuransi, langganan, sewa, keanggotaan, dan tenggat lainnya. Pilih seberapa sering berulang (bulanan, tiap 3 atau 6 bulan, tahunan, tiap 2 tahun) lalu ketuk "Dibayar / diperpanjang": tanggal berikutnya diatur otomatis.
+
+PENGINGAT DI PONSEL
+Pilih berapa hari sebelum berakhir Anda ingin diingatkan. Pada hari itu Anda menerima notifikasi sekitar pukul 9:00, bahkan saat aplikasi ditutup.
+
+TEMUKAN SEMUANYA DALAM SEDETIK
+• Cari berdasarkan produk, toko, nomor seri, atau catatan
+• Filter untuk garansi dan jatuh tempo
+• Warna untuk item yang kedaluwarsa, segera berakhir, dan aktif
+• Ringkasan di atas: berapa item yang kedaluwarsa atau hampir berakhir
+
+DATA ANDA, DI PONSEL ANDA
+• Tanpa akun dan tanpa pendaftaran
+• Berfungsi offline
+• Ekspor spreadsheet (CSV) berisi semua item
+• Simpan cadangan beserta foto dan pulihkan di ponsel baru
+
+16 BAHASA
+Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Indonesia, Vietnam, Jepang, Korea, dan Mandarin.
+
+Scadeo gratis dan menampilkan satu iklan banner kecil.
+
+Cocok untuk peralatan rumah, ponsel, laptop, perkakas, furnitur, mobil, dan semua tagihan rumah.
+
+RELEASE NOTES (max 500)
+Versi pertama Scadeo: garansi dengan foto struk dari kamera atau galeri, jatuh tempo rumah tangga dengan pengulangan dan "Dibayar / diperpanjang", pengingat di ponsel, pencarian dan filter, ekspor CSV, cadangan dengan foto, 16 bahasa.

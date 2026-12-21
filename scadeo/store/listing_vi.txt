@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Bảo hành & Ngày hạn
+
+SHORT DESCRIPTION (max 80)
+Lưu hóa đơn, bảo hành và các khoản phải trả một chỗ, có nhắc hạn, dùng offline
+
+FULL DESCRIPTION (max 4000)
+Scadeo lưu bảo hành, hóa đơn và các ngày đến hạn trong gia đình vào một danh sách đơn giản, và nhắc bạn trước khi hết hạn. Không cần tài khoản, không dùng đám mây: mọi thứ nằm trên điện thoại của bạn.
+
+KHÔNG BAO GIỜ MẤT HÓA ĐƠN NỮA
+Chụp ảnh hóa đơn bằng camera hoặc chọn từ thư viện ảnh. Thêm sản phẩm, cửa hàng, ngày mua và thời gian bảo hành: Scadeo tự tính ngày kết thúc và cho biết còn bao nhiêu ngày.
+
+MỌI NGÀY ĐẾN HẠN CỦA BẠN
+Thuế xe, đăng kiểm, bảo hiểm, gói đăng ký, tiền thuê nhà, thẻ thành viên và mọi hạn chót khác. Chọn mức lặp lại (hằng tháng, mỗi 3 hoặc 6 tháng, hằng năm, mỗi 2 năm) rồi chạm "Đã trả / gia hạn": ngày tiếp theo được đặt tự động.
+
+NHẮC HẸN NGAY TRÊN ĐIỆN THOẠI
+Chọn muốn được báo trước bao nhiêu ngày. Vào ngày đó bạn nhận thông báo vào khoảng 9:00, kể cả khi đã đóng ứng dụng.
+
+TÌM MỌI THỨ TRONG MỘT GIÂY
+• Tìm theo sản phẩm, cửa hàng, số sê-ri hoặc ghi chú
+• Bộ lọc cho bảo hành và ngày đến hạn
+• Màu sắc cho mục đã hết hạn, sắp hết hạn và còn hiệu lực
+• Tóm tắt ở đầu trang: bao nhiêu mục đã hết hạn hoặc sắp hết hạn
+
+DỮ LIỆU CỦA BẠN, TRÊN ĐIỆN THOẠI CỦA BẠN
+• Không tài khoản, không đăng ký
+• Hoạt động offline
+• Xuất bảng tính (CSV) toàn bộ mục
+• Lưu bản sao lưu kèm ảnh và khôi phục trên điện thoại mới
+
+16 NGÔN NGỮ
+Tiếng Anh, Ý, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha, Nga, Thổ Nhĩ Kỳ, Ba Lan, Hà Lan, Ukraina, Indonesia, Việt, Nhật, Hàn và Trung.
+
+Scadeo miễn phí và hiển thị một biển quảng cáo nhỏ.
+
+Rất hợp cho đồ gia dụng, điện thoại, laptop, dụng cụ, nội thất, ô tô và mọi hóa đơn trong nhà.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu của Scadeo: bảo hành kèm ảnh hóa đơn từ camera hoặc thư viện, ngày đến hạn trong nhà có lặp lại và "Đã trả / gia hạn", nhắc hạn trên điện thoại, tìm kiếm và bộ lọc, xuất CSV, sao lưu kèm ảnh, 16 ngôn ngữ.

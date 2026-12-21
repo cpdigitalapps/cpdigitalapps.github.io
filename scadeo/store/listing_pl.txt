@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Gwarancje i terminy
+
+SHORT DESCRIPTION (max 80)
+Paragony, gwarancje i rachunki z przypomnieniami w jednym miejscu, offline
+
+FULL DESCRIPTION (max 4000)
+Scadeo zbiera gwarancje, paragony i domowe terminy w jednej prostej liście i przypomina o nich, zanim się skończą. Bez konta i bez chmury: wszystko zostaje na Twoim telefonie.
+
+NIGDY WIĘCEJ ZGUBIONEGO PARAGONU
+Zrób zdjęcie paragonu aparatem albo wybierz je z galerii. Dodaj produkt, sklep, datę zakupu i długość gwarancji: Scadeo obliczy datę końca i pokaże, ile dni zostało.
+
+WSZYSTKIE TWOJE TERMINY
+Podatek, przegląd techniczny samochodu, ubezpieczenie, subskrypcje, czynsz, składki i każdy inny termin. Wybierz, jak często się powtarza (co miesiąc, co 3 lub 6 miesięcy, co roku, co 2 lata) i dotknij "Opłacone / odnowione": następna data ustawi się sama.
+
+PRZYPOMNIENIA NA TELEFONIE
+Wybierz, ile dni przed końcem chcesz dostać ostrzeżenie. Tego dnia około godziny 9:00 dostaniesz powiadomienie, nawet gdy aplikacja jest zamknięta.
+
+WSZYSTKO ZNAJDZIESZ W SEKUNDĘ
+• Wyszukiwanie po produkcie, sklepie, numerze seryjnym lub notatkach
+• Filtry dla gwarancji i terminów
+• Kolory dla wpisów przeterminowanych, wkrótce kończących się i aktywnych
+• Podsumowanie na górze: ile wpisów wygasło lub zaraz wygaśnie
+
+TWOJE DANE, NA TWOIM TELEFONIE
+• Bez konta i rejestracji
+• Działa offline
+• Eksport arkusza (CSV) ze wszystkimi wpisami
+• Zapis kopii zapasowej ze zdjęciami i przywracanie na nowym telefonie
+
+16 JĘZYKÓW
+Angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, polski, niderlandzki, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński.
+
+Scadeo jest darmowe i pokazuje mały baner reklamowy.
+
+Idealne dla sprzętu AGD, telefonów, laptopów, narzędzi, mebli, samochodu i wszystkich rachunków domowych.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Scadeo: gwarancje ze zdjęciami paragonów z aparatu lub galerii, domowe terminy z powtarzaniem i "Opłacone / odnowione", przypomnienia na telefonie, wyszukiwanie i filtry, eksport CSV, kopia zapasowa ze zdjęciami, 16 języków.

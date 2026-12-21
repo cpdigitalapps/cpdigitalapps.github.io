@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Garantie & Vervaldata
+
+SHORT DESCRIPTION (max 80)
+Bonnetjes, garanties en rekeningen op één plek, met herinneringen en offline
+
+FULL DESCRIPTION (max 4000)
+Scadeo bewaart je garanties, bonnetjes en vervaldata van het huishouden in één eenvoudige lijst en waarschuwt je voordat ze aflopen. Geen account, geen cloud: alles blijft op je telefoon.
+
+VERLIES NOOIT MEER EEN BONNETJE
+Maak een foto van het bonnetje met de camera of kies er een uit je galerij. Voeg het product, de winkel, de aankoopdatum en de duur van de garantie toe: Scadeo berekent de einddatum voor je en laat zien hoeveel dagen er nog over zijn.
+
+AL JE VERVALDATA
+Wegenbelasting, APK, verzekering, abonnementen, huur, lidmaatschappen en elke andere deadline. Kies hoe vaak het zich herhaalt (maandelijks, elke 3 of 6 maanden, jaarlijks, elke 2 jaar) en tik op "Betaald / verlengd": de volgende datum wordt automatisch ingesteld.
+
+HERINNERINGEN OP JE TELEFOON
+Kies hoeveel dagen voor het einde je een waarschuwing wilt. Op die dag krijg je rond 9:00 een melding, ook als de app gesloten is.
+
+VIND ALLES IN EEN SECONDE
+• Zoek op product, winkel, serienummer of notities
+• Filters voor garanties en vervaldata
+• Kleuren voor verlopen, bijna verlopen en actieve items
+• Bovenaan een overzicht: hoeveel items verlopen of bijna verlopen zijn
+
+JOUW GEGEVENS, OP JE TELEFOON
+• Geen account en geen registratie
+• Werkt offline
+• Exporteer een spreadsheet (CSV) van al je items
+• Bewaar een back-up met foto's en herstel die op een nieuwe telefoon
+
+16 TALEN
+Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Nederlands, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees.
+
+Scadeo is gratis en toont een kleine banneradvertentie.
+
+Perfect voor huishoudelijke apparaten, telefoons, laptops, gereedschap, meubels, de auto en alle rekeningen van het huis.
+
+RELEASE NOTES (max 500)
+Eerste versie van Scadeo: garanties met bonnetjesfoto's van camera of galerij, vervaldata van het huishouden met herhalingen en "Betaald / verlengd", herinneringen op de telefoon, zoeken en filters, CSV-export, back-up met foto's, 16 talen.

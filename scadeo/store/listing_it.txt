@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: garanzie e scadenze
+
+SHORT DESCRIPTION (max 80)
+Scontrini, garanzie e scadenze di casa in un posto, con avvisi e senza internet
+
+FULL DESCRIPTION (max 4000)
+Scadeo tiene in una lista semplice le tue garanzie, gli scontrini e le scadenze di casa, e ti avvisa prima che finiscano. Niente account, niente cloud: tutto resta sul tuo telefono.
+
+MAI PIÙ UNO SCONTRINO PERSO
+Fai una foto dello scontrino con la fotocamera o sceglila dalla galleria. Aggiungi prodotto, negozio, data d'acquisto e durata della garanzia: Scadeo calcola la data di fine e ti mostra quanti giorni mancano.
+
+TUTTE LE TUE SCADENZE
+Bollo auto, revisione, assicurazione, abbonamenti, affitto, iscrizioni e qualsiasi altra scadenza. Scegli ogni quanto si ripete (ogni mese, ogni 3 o 6 mesi, ogni anno, ogni 2 anni) e tocca "Pagato": la prossima data si imposta da sola.
+
+AVVISI SUL TELEFONO
+Scegli quanti giorni prima della fine vuoi essere avvisato. Quel giorno ricevi una notifica verso le 9:00, anche con l'app chiusa.
+
+TROVI TUTTO IN UN SECONDO
+• Ricerca per prodotto, negozio, numero di serie o note
+• Filtri per garanzie e scadenze
+• Colori per scadute, in scadenza e attive
+• Un riepilogo in alto: quante voci sono scadute o stanno per scadere
+
+I TUOI DATI, SUL TUO TELEFONO
+• Nessun account e nessuna registrazione
+• Funziona senza internet
+• Esporta un foglio di calcolo (CSV) di tutte le voci
+• Salva una copia di sicurezza con le foto e ripristinala su un telefono nuovo
+
+16 LINGUE
+Inglese, italiano, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese.
+
+Scadeo è gratis e mostra un piccolo banner pubblicitario.
+
+Perfetta per elettrodomestici, telefoni, computer, attrezzi, mobili, l'auto e tutte le bollette di casa.
+
+RELEASE NOTES (max 500)
+Prima versione di Scadeo: garanzie con le foto degli scontrini dalla fotocamera o dalla galleria, scadenze di casa con ripetizione e "Pagato", avvisi sul telefono, ricerca e filtri, esportazione CSV, copia di sicurezza con le foto, 16 lingue.

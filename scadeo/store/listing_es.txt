@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Garantías y Plazos
+
+SHORT DESCRIPTION (max 80)
+Guarda tickets, garantías y recibos con avisos, todo sin conexión en tu móvil
+
+FULL DESCRIPTION (max 4000)
+Scadeo reúne tus garantías, tickets y vencimientos del hogar en una lista sencilla y te avisa antes de que terminen. Sin cuenta y sin nube: todo se queda en tu teléfono.
+
+NUNCA MÁS PIERDAS UN TICKET
+Haz una foto del ticket con la cámara o elígela de la galería. Añade el producto, la tienda, la fecha de compra y la duración de la garantía: Scadeo calcula la fecha de fin y te muestra cuántos días quedan.
+
+TODOS TUS VENCIMIENTOS
+Impuesto de circulación, ITV, seguro, suscripciones, alquiler, cuotas y cualquier otro plazo. Elige cada cuánto se repite (mensual, cada 3 o 6 meses, anual, cada 2 años) y pulsa "Pagado / renovado": la siguiente fecha se fija sola.
+
+AVISOS EN TU TELÉFONO
+Elige con cuántos días de antelación quieres que te avisemos. Ese día recibes una notificación sobre las 9:00, aunque la app esté cerrada.
+
+ENCUENTRA TODO EN UN SEGUNDO
+• Búsqueda por producto, tienda, número de serie o notas
+• Filtros para garantías y vencimientos
+• Colores para lo caducado, lo que caduca pronto y lo vigente
+• Un resumen arriba: cuántos elementos han caducado o están a punto de hacerlo
+
+TUS DATOS, EN TU TELÉFONO
+• Sin cuenta ni registro
+• Funciona sin conexión
+• Exporta una hoja de cálculo (CSV) con todos tus elementos
+• Guarda una copia de seguridad con fotos y restáurala en un móvil nuevo
+
+16 IDIOMAS
+Inglés, italiano, español, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, indonesio, vietnamita, japonés, coreano y chino.
+
+Scadeo es gratis y muestra un pequeño banner publicitario.
+
+Ideal para electrodomésticos, móviles, portátiles, herramientas, muebles, el coche y todas las facturas de casa.
+
+RELEASE NOTES (max 500)
+Primera versión de Scadeo: garantías con fotos del ticket desde la cámara o la galería, vencimientos del hogar con repeticiones y "Pagado / renovado", avisos en el teléfono, búsqueda y filtros, exportación CSV, copia de seguridad con fotos, 16 idiomas.

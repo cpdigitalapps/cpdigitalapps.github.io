@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Garantie & Fristen
+
+SHORT DESCRIPTION (max 80)
+Belege, Garantien und Rechnungen mit Erinnerung an einem Ort, komplett offline
+
+FULL DESCRIPTION (max 4000)
+Scadeo bündelt deine Garantien, Kassenbons und Fristen rund ums Haus in einer einfachen Liste und erinnert dich, bevor sie ablaufen. Kein Konto, keine Cloud: Alles bleibt auf deinem Handy.
+
+NIE WIEDER EINEN BELEG VERLIEREN
+Fotografiere den Beleg mit der Kamera oder wähle ihn aus der Galerie. Trage Produkt, Geschäft, Kaufdatum und Garantiedauer ein: Scadeo berechnet das Ablaufdatum und zeigt dir, wie viele Tage noch bleiben.
+
+ALLE DEINE FRISTEN
+Kfz-Steuer, TÜV, Versicherung, Abos, Miete, Mitgliedschaften und jede andere Frist. Wähle, wie oft sie sich wiederholt (monatlich, alle 3 oder 6 Monate, jährlich, alle 2 Jahre) und tippe auf "Bezahlt / verlängert": Der nächste Termin wird automatisch gesetzt.
+
+ERINNERUNGEN AUF DEINEM HANDY
+Lege fest, wie viele Tage vor dem Ablauf du gewarnt werden willst. An diesem Tag bekommst du gegen 9:00 Uhr eine Benachrichtigung, auch wenn die App geschlossen ist.
+
+ALLES IN EINER SEKUNDE FINDEN
+• Suche nach Produkt, Geschäft, Seriennummer oder Notizen
+• Filter für Garantien und Fristen
+• Farben für abgelaufene, bald ablaufende und aktive Einträge
+• Eine Übersicht oben: wie viele Einträge abgelaufen sind oder bald ablaufen
+
+DEINE DATEN, AUF DEINEM HANDY
+• Kein Konto, keine Anmeldung
+• Funktioniert offline
+• Exportiere eine Tabelle (CSV) mit allen Einträgen
+• Speichere eine Sicherung mit Fotos und stelle sie auf einem neuen Handy wieder her
+
+16 SPRACHEN
+Englisch, Italienisch, Spanisch, Französisch, Deutsch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch.
+
+Scadeo ist kostenlos und zeigt ein kleines Werbebanner.
+
+Perfekt für Haushaltsgeräte, Handys, Laptops, Werkzeuge, Möbel, das Auto und alle Rechnungen im Haushalt.
+
+RELEASE NOTES (max 500)
+Erste Version von Scadeo: Garantien mit Belegfotos von Kamera oder Galerie, Fristen im Haushalt mit Wiederholungen und "Bezahlt / verlängert", Erinnerungen auf dem Handy, Suche und Filter, CSV-Export, Sicherung mit Fotos, 16 Sprachen.

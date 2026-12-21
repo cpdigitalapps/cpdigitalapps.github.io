@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Garanties et Échéances
+
+SHORT DESCRIPTION (max 80)
+Gardez tickets, garanties et factures avec des rappels, tout hors ligne
+
+FULL DESCRIPTION (max 4000)
+Scadeo réunit vos garanties, tickets de caisse et échéances de la maison dans une liste simple et vous prévient avant qu'elles ne se terminent. Pas de compte, pas de cloud : tout reste sur votre téléphone.
+
+NE PERDEZ PLUS JAMAIS UN TICKET
+Prenez le ticket en photo avec l'appareil photo ou choisissez-le dans votre galerie. Ajoutez le produit, le magasin, la date d'achat et la durée de la garantie : Scadeo calcule la date de fin et indique combien de jours il reste.
+
+TOUTES VOS ÉCHÉANCES
+Vignette, contrôle technique, assurance, abonnements, loyer, cotisations et toute autre échéance. Choisissez la fréquence (mensuelle, tous les 3 ou 6 mois, annuelle, tous les 2 ans) et touchez "Payé / renouvelé" : la date suivante se règle toute seule.
+
+RAPPELS SUR VOTRE TÉLÉPHONE
+Choisissez combien de jours avant la fin vous voulez être prévenu. Ce jour-là, vous recevez une notification vers 9 h, même si l'application est fermée.
+
+TOUT RETROUVER EN UNE SECONDE
+• Recherche par produit, magasin, numéro de série ou notes
+• Filtres pour les garanties et les échéances
+• Couleurs pour les éléments expirés, bientôt expirés et en cours
+• Un résumé en haut : combien d'éléments sont expirés ou sur le point de l'être
+
+VOS DONNÉES, SUR VOTRE TÉLÉPHONE
+• Pas de compte ni d'inscription
+• Fonctionne hors ligne
+• Exportez un tableur (CSV) de tous vos éléments
+• Enregistrez une sauvegarde avec les photos et restaurez-la sur un nouveau téléphone
+
+16 LANGUES
+Anglais, italien, espagnol, français, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois.
+
+Scadeo est gratuit et affiche une petite bannière publicitaire.
+
+Idéal pour l'électroménager, les téléphones, les ordinateurs portables, les outils, les meubles, la voiture et toutes les factures de la maison.
+
+RELEASE NOTES (max 500)
+Première version de Scadeo : garanties avec photos de tickets depuis l'appareil photo ou la galerie, échéances de la maison avec répétitions et "Payé / renouvelé", rappels sur le téléphone, recherche et filtres, export CSV, sauvegarde avec photos, 16 langues.

@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Garanti ve Vadeler
+
+SHORT DESCRIPTION (max 80)
+Fiş, garanti ve faturaları hatırlatmalarla tek yerde tut, tamamen çevrimdışı
+
+FULL DESCRIPTION (max 4000)
+Scadeo, garantilerini, fişlerini ve evle ilgili vadeleri tek bir basit listede toplar ve bitmeden önce seni uyarır. Hesap yok, bulut yok: her şey telefonunda kalır.
+
+BİR DAHA FİŞ KAYBETME
+Fişin fotoğrafını kamerayla çek ya da galeriden seç. Ürünü, mağazayı, satın alma tarihini ve garanti süresini ekle: Scadeo bitiş tarihini hesaplar ve kaç gün kaldığını gösterir.
+
+TÜM VADELERİN
+Motorlu taşıtlar vergisi, araç muayenesi, sigorta, abonelikler, kira, üyelikler ve diğer tüm vadeler. Ne sıklıkla tekrarlanacağını seç (aylık, 3 veya 6 ayda bir, yıllık, 2 yılda bir) ve "Ödendi / yenilendi" düğmesine dokun: sonraki tarih otomatik ayarlanır.
+
+TELEFONUNDA HATIRLATMALAR
+Bitişten kaç gün önce uyarılmak istediğini seç. O gün uygulama kapalı olsa bile saat 9:00 civarında bir bildirim alırsın.
+
+HER ŞEYİ BİR SANİYEDE BUL
+• Ürün, mağaza, seri numarası veya notlara göre arama
+• Garantiler ve vadeler için filtreler
+• Süresi dolan, yakında dolacak ve geçerli kayıtlar için renkler
+• Üstte özet: kaç kaydın süresi dolmuş ya da dolmak üzere
+
+VERİLERİN TELEFONUNDA
+• Hesap ve kayıt yok
+• Çevrimdışı çalışır
+• Tüm kayıtlarının elektronik tablosunu (CSV) dışa aktar
+• Fotoğraflarla birlikte yedek kaydet ve yeni telefonda geri yükle
+
+16 DİL
+İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Türkçe, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince.
+
+Scadeo ücretsizdir ve küçük bir reklam bannerı gösterir.
+
+Beyaz eşyalar, telefonlar, dizüstü bilgisayarlar, aletler, mobilyalar, araba ve evin tüm faturaları için ideal.
+
+RELEASE NOTES (max 500)
+Scadeo'nun ilk sürümü: kameradan veya galeriden fiş fotoğraflı garantiler, tekrarlı ve "Ödendi / yenilendi" düğmeli ev vadeleri, telefonda hatırlatmalar, arama ve filtreler, CSV dışa aktarma, fotoğraflı yedek, 16 dil.

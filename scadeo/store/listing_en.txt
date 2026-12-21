@@ -1,0 +1,39 @@
+TITLE (max 30)
+Scadeo: Warranty & Due Dates
+
+SHORT DESCRIPTION (max 80)
+Keep receipts, warranties and bills in one place with reminders, all offline
+
+FULL DESCRIPTION (max 4000)
+Scadeo keeps your warranties, receipts and household due dates in one simple list, and reminds you before they end. No account, no cloud: everything stays on your phone.
+
+NEVER LOSE A RECEIPT AGAIN
+Take a photo of the receipt with the camera or pick it from your gallery. Add the product, the shop, the purchase date and how long the warranty lasts: Scadeo calculates the end date for you and shows how many days are left.
+
+ALL YOUR DUE DATES
+Car tax, vehicle inspection, insurance, subscriptions, rent, memberships and any other deadline. Choose how often it repeats (monthly, every 3 or 6 months, yearly, every 2 years) and tap "Paid": the next date is set automatically.
+
+REMINDERS ON YOUR PHONE
+Choose how many days before the end you want to be warned. On that day you get a notification around 9:00, even with the app closed.
+
+FIND EVERYTHING IN A SECOND
+• Search by product, shop, serial number or notes
+• Filters for warranties and due dates
+• Colors for expired, expiring soon and active items
+• A summary at the top: how many items are expired or about to expire
+
+YOUR DATA, ON YOUR PHONE
+• No account and no sign-up
+• Works offline
+• Export a spreadsheet (CSV) of all your items
+• Save a backup copy with photos and restore it on a new phone
+
+16 LANGUAGES
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese.
+
+Scadeo is free and shows a small banner ad.
+
+Perfect for appliances, phones, laptops, tools, furniture, the car and all the bills of the house.
+
+RELEASE NOTES (max 500)
+First version of Scadeo: warranties with receipt photos from the camera or gallery, household due dates with repeats and "Paid", reminders on the phone, search and filters, CSV export, backup with photos, 16 languages.
