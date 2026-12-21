@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Voice Notes to Text
+SHORT:
+Record voice notes and get the text offline, private, no subscription
+FULL:
+Vocetta turns your voice into written notes, right on your phone, even without internet.
+
+Speak, and watch the text appear while you talk. Your recordings and texts stay on your phone: nothing is uploaded to any server.
+
+WHAT YOU CAN DO
+• Record voice notes with pause and resume, with no time limit
+• Live transcription while you speak, working offline
+• Listen again with the spoken word highlighted in the text
+• Tap any word to jump to that moment in the audio
+• Organize notes in folders and with labels
+• Search the text of all your notes in a second
+• Edit the text by hand, or redo the transcription
+• Share the text or the audio of any note
+
+PRIVATE BY DESIGN
+Speech recognition runs on your phone. Notes, audio, folders and labels are stored only on your device. The internet is used only once, to download the voice package of your language, and to show ads.
+
+15 LANGUAGES FOR TRANSCRIPTION
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Vietnamese, Japanese, Korean and Chinese. Each voice package is downloaded only when you choose it.
+
+FREE, NO SUBSCRIPTION
+Vocetta is free and shows a few ads. Want a break? Watch one ad and enjoy one hour without ads.
+
+Perfect for ideas, shopping lists, meetings, lessons, interviews, diaries and reminders.
+
+Speech recognition: Vosk by Alpha Cephei (Apache 2.0 license).

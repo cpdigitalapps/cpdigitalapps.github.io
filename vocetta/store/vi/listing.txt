@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Ghi chú giọng nói
+SHORT:
+Ghi âm ghi chú giọng nói thành văn bản offline, riêng tư, không đăng ký
+FULL:
+Vocetta biến giọng nói của bạn thành ghi chú bằng văn bản ngay trên điện thoại, kể cả khi không có internet.
+
+Hãy nói và xem văn bản hiện ra khi bạn nói. Bản ghi âm và văn bản của bạn nằm trên điện thoại: không có gì được tải lên bất kỳ máy chủ nào.
+
+BẠN CÓ THỂ LÀM GÌ
+• Ghi âm ghi chú giọng nói với tạm dừng và tiếp tục, không giới hạn thời gian
+• Chuyển giọng nói thành văn bản trực tiếp khi bạn nói, hoạt động ngoại tuyến
+• Nghe lại với từ đang được đọc được tô sáng trong văn bản
+• Chạm vào bất kỳ từ nào để nhảy tới đúng thời điểm đó trong âm thanh
+• Sắp xếp ghi chú theo thư mục và nhãn
+• Tìm trong văn bản của mọi ghi chú chỉ trong một giây
+• Sửa văn bản bằng tay hoặc làm lại phần chuyển văn bản
+• Chia sẻ văn bản hoặc âm thanh của bất kỳ ghi chú nào
+
+RIÊNG TƯ TỪ THIẾT KẾ
+Nhận dạng giọng nói chạy ngay trên điện thoại. Ghi chú, âm thanh, thư mục và nhãn chỉ được lưu trên thiết bị của bạn. Internet chỉ dùng một lần để tải gói giọng nói cho ngôn ngữ của bạn, và để hiển thị quảng cáo.
+
+15 NGÔN NGỮ ĐỂ CHUYỂN VĂN BẢN
+Tiếng Anh, Ý, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha, Nga, Thổ Nhĩ Kỳ, Ba Lan, Hà Lan, Ukraina, Việt, Nhật, Hàn và Trung. Mỗi gói giọng nói chỉ được tải khi bạn chọn.
+
+MIỄN PHÍ, KHÔNG ĐĂNG KÝ
+Vocetta miễn phí và hiển thị một vài quảng cáo. Muốn nghỉ một chút? Hãy xem một quảng cáo và tận hưởng một giờ không quảng cáo.
+
+Rất hợp cho ý tưởng, danh sách mua sắm, cuộc họp, bài giảng, phỏng vấn, nhật ký và lời nhắc.
+
+Nhận dạng giọng nói: Vosk của Alpha Cephei (giấy phép Apache 2.0).

@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Notas de voz a texto
+SHORT:
+Graba notas de voz y obtén el texto sin internet, privado y sin suscripción
+FULL:
+Vocetta convierte tu voz en notas escritas, directamente en tu teléfono, incluso sin internet.
+
+Habla y mira cómo aparece el texto mientras hablas. Tus grabaciones y textos se quedan en tu teléfono: no se sube nada a ningún servidor.
+
+QUÉ PUEDES HACER
+• Grabar notas de voz con pausa y reanudación, sin límite de tiempo
+• Transcripción en directo mientras hablas, sin conexión
+• Volver a escuchar con la palabra pronunciada resaltada en el texto
+• Tocar cualquier palabra para saltar a ese momento del audio
+• Organizar las notas en carpetas y con etiquetas
+• Buscar en el texto de todas tus notas en un segundo
+• Editar el texto a mano o rehacer la transcripción
+• Compartir el texto o el audio de cualquier nota
+
+PRIVADA POR DISEÑO
+El reconocimiento de voz funciona en tu teléfono. Notas, audio, carpetas y etiquetas se guardan solo en tu dispositivo. Internet se usa únicamente una vez, para descargar el paquete de voz de tu idioma, y para mostrar anuncios.
+
+15 IDIOMAS PARA TRANSCRIBIR
+Inglés, italiano, español, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, vietnamita, japonés, coreano y chino. Cada paquete de voz se descarga solo cuando lo eliges.
+
+GRATIS, SIN SUSCRIPCIÓN
+Vocetta es gratis y muestra algunos anuncios. ¿Quieres un descanso? Mira un anuncio y disfruta de una hora sin anuncios.
+
+Perfecta para ideas, listas de la compra, reuniones, clases, entrevistas, diarios y recordatorios.
+
+Reconocimiento de voz: Vosk de Alpha Cephei (licencia Apache 2.0).

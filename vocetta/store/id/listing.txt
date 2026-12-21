@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Catatan Suara
+SHORT:
+Rekam catatan suara jadi teks tanpa internet, privat, tanpa langganan
+FULL:
+Vocetta mengubah suaramu menjadi catatan tertulis, langsung di ponselmu, bahkan tanpa internet.
+
+Bicaralah, dan lihat teks muncul saat kamu bicara. Rekaman dan teksmu tetap ada di ponselmu: tidak ada yang diunggah ke server mana pun.
+
+YANG BISA KAMU LAKUKAN
+• Merekam catatan suara dengan jeda dan lanjut, tanpa batas waktu
+• Transkripsi langsung saat kamu bicara, bekerja offline
+• Dengarkan ulang dengan kata yang diucapkan disorot di dalam teks
+• Ketuk kata mana pun untuk melompat ke momen itu di audio
+• Atur catatan dalam folder dan dengan label
+• Cari teks di semua catatanmu dalam sedetik
+• Ubah teks secara manual, atau ulangi transkripsi
+• Bagikan teks atau audio dari catatan mana pun
+
+PRIVAT SEJAK AWAL
+Pengenalan suara berjalan di ponselmu. Catatan, audio, folder, dan label disimpan hanya di perangkatmu. Internet hanya dipakai sekali, untuk mengunduh paket suara bahasamu, dan untuk menampilkan iklan.
+
+15 BAHASA UNTUK TRANSKRIPSI
+Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Vietnam, Jepang, Korea, dan Mandarin. Setiap paket suara diunduh hanya saat kamu memilihnya.
+
+GRATIS, TANPA LANGGANAN
+Vocetta gratis dan menampilkan beberapa iklan. Ingin istirahat dari iklan? Tonton satu iklan dan nikmati satu jam tanpa iklan.
+
+Cocok untuk ide, daftar belanja, rapat, pelajaran, wawancara, buku harian, dan pengingat.
+
+Pengenalan suara: Vosk oleh Alpha Cephei (lisensi Apache 2.0).

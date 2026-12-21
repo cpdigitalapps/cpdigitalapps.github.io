@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Note Vocali in Testo
+SHORT:
+Registra note vocali e ottieni il testo offline, privato, senza abbonamento
+FULL:
+Vocetta trasforma la tua voce in note scritte, direttamente sul telefono, anche senza internet.
+
+Parla e guarda il testo comparire mentre parli. Registrazioni e testi restano sul tuo telefono: niente viene caricato su server.
+
+COSA PUOI FARE
+• Registrare note vocali con pausa e ripresa, senza limiti di durata
+• Trascrizione dal vivo mentre parli, anche offline
+• Riascoltare con la parola pronunciata evidenziata nel testo
+• Toccare una parola per saltare a quel punto dell'audio
+• Ordinare le note in cartelle e con etichette
+• Cercare nel testo di tutte le note in un attimo
+• Correggere il testo a mano o rifare la trascrizione
+• Condividere il testo o l'audio di ogni nota
+
+PRIVATA PER SCELTA
+Il riconoscimento vocale avviene sul telefono. Note, audio, cartelle ed etichette restano solo sul tuo dispositivo. Internet serve solo una volta, per scaricare il pacchetto voce della tua lingua, e per mostrare la pubblicità.
+
+15 LINGUE PER LA TRASCRIZIONE
+Italiano, inglese, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, vietnamita, giapponese, coreano e cinese. Ogni pacchetto voce si scarica solo quando lo scegli.
+
+GRATIS, SENZA ABBONAMENTO
+Vocetta è gratuita e mostra qualche pubblicità. Vuoi una pausa? Guarda una pubblicità e avrai un'ora senza pubblicità.
+
+Perfetta per idee, liste della spesa, riunioni, lezioni, interviste, diari e promemoria.
+
+Riconoscimento vocale: Vosk di Alpha Cephei (licenza Apache 2.0).

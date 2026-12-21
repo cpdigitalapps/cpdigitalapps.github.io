@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Sesli Notlar
+SHORT:
+Sesli notları çevrimdışı yazıya dök: gizli ve abonelik yok
+FULL:
+Vocetta, sesini doğrudan telefonunda, internet olmadan bile yazılı notlara çevirir.
+
+Konuş ve metnin konuştukça belirmesini izle. Kayıtların ve metinlerin telefonunda kalır: hiçbir sunucuya yüklenmez.
+
+NELER YAPABİLİRSİN
+• Duraklatıp devam ederek, süre sınırı olmadan sesli not kaydet
+• Konuşurken çevrimdışı canlı yazıya dökme
+• Tekrar dinle, söylenen kelime metinde vurgulanır
+• Herhangi bir kelimeye dokunup sesteki o ana git
+• Notlarını klasörler ve etiketlerle düzenle
+• Tüm notlarının metninde bir saniyede ara
+• Metni elle düzenle ya da yazıya dökmeyi yeniden yap
+• Herhangi bir notun metnini veya sesini paylaş
+
+TASARIMDAN GİZLİ
+Konuşma tanıma telefonunda çalışır. Notlar, ses, klasörler ve etiketler yalnızca cihazında saklanır. İnternet yalnızca bir kez, dilinin ses paketini indirmek için ve reklam göstermek için kullanılır.
+
+YAZIYA DÖKME İÇİN 15 DİL
+İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Türkçe, Lehçe, Felemenkçe, Ukraynaca, Vietnamca, Japonca, Korece ve Çince. Her ses paketi yalnızca sen seçince indirilir.
+
+ÜCRETSİZ, ABONELİK YOK
+Vocetta ücretsizdir ve birkaç reklam gösterir. Mola mı istiyorsun? Bir reklam izle, bir saat reklamsız kullan.
+
+Fikirler, alışveriş listeleri, toplantılar, dersler, röportajlar, günlükler ve hatırlatmalar için birebir.
+
+Konuşma tanıma: Alpha Cephei tarafından Vosk (Apache 2.0 lisansı).

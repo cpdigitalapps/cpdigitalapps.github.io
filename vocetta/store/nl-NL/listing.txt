@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Spraaknotities
+SHORT:
+Spraaknotities offline naar tekst: privé, zonder abonnement
+FULL:
+Vocetta zet je stem om in geschreven notities, rechtstreeks op je telefoon, zelfs zonder internet.
+
+Praat en zie de tekst verschijnen terwijl je spreekt. Je opnamen en teksten blijven op je telefoon: er wordt niets naar een server geüpload.
+
+WAT JE KUNT DOEN
+• Spraaknotities opnemen met pauze en hervatten, zonder tijdslimiet
+• Live transcriptie terwijl je praat, ook offline
+• Opnieuw luisteren met het gesproken woord gemarkeerd in de tekst
+• Op een willekeurig woord tikken om naar dat moment in de audio te springen
+• Notities ordenen in mappen en met labels
+• In een seconde zoeken in de tekst van al je notities
+• De tekst met de hand bewerken of de transcriptie opnieuw doen
+• De tekst of de audio van elke notitie delen
+
+PRIVÉ DOOR ONTWERP
+Spraakherkenning draait op je telefoon. Notities, audio, mappen en labels worden alleen op je apparaat opgeslagen. Internet wordt maar één keer gebruikt, om het spraakpakket van jouw taal te downloaden, en om advertenties te tonen.
+
+15 TALEN VOOR TRANSCRIPTIE
+Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Nederlands, Oekraïens, Vietnamees, Japans, Koreaans en Chinees. Elk spraakpakket wordt alleen gedownload als je het kiest.
+
+GRATIS, ZONDER ABONNEMENT
+Vocetta is gratis en toont een paar advertenties. Even rust? Bekijk één advertentie en geniet een uur zonder advertenties.
+
+Perfect voor ideeën, boodschappenlijstjes, vergaderingen, lessen, interviews, dagboeken en herinneringen.
+
+Spraakherkenning: Vosk van Alpha Cephei (Apache 2.0-licentie).

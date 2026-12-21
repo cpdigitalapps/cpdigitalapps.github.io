@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Notatki głosowe
+SHORT:
+Notatki głosowe zamieniane na tekst offline, prywatnie, bez abonamentu
+FULL:
+Vocetta zamienia Twój głos w notatki tekstowe prosto na telefonie, nawet bez internetu.
+
+Mów i patrz, jak tekst pojawia się na bieżąco. Nagrania i teksty zostają na Twoim telefonie: nic nie jest wysyłane na żaden serwer.
+
+CO MOŻESZ ROBIĆ
+• Nagrywać notatki głosowe z pauzą i wznawianiem, bez limitu czasu
+• Transkrypcja na żywo podczas mówienia, działająca offline
+• Słuchać ponownie, z podświetlanym w tekście wypowiadanym słowem
+• Dotknąć dowolnego słowa i przeskoczyć do tego momentu nagrania
+• Porządkować notatki w folderach i za pomocą etykiet
+• Przeszukiwać tekst wszystkich notatek w sekundę
+• Edytować tekst ręcznie lub zrobić transkrypcję od nowa
+• Udostępniać tekst lub dźwięk dowolnej notatki
+
+PRYWATNOŚĆ OD PODSTAW
+Rozpoznawanie mowy działa na Twoim telefonie. Notatki, dźwięk, foldery i etykiety są zapisywane tylko na urządzeniu. Internet służy tylko jednorazowo do pobrania pakietu głosowego Twojego języka oraz do wyświetlania reklam.
+
+15 JĘZYKÓW TRANSKRYPCJI
+Angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, polski, niderlandzki, ukraiński, wietnamski, japoński, koreański i chiński. Każdy pakiet głosowy jest pobierany dopiero po jego wybraniu.
+
+DARMOWA, BEZ ABONAMENTU
+Vocetta jest darmowa i pokazuje kilka reklam. Chcesz odpocząć? Obejrzyj jedną reklamę i ciesz się godziną bez reklam.
+
+Idealna do pomysłów, list zakupów, spotkań, lekcji, wywiadów, dzienników i przypomnień.
+
+Rozpoznawanie mowy: Vosk od Alpha Cephei (licencja Apache 2.0).

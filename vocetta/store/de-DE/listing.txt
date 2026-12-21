@@ -1,0 +1,31 @@
+TITLE:
+Vocetta: Sprache zu Text
+SHORT:
+Sprachnotizen aufnehmen und offline als Text erhalten, privat, ohne Abo
+FULL:
+Vocetta verwandelt deine Stimme in geschriebene Notizen, direkt auf deinem Handy, auch ohne Internet.
+
+Sprich und sieh zu, wie der Text beim Sprechen erscheint. Deine Aufnahmen und Texte bleiben auf deinem Handy: Nichts wird auf einen Server hochgeladen.
+
+DAS KANNST DU TUN
+• Sprachnotizen aufnehmen mit Pause und Fortsetzen, ohne Zeitlimit
+• Live-Transkription während du sprichst, offline
+• Erneut anhören, mit hervorgehobenem gesprochenem Wort im Text
+• Auf ein beliebiges Wort tippen und zu dieser Stelle im Audio springen
+• Notizen in Ordnern und mit Labels organisieren
+• Den Text aller Notizen in einer Sekunde durchsuchen
+• Den Text von Hand bearbeiten oder die Transkription neu erstellen
+• Text oder Audio jeder Notiz teilen
+
+PRIVAT VON GRUND AUF
+Die Spracherkennung läuft auf deinem Handy. Notizen, Audio, Ordner und Labels werden nur auf deinem Gerät gespeichert. Das Internet wird nur einmal genutzt, um das Sprachpaket deiner Sprache zu laden, und für die Anzeige von Werbung.
+
+15 SPRACHEN FÜR DIE TRANSKRIPTION
+Englisch, Italienisch, Spanisch, Französisch, Deutsch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch. Jedes Sprachpaket wird erst geladen, wenn du es auswählst.
+
+KOSTENLOS, OHNE ABO
+Vocetta ist kostenlos und zeigt ein wenig Werbung. Lust auf eine Pause? Sieh dir eine Werbung an und genieße eine Stunde ohne Werbung.
+
+Ideal für Ideen, Einkaufslisten, Meetings, Vorlesungen, Interviews, Tagebücher und Erinnerungen.
+
+Spracherkennung: Vosk von Alpha Cephei (Apache-2.0-Lizenz).
