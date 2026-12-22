@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: Timer HIIT & Tabata
+
+SHORT DESCRIPTION (max 80)
+Timer interval untuk HIIT, Tabata, EMOM, tinju dan sirkuit. Angka besar, gratis
+
+FULL DESCRIPTION (max 4000)
+Rounzo adalah timer latihan interval yang sederhana dengan angka sangat besar yang terbaca dari jauh. Pilih timer, tekan mulai, lalu berlatih.
+
+LIMA TIMER UNTUK SETIAP LATIHAN
+• HIIT: atur kerja, istirahat, ronde, dan set
+• Tabata: klasik 20 detik kerja, 10 detik istirahat, 8 ronde
+• EMOM: setiap menit tepat di awal menit
+• Tinju: ronde 3 menit, istirahat 1 menit, gong, dan peringatan 10 detik
+• Sirkuit kustom: tambahkan latihanmu sendiri dengan nama, berurutan, lalu ulangi
+
+MUDAH DILIHAT DAN DIDENGAR
+• Angka sangat besar yang terbaca dari jauh
+• Warna menunjukkan fase: hijau kerja, biru istirahat, kuning bersiap
+• Suara mengumumkan setiap fase dalam bahasa ponselmu
+• Bip menghitung 3 detik terakhir
+• Getaran menandai pergantian fase
+• Layar tetap menyala selama latihan
+
+KENDALI PENUH
+• Jeda, lompat ke depan, atau kembali ke fase sebelumnya
+• Simpan latihan favorit dan mulai dengan satu ketukan
+• Riwayat latihan dengan total waktu
+
+SEDERHANA DAN PRIVAT
+• Tersedia dalam 16 bahasa
+• Berfungsi offline
+• Tanpa akun
+• Gratis dengan iklan, yang tidak pernah muncul di layar timer saat kamu berlatih
+
+Cocok untuk latihan di rumah, di gym, interval lari, sesi tinju, dan latihan sirkuit.
+
+Rounzo adalah timer dan tidak memberikan saran medis.
+
+RELEASE NOTES (max 500)
+Versi pertama Rounzo: timer HIIT, Tabata, EMOM, tinju, dan sirkuit kustom dengan angka besar, suara, dan bip.

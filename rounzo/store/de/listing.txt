@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: HIIT & Tabata Timer
+
+SHORT DESCRIPTION (max 80)
+Intervall-Timer für HIIT, Tabata, EMOM, Boxen und Zirkel. Große Zahlen, gratis
+
+FULL DESCRIPTION (max 4000)
+Rounzo ist ein einfacher Intervall-Timer mit riesigen Zahlen, die man auch von weitem lesen kann. Timer wählen, Start drücken und loslegen.
+
+FÜNF TIMER FÜR JEDES TRAINING
+• HIIT: Belastung, Pause, Runden und Sätze einstellen
+• Tabata: der Klassiker mit 20 Sekunden Belastung, 10 Sekunden Pause, 8 Runden
+• EMOM: jede Minute zur vollen Minute
+• Boxen: Runden à 3 Minuten, 1 Minute Pause, Gong und Warnung bei 10 Sekunden
+• Eigener Zirkel: eigene Übungen mit Namen in beliebiger Reihenfolge anlegen und wiederholen
+
+GUT ZU SEHEN, GUT ZU HÖREN
+• Riesige Zahlen, von weitem lesbar
+• Die Farbe zeigt die Phase: grün Belastung, blau Pause, gelb Bereitmachen
+• Eine Stimme sagt jede Phase in der Sprache deines Telefons an
+• Signaltöne zählen die letzten 3 Sekunden
+• Vibration beim Phasenwechsel
+• Der Bildschirm bleibt während des ganzen Trainings an
+
+VOLLE KONTROLLE
+• Pausieren, vorspringen oder zur vorherigen Phase zurück
+• Lieblingstrainings speichern und mit einem Tipp starten
+• Trainingsverlauf mit Gesamtzeit
+
+EINFACH UND PRIVAT
+• In 16 Sprachen verfügbar
+• Funktioniert offline
+• Kein Konto nötig
+• Kostenlos mit Werbung, die nie auf dem Timer-Bildschirm erscheint, während du trainierst
+
+Ideal fürs Training zu Hause, im Fitnessstudio, für Lauf-Intervalle, Boxeinheiten und Zirkeltraining.
+
+Rounzo ist ein Timer und gibt keine medizinischen Ratschläge.
+
+RELEASE NOTES (max 500)
+Erste Version von Rounzo: Timer für HIIT, Tabata, EMOM, Boxen und eigene Zirkel mit großen Zahlen, Stimme und Signaltönen.

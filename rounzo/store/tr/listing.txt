@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: HIIT ve Tabata Sayacı
+
+SHORT DESCRIPTION (max 80)
+HIIT, Tabata, EMOM, boks ve devre için aralık sayacı. Büyük rakamlar, ücretsiz
+
+FULL DESCRIPTION (max 4000)
+Rounzo, uzaktan bile okunan dev rakamlara sahip basit bir aralık antrenman sayacıdır. Bir sayaç seç, başlat'a bas ve antrenmana başla.
+
+HER ANTRENMAN İÇİN BEŞ SAYAÇ
+• HIIT: çalışma, dinlenme, tur ve set sürelerini ayarla
+• Tabata: klasik 20 saniye çalışma, 10 saniye dinlenme, 8 tur
+• EMOM: her dakikanın başında
+• Boks: 3 dakikalık turlar, 1 dakika dinlenme, gong ve 10 saniye uyarısı
+• Özel devre: kendi adlandırdığın egzersizleri sırayla ekle ve tekrarla
+
+GÖRMEK VE DUYMAK KOLAY
+• Uzaktan okunan dev rakamlar
+• Renk evreyi gösterir: yeşil çalışma, mavi dinlenme, sarı hazırlan
+• Bir ses her evreyi telefonunun dilinde duyurur
+• Bip sesleri son 3 saniyeyi sayar
+• Titreşim evre değişimini bildirir
+• Ekran antrenman boyunca açık kalır
+
+TAM KONTROL
+• Duraklat, ileri atla veya önceki evreye dön
+• Favori antrenmanlarını kaydet ve tek dokunuşla başlat
+• Toplam süreyle antrenman geçmişi
+
+BASİT VE GİZLİ
+• 16 dilde kullanılabilir
+• Çevrimdışı çalışır
+• Hesap gerekmez
+• Reklamlarla ücretsiz; antrenman yaparken sayaç ekranında reklam asla görünmez
+
+Evde antrenman, spor salonu, koşu aralıkları, boks seansları ve devre antrenmanı için idealdir.
+
+Rounzo bir sayaçtır ve tıbbi tavsiye vermez.
+
+RELEASE NOTES (max 500)
+Rounzo'nun ilk sürümü: büyük rakamlar, ses ve bip ile HIIT, Tabata, EMOM, boks ve özel devre sayaçları.

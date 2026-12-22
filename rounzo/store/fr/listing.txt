@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: Minuteur HIIT Tabata
+
+SHORT DESCRIPTION (max 80)
+Minuteur d'intervalles pour HIIT, Tabata, EMOM, boxe et circuits. Gros chiffres
+
+FULL DESCRIPTION (max 4000)
+Rounzo est un minuteur d'intervalles simple, avec de très gros chiffres lisibles de loin. Choisissez un minuteur, appuyez sur démarrer et entraînez-vous.
+
+CINQ MINUTEURS POUR CHAQUE ENTRAÎNEMENT
+• HIIT : réglez effort, repos, rounds et séries
+• Tabata : le classique 20 secondes d'effort, 10 de repos, 8 rounds
+• EMOM : chaque minute pile
+• Boxe : rounds de 3 minutes, 1 minute de repos, gong et alerte à 10 secondes
+• Circuit personnalisé : ajoutez vos propres exercices nommés, dans l'ordre, et répétez-les
+
+FACILE À VOIR ET À ENTENDRE
+• Chiffres géants lisibles de loin
+• La couleur indique la phase : vert effort, bleu repos, jaune préparez-vous
+• Une voix annonce chaque phase dans la langue du téléphone
+• Des bips comptent les 3 dernières secondes
+• La vibration signale le changement de phase
+• L'écran reste allumé pendant tout l'entraînement
+
+CONTRÔLE TOTAL
+• Pause, passez à la suite ou revenez à la phase précédente
+• Enregistrez vos entraînements favoris et lancez-les d'un geste
+• Historique des entraînements avec le temps total
+
+SIMPLE ET PRIVÉ
+• Disponible en 16 langues
+• Fonctionne hors ligne
+• Aucun compte
+• Gratuit avec publicités, qui n'apparaissent jamais sur l'écran du minuteur pendant l'effort
+
+Idéal pour s'entraîner à la maison, en salle, pour les fractionnés de course, les séances de boxe et le circuit training.
+
+Rounzo est un minuteur et ne donne aucun conseil médical.
+
+RELEASE NOTES (max 500)
+Première version de Rounzo : minuteurs HIIT, Tabata, EMOM, boxe et circuit personnalisé avec gros chiffres, voix et bips.

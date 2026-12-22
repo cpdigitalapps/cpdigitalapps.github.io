@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: Hẹn giờ HIIT Tabata
+
+SHORT DESCRIPTION (max 80)
+Hẹn giờ ngắt quãng cho HIIT, Tabata, EMOM, boxing và circuit. Số lớn, miễn phí
+
+FULL DESCRIPTION (max 4000)
+Rounzo là ứng dụng hẹn giờ tập ngắt quãng đơn giản, với các con số cực lớn đọc được từ xa. Chọn một bộ hẹn giờ, nhấn bắt đầu và tập luyện.
+
+NĂM BỘ HẸN GIỜ CHO MỌI BÀI TẬP
+• HIIT: đặt thời gian tập, nghỉ, số hiệp và số set
+• Tabata: kiểu cổ điển 20 giây tập, 10 giây nghỉ, 8 hiệp
+• EMOM: mỗi phút đúng đầu phút
+• Boxing: hiệp 3 phút, nghỉ 1 phút, có chuông và cảnh báo 10 giây
+• Circuit tùy chỉnh: thêm các bài tập có tên riêng theo thứ tự rồi lặp lại
+
+DỄ NHÌN, DỄ NGHE
+• Số cực lớn đọc được từ xa
+• Màu sắc cho biết giai đoạn: xanh lá tập, xanh dương nghỉ, vàng chuẩn bị
+• Giọng nói thông báo từng giai đoạn bằng ngôn ngữ của điện thoại
+• Tiếng bíp đếm 3 giây cuối
+• Rung báo khi chuyển giai đoạn
+• Màn hình luôn sáng trong suốt buổi tập
+
+KIỂM SOÁT ĐẦY ĐỦ
+• Tạm dừng, bỏ qua hoặc quay lại giai đoạn trước
+• Lưu bài tập yêu thích và bắt đầu chỉ với một chạm
+• Lịch sử tập luyện kèm tổng thời gian
+
+ĐƠN GIẢN VÀ RIÊNG TƯ
+• Có 16 ngôn ngữ
+• Hoạt động ngoại tuyến
+• Không cần tài khoản
+• Miễn phí có quảng cáo, quảng cáo không bao giờ hiện trên màn hình hẹn giờ khi bạn tập
+
+Phù hợp để tập tại nhà, phòng gym, chạy ngắt quãng, tập boxing và tập circuit.
+
+Rounzo là ứng dụng hẹn giờ và không đưa ra lời khuyên y tế.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Rounzo: hẹn giờ HIIT, Tabata, EMOM, boxing và circuit tùy chỉnh với số lớn, giọng nói và tiếng bíp.

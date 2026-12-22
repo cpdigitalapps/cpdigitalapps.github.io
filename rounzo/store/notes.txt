@@ -1,0 +1,48 @@
+<en-US>
+First release of Rounzo: HIIT, Tabata, EMOM, boxing and custom circuit timers with voice, sounds, big numbers and workout history.
+</en-US>
+<it-IT>
+Prima versione di Rounzo: timer per HIIT, Tabata, EMOM, boxe e circuiti personalizzati con voce, suoni, numeri grandi e storico degli allenamenti.
+</it-IT>
+<es-ES>
+Primera versión de Rounzo: temporizadores para HIIT, Tabata, EMOM, boxeo y circuitos personalizados con voz, sonidos, números grandes e historial.
+</es-ES>
+<fr-FR>
+Première version de Rounzo : minuteurs HIIT, Tabata, EMOM, boxe et circuits personnalisés avec voix, sons, grands chiffres et historique.
+</fr-FR>
+<de-DE>
+Erste Version von Rounzo: Timer für HIIT, Tabata, EMOM, Boxen und eigene Zirkel mit Sprachansage, Tönen, großen Zahlen und Verlauf.
+</de-DE>
+<pt-BR>
+Primeira versão do Rounzo: timers para HIIT, Tabata, EMOM, boxe e circuitos personalizados com voz, sons, números grandes e histórico.
+</pt-BR>
+<ru-RU>
+Первая версия Rounzo: таймеры для HIIT, Табаты, EMOM, бокса и своих круговых тренировок с голосом, звуками, крупными цифрами и историей.
+</ru-RU>
+<tr-TR>
+Rounzo'nun ilk sürümü: sesli yönlendirme, sesler, büyük rakamlar ve geçmiş ile HIIT, Tabata, EMOM, boks ve özel devre zamanlayıcıları.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Rounzo: timery HIIT, Tabata, EMOM, boks i własne obwody z głosem, dźwiękami, dużymi cyframi i historią treningów.
+</pl-PL>
+<nl-NL>
+Eerste versie van Rounzo: timers voor HIIT, Tabata, EMOM, boksen en eigen circuits met stem, geluiden, grote cijfers en geschiedenis.
+</nl-NL>
+<uk>
+Перша версія Rounzo: таймери для HIIT, Табати, EMOM, боксу та власних колових тренувань з голосом, звуками, великими цифрами та історією.
+</uk>
+<id>
+Versi pertama Rounzo: timer HIIT, Tabata, EMOM, tinju, dan sirkuit sendiri dengan suara, bunyi, angka besar, dan riwayat latihan.
+</id>
+<vi>
+Phiên bản đầu tiên của Rounzo: hẹn giờ HIIT, Tabata, EMOM, quyền anh và bài tập tự tạo với giọng nói, âm thanh, số lớn và lịch sử.
+</vi>
+<ja-JP>
+Rounzo の最初のバージョン：HIIT、タバタ、EMOM、ボクシング、カスタムサーキット用タイマー。音声、効果音、大きな数字、履歴つき。
+</ja-JP>
+<ko-KR>
+Rounzo 첫 버전: 음성, 효과음, 큰 숫자, 운동 기록을 갖춘 HIIT, 타바타, EMOM, 복싱, 맞춤 서킷 타이머.
+</ko-KR>
+<zh-CN>
+Rounzo 首个版本：HIIT、Tabata、EMOM、拳击和自定义循环训练计时器，带语音、提示音、大数字和训练记录。
+</zh-CN>

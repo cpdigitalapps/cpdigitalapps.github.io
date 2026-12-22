@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: Timer HIIT y Tabata
+
+SHORT DESCRIPTION (max 80)
+Temporizador de intervalos para HIIT, Tabata, EMOM, boxeo y circuitos. Gratis
+
+FULL DESCRIPTION (max 4000)
+Rounzo es un temporizador de intervalos sencillo, con números enormes que se leen desde lejos. Elige un temporizador, pulsa iniciar y entrena.
+
+CINCO TEMPORIZADORES PARA CADA ENTRENAMIENTO
+• HIIT: configura trabajo, descanso, rondas y series
+• Tabata: el clásico de 20 segundos de trabajo, 10 de descanso y 8 rondas
+• EMOM: cada minuto en el minuto
+• Boxeo: rondas de 3 minutos, 1 minuto de descanso, gong y aviso a los 10 segundos
+• Circuito personalizado: añade tus propios ejercicios con nombre, en orden, y repítelos
+
+FÁCIL DE VER Y DE OÍR
+• Números enormes legibles desde lejos
+• El color indica la fase: verde trabajo, azul descanso, amarillo prepárate
+• Una voz anuncia cada fase en el idioma del teléfono
+• Los pitidos cuentan los últimos 3 segundos
+• La vibración avisa del cambio de fase
+• La pantalla permanece encendida durante todo el entrenamiento
+
+CONTROL TOTAL
+• Pausa, salta adelante o vuelve a la fase anterior
+• Guarda tus entrenamientos favoritos e inícialos con un toque
+• Historial de entrenamientos con el tiempo total
+
+SENCILLA Y PRIVADA
+• Disponible en 16 idiomas
+• Funciona sin conexión
+• Sin cuenta
+• Gratis con anuncios, que nunca aparecen en la pantalla del temporizador mientras entrenas
+
+Ideal para entrenar en casa, en el gimnasio, series de carrera, sesiones de boxeo y entrenamiento en circuito.
+
+Rounzo es un temporizador y no ofrece consejos médicos.
+
+RELEASE NOTES (max 500)
+Primera versión de Rounzo: temporizadores HIIT, Tabata, EMOM, boxeo y circuito personalizado con números grandes, voz y pitidos.

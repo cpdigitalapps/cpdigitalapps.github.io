@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: HIIT & Tabata Timer
+
+SHORT DESCRIPTION (max 80)
+Interval timer for HIIT, Tabata, EMOM, boxing and circuits. Big numbers, free
+
+FULL DESCRIPTION (max 4000)
+Rounzo is a simple interval workout timer with huge numbers you can read from across the room. Pick a timer, press start and train.
+
+FIVE TIMERS FOR EVERY WORKOUT
+• HIIT: set work, rest, rounds and sets
+• Tabata: the classic 20 seconds work, 10 seconds rest, 8 rounds
+• EMOM: every minute on the minute
+• Boxing: 3 minute rounds, 1 minute rest, a gong and a 10 second warning
+• Custom circuit: add your own named exercises in order and repeat them
+
+EASY TO SEE, EASY TO HEAR
+• Huge numbers readable from far away
+• Color shows the phase: green for work, blue for rest, yellow for get ready
+• A voice announces each phase in your phone's language
+• Beeps count down the last 3 seconds
+• Vibration tells you when the phase changes
+• The screen stays on during the whole workout
+
+FULL CONTROL
+• Pause, skip ahead or go back to the previous phase
+• Save your favorite workouts and start them in one tap
+• Workout history with your total training time
+
+SIMPLE AND PRIVATE
+• Available in 16 languages
+• Works offline
+• No account needed
+• Free with ads, and ads never appear on the timer screen while you train
+
+Perfect for home workouts, the gym, running intervals, boxing sessions and circuit training.
+
+Rounzo is a timer and gives no medical advice.
+
+RELEASE NOTES (max 500)
+First version of Rounzo: HIIT, Tabata, EMOM, boxing and custom circuit timers with big numbers, voice and beeps.

@@ -1,0 +1,41 @@
+TITLE (max 30)
+Rounzo: HIIT & Tabata Timer
+
+SHORT DESCRIPTION (max 80)
+Intervaltimer voor HIIT, Tabata, EMOM, boksen en circuits. Grote cijfers, gratis
+
+FULL DESCRIPTION (max 4000)
+Rounzo is een eenvoudige intervaltimer met enorme cijfers die je van ver kunt lezen. Kies een timer, druk op start en ga trainen.
+
+VIJF TIMERS VOOR ELKE TRAINING
+• HIIT: stel werk, rust, rondes en sets in
+• Tabata: de klassieker met 20 seconden werk, 10 seconden rust, 8 rondes
+• EMOM: elke minuut op de minuut
+• Boksen: rondes van 3 minuten, 1 minuut rust, gong en waarschuwing bij 10 seconden
+• Eigen circuit: voeg je eigen oefeningen met naam toe, op volgorde, en herhaal ze
+
+GOED TE ZIEN, GOED TE HOREN
+• Enorme cijfers, van ver leesbaar
+• De kleur toont de fase: groen werk, blauw rust, geel maak je klaar
+• Een stem kondigt elke fase aan in de taal van je telefoon
+• Pieptonen tellen de laatste 3 seconden af
+• Trillen bij elke faseovergang
+• Het scherm blijft de hele training aan
+
+VOLLEDIGE CONTROLE
+• Pauzeer, spring vooruit of ga terug naar de vorige fase
+• Bewaar je favoriete trainingen en start ze met één tik
+• Trainingsgeschiedenis met totale tijd
+
+EENVOUDIG EN PRIVÉ
+• Beschikbaar in 16 talen
+• Werkt offline
+• Geen account nodig
+• Gratis met advertenties, die nooit op het timerscherm verschijnen terwijl je traint
+
+Ideaal voor thuistraining, de sportschool, hardloopintervallen, boksen en circuittraining.
+
+Rounzo is een timer en geeft geen medisch advies.
+
+RELEASE NOTES (max 500)
+Eerste versie van Rounzo: timers voor HIIT, Tabata, EMOM, boksen en eigen circuit met grote cijfers, stem en pieptonen.
