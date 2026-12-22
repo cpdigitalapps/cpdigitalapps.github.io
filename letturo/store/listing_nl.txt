@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Meterstanden & Kosten
+
+SHORT DESCRIPTION (max 80)
+Noteer meterstanden van stroom, gas en water, zie verbruik en kosten, offline
+
+FULL DESCRIPTION (max 4000)
+Letturo is een eenvoudig logboek voor de meters in huis: elektriciteit, gas, water, zonnepanelen en brandstof. Schrijf de stand op die je op de meter ziet, en Letturo laat zien hoeveel je per dag en per maand verbruikt en wat dat kost. Geen account, geen cloud: alles blijft op je telefoon.
+
+EEN METERSTAND IN TIEN SECONDEN
+Open de meter, tik op "Nieuwe stand", typ het getal en klaar. Je kunt met de camera een foto van de meter toevoegen, zodat je altijd een bewijs van de stand hebt. Lijkt een getal niet te kloppen (lager dan de vorige stand, of veel hoger dan normaal), dan vraagt Letturo je het na te kijken.
+
+JE VERBRUIK, DIRECT HELDER
+• Gemiddeld verbruik per dag
+• Verbruik deze maand en een schatting voor het hele jaar
+• Een staafdiagram van de laatste 12 maanden
+• Verbruik eerlijk verdeeld over de maanden, ook als je de meter op willekeurige dagen opneemt
+• Meter vervangen of op nul gezet? Letturo begrijpt het
+
+WAT JE UITGEEFT
+Vul je prijs per eenheid (kWh, m³ of liter) en de vaste maandelijkse kosten van je rekening in: Letturo schat de kosten van deze maand en van het hele jaar. Voor zonnepanelen ziet u de opgewekte energie en het bespaarde geld.
+
+HERINNERING VOOR METERSTANDEN DOORGEVEN
+Veel leveranciers vragen om een meterstand op bepaalde dagen van de maand. Kies de dag en Letturo herinnert je met een melding, ook als de app gesloten is.
+
+MEERDERE WONINGEN
+Vakantiehuis, appartement van je ouders, huurwoning: voeg zoveel woningen toe als je nodig hebt, elk met eigen meters.
+
+JE GEGEVENS, OP JE TELEFOON
+• Geen account en geen aanmelding
+• Werkt zonder internet
+• Exporteer alle standen naar een spreadsheet (CSV)
+• Maak een back-up en zet die terug op een nieuwe telefoon
+
+16 TALEN
+Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Nederlands, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees.
+
+Letturo is gratis en toont een kleine advertentiebanner. Het is een onafhankelijke app, niet verbonden aan een energie-, gas- of waterleverancier: kosten zijn schattingen op basis van het tarief dat je invoert.
+
+RELEASE NOTES (max 500)
+Eerste versie van Letturo: standen voor elektriciteit, gas, water, zonnepanelen en brandstof, foto van de meter, verbruik per dag en per maand met grafiek, geschatte kosten met je tarief, herinnering voor meterstanden, meerdere woningen, CSV-export en back-up, 16 talen.

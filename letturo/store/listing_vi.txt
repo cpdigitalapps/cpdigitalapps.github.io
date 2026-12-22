@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Chỉ số công tơ điện
+
+SHORT DESCRIPTION (max 80)
+Ghi chỉ số điện, gas, nước, xem mức dùng và chi phí, không cần mạng
+
+FULL DESCRIPTION (max 4000)
+Letturo là cuốn sổ ghi đơn giản cho các đồng hồ trong nhà: điện, gas, nước, pin mặt trời và nhiên liệu. Bạn chỉ cần ghi con số nhìn thấy trên đồng hồ, Letturo sẽ cho biết bạn dùng bao nhiêu mỗi ngày, mỗi tháng và tốn bao nhiêu tiền. Không cần tài khoản, không dùng đám mây: mọi thứ nằm trong điện thoại của bạn.
+
+GHI CHỈ SỐ TRONG MƯỜI GIÂY
+Mở đồng hồ, chạm "Chỉ số mới", nhập con số là xong. Bạn có thể chụp ảnh đồng hồ bằng camera để luôn có bằng chứng cho chỉ số. Nếu con số có vẻ sai (thấp hơn lần trước hoặc cao hơn nhiều so với bình thường), Letturo sẽ nhắc bạn kiểm tra lại.
+
+MỨC TIÊU THỤ RÕ RÀNG TRONG MỘT CÁI NHÌN
+• Mức dùng trung bình mỗi ngày
+• Mức dùng trong tháng này và ước tính cả năm
+• Biểu đồ cột 12 tháng gần nhất
+• Chia mức dùng công bằng giữa các tháng, kể cả khi bạn ghi chỉ số vào những ngày bất kỳ
+• Thay đồng hồ hoặc đồng hồ về số 0? Letturo hiểu điều đó
+
+BẠN CHI TIÊU BAO NHIÊU
+Nhập đơn giá (kWh, m³ hoặc lít) và phí cố định hằng tháng trên hóa đơn: Letturo ước tính chi phí của tháng này và cả năm. Với pin mặt trời, ứng dụng hiển thị năng lượng đã tạo ra và số tiền tiết kiệm được.
+
+NHẮC GHI CHỈ SỐ
+Nhiều nhà cung cấp yêu cầu báo chỉ số vào một số ngày nhất định trong tháng. Hãy chọn ngày và Letturo sẽ nhắc bạn bằng thông báo, ngay cả khi ứng dụng đã đóng.
+
+NHIỀU NGÔI NHÀ
+Nhà nghỉ, căn hộ của bố mẹ, nhà thuê: thêm bao nhiêu ngôi nhà tùy ý, mỗi nhà có đồng hồ riêng.
+
+DỮ LIỆU CỦA BẠN, TRÊN ĐIỆN THOẠI CỦA BẠN
+• Không cần tài khoản, không cần đăng ký
+• Hoạt động không cần internet
+• Xuất toàn bộ chỉ số ra bảng tính (CSV)
+• Lưu bản sao lưu và khôi phục trên điện thoại mới
+
+16 NGÔN NGỮ
+Tiếng Anh, Ý, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha, Nga, Thổ Nhĩ Kỳ, Ba Lan, Hà Lan, Ukraina, Indonesia, Việt, Nhật, Hàn và Trung.
+
+Letturo miễn phí và hiển thị một biểu ngữ quảng cáo nhỏ. Đây là ứng dụng độc lập, không liên kết với bất kỳ nhà cung cấp điện, gas hay nước nào: chi phí chỉ là ước tính dựa trên biểu giá bạn nhập.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Letturo: chỉ số điện, gas, nước, pin mặt trời và nhiên liệu, ảnh đồng hồ, mức dùng theo ngày và theo tháng kèm biểu đồ, chi phí ước tính theo biểu giá của bạn, nhắc ghi chỉ số, nhiều ngôi nhà, xuất CSV và sao lưu, 16 ngôn ngữ.

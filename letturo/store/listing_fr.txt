@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Relevés compteurs
+
+SHORT DESCRIPTION (max 80)
+Notez vos relevés d'eau, gaz et électricité, suivez conso et coût, hors ligne
+
+FULL DESCRIPTION (max 4000)
+Letturo est un carnet simple pour les compteurs de la maison : électricité, gaz, eau, panneaux solaires et carburant. Notez le chiffre affiché sur le compteur et Letturo vous montre combien vous consommez par jour et par mois, et combien cela coûte. Pas de compte, pas de cloud : tout reste sur votre téléphone.
+
+UN RELEVÉ EN DIX SECONDES
+Ouvrez le compteur, touchez « Nouveau relevé », saisissez le chiffre et c'est fini. Vous pouvez ajouter une photo du compteur avec l'appareil photo, pour garder une preuve du relevé. Si un chiffre semble étrange (inférieur au précédent ou bien plus élevé que d'habitude), Letturo vous demande de le vérifier.
+
+VOTRE CONSOMMATION, CLAIRE D'UN COUP D'ŒIL
+• Consommation moyenne par jour
+• Consommation du mois et estimation annuelle
+• Un graphique en barres des 12 derniers mois
+• Consommation répartie équitablement entre les mois, même si vous relevez le compteur à des jours au hasard
+• Compteur remplacé ou remis à zéro ? Letturo le comprend
+
+COMBIEN VOUS DÉPENSEZ
+Saisissez votre prix par unité (kWh, m³ ou litre) et l'abonnement mensuel de votre facture : Letturo estime le coût du mois en cours et de toute l'année. Pour les panneaux solaires, il affiche l'énergie produite et l'argent économisé.
+
+RAPPEL D'AUTORELEVÉ
+De nombreux fournisseurs demandent un autorelevé à certaines dates du mois. Choisissez le jour et Letturo vous le rappelle par une notification, même quand l'appli est fermée.
+
+PLUSIEURS LOGEMENTS
+Maison de vacances, appartement de vos parents, logement en location : ajoutez autant de logements que nécessaire, chacun avec ses compteurs.
+
+VOS DONNÉES, SUR VOTRE TÉLÉPHONE
+• Pas de compte ni d'inscription
+• Fonctionne sans internet
+• Exportez tous les relevés vers un tableur (CSV)
+• Enregistrez une sauvegarde et restaurez-la sur un nouveau téléphone
+
+16 LANGUES
+Anglais, italien, espagnol, français, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois.
+
+Letturo est gratuit et affiche une petite bannière publicitaire. C'est une appli indépendante, non affiliée à un fournisseur d'énergie, de gaz ou d'eau : les coûts sont des estimations basées sur le tarif que vous saisissez.
+
+RELEASE NOTES (max 500)
+Première version de Letturo : relevés d'électricité, gaz, eau, panneaux solaires et carburant, photo du compteur, consommation par jour et par mois avec graphique, coûts estimés avec votre tarif, rappel d'autorelevé, plusieurs logements, export CSV et sauvegarde, 16 langues.

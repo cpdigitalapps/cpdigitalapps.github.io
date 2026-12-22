@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Zählerstand & Kosten
+
+SHORT DESCRIPTION (max 80)
+Zählerstände für Strom, Gas, Wasser erfassen, Verbrauch und Kosten, offline
+
+FULL DESCRIPTION (max 4000)
+Letturo ist ein einfaches Logbuch für die Zähler zu Hause: Strom, Gas, Wasser, Solaranlage und Kraftstoff. Tragen Sie die Zahl ein, die Sie am Zähler sehen, und Letturo zeigt Ihnen, wie viel Sie pro Tag und pro Monat verbrauchen und was das kostet. Kein Konto, keine Cloud: Alles bleibt auf Ihrem Handy.
+
+EIN ZÄHLERSTAND IN ZEHN SEKUNDEN
+Zähler ablesen, "Neuer Zählerstand" tippen, Zahl eingeben, fertig. Mit der Kamera können Sie ein Foto des Zählers hinzufügen und haben so immer einen Nachweis. Wirkt eine Zahl falsch (niedriger als die letzte oder viel höher als üblich), bittet Letturo Sie, sie zu prüfen.
+
+IHR VERBRAUCH AUF EINEN BLICK
+• Durchschnittlicher Verbrauch pro Tag
+• Verbrauch im Monat und Jahreshochrechnung
+• Balkendiagramm der letzten 12 Monate
+• Verbrauch fair auf die Monate verteilt, auch wenn Sie an beliebigen Tagen ablesen
+• Zähler getauscht oder zurückgesetzt? Letturo erkennt das
+
+WAS SIE AUSGEBEN
+Geben Sie Ihren Preis pro Einheit (kWh, m³ oder Liter) und den monatlichen Grundpreis aus Ihrer Rechnung ein: Letturo schätzt die Kosten für diesen Monat und das ganze Jahr. Bei Solaranlagen zeigt es die erzeugte Energie und das gesparte Geld.
+
+ERINNERUNG ZUR SELBSTABLESUNG
+Viele Versorger bitten an bestimmten Tagen im Monat um eine Selbstablesung. Wählen Sie den Tag und Letturo erinnert Sie per Benachrichtigung, auch wenn die App geschlossen ist.
+
+MEHR ALS EIN ZUHAUSE
+Ferienhaus, Wohnung der Eltern, Mietwohnung: Fügen Sie beliebig viele Wohnungen hinzu, jede mit eigenen Zählern.
+
+IHRE DATEN AUF IHREM HANDY
+• Kein Konto, keine Anmeldung
+• Funktioniert ohne Internet
+• Alle Zählerstände als Tabelle (CSV) exportieren
+• Sicherung speichern und auf einem neuen Handy wiederherstellen
+
+16 SPRACHEN
+Englisch, Italienisch, Spanisch, Französisch, Deutsch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch.
+
+Letturo ist kostenlos und zeigt ein kleines Werbebanner. Es ist eine unabhängige App und mit keinem Strom-, Gas- oder Wasserversorger verbunden: Die Kosten sind Schätzungen auf Basis des von Ihnen eingegebenen Tarifs.
+
+RELEASE NOTES (max 500)
+Erste Version von Letturo: Zählerstände für Strom, Gas, Wasser, Solaranlage und Kraftstoff, Foto des Zählers, Verbrauch pro Tag und Monat mit Diagramm, geschätzte Kosten mit Ihrem Tarif, Erinnerung zur Selbstablesung, mehrere Wohnungen, CSV-Export und Sicherung, 16 Sprachen.

@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Leitura de medidores
+
+SHORT DESCRIPTION (max 80)
+Registre leituras de luz, gás e água, veja consumo e custo, sem internet
+
+FULL DESCRIPTION (max 4000)
+O Letturo é um caderno simples para os medidores da casa: energia elétrica, gás, água, painéis solares e combustível. Anote o número que você vê no medidor e o Letturo mostra quanto você consome por dia e por mês e quanto isso custa. Sem conta, sem nuvem: tudo fica no seu celular.
+
+UMA LEITURA EM DEZ SEGUNDOS
+Abra o medidor, toque em "Nova leitura", digite o número e pronto. Você pode adicionar uma foto do medidor com a câmera, para ter sempre uma prova da leitura. Se um número parecer errado (menor que o anterior ou bem mais alto que o normal), o Letturo pede que você confira.
+
+SEU CONSUMO, CLARO À PRIMEIRA VISTA
+• Consumo médio por dia
+• Consumo do mês e estimativa anual
+• Gráfico de barras dos últimos 12 meses
+• Consumo dividido de forma justa entre os meses, mesmo que você leia o medidor em dias aleatórios
+• Medidor trocado ou zerado? O Letturo entende
+
+QUANTO VOCÊ GASTA
+Informe o preço por unidade (kWh, m³ ou litro) e a taxa fixa mensal da sua conta: o Letturo estima o custo deste mês e do ano todo. Para painéis solares, mostra a energia produzida e o dinheiro economizado.
+
+LEMBRETE DE AUTOLEITURA
+Muitas empresas pedem uma autoleitura em certos dias do mês. Escolha o dia e o Letturo avisa com uma notificação, mesmo com o app fechado.
+
+MAIS DE UMA CASA
+Casa de praia, apartamento dos pais, imóvel alugado: adicione quantas casas precisar, cada uma com seus medidores.
+
+SEUS DADOS, NO SEU CELULAR
+• Sem conta e sem cadastro
+• Funciona sem internet
+• Exporte todas as leituras para uma planilha (CSV)
+• Salve um backup e restaure em um celular novo
+
+16 IDIOMAS
+Inglês, italiano, espanhol, francês, alemão, português, russo, turco, polonês, holandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês.
+
+O Letturo é gratuito e mostra um pequeno banner de anúncio. É um app independente, sem ligação com nenhuma empresa de energia, gás ou água: os custos são estimativas baseadas na tarifa que você informa.
+
+RELEASE NOTES (max 500)
+Primeira versão do Letturo: leituras de energia, gás, água, painéis solares e combustível, foto do medidor, consumo por dia e por mês com gráfico, custos estimados com sua tarifa, lembrete de autoleitura, várias casas, exportação CSV e backup, 16 idiomas.

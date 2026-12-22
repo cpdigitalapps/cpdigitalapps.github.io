@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Meter Reading & Bills
+
+SHORT DESCRIPTION (max 80)
+Log electricity, gas and water meter readings, see your use and cost, offline
+
+FULL DESCRIPTION (max 4000)
+Letturo is a simple logbook for the meters at home: electricity, gas, water, solar panels and fuel. Write down the number you see on the meter, and Letturo shows you how much you use per day and per month and how much it costs. No account, no cloud: everything stays on your phone.
+
+A READING IN TEN SECONDS
+Open the meter, tap "New reading", type the number and you are done. You can add a photo of the meter with the camera, so you always have proof of the reading. If a number looks wrong (lower than the last one, or much higher than usual), Letturo asks you to check it.
+
+YOUR USE, CLEAR AT A GLANCE
+• Average use per day
+• Use this month and a yearly estimate
+• A bar chart of the last 12 months
+• Use split fairly between months, even if you read the meter on random days
+• Meter replaced or reset? Letturo understands it
+
+HOW MUCH YOU SPEND
+Enter your price per unit (kWh, m³ or litre) and the fixed monthly fee from your bill: Letturo estimates the cost of this month and of the whole year. For solar panels it shows the energy produced and the money saved.
+
+SELF-READING REMINDER
+Many suppliers ask for a self-reading on certain days of the month. Choose the day and Letturo reminds you with a notification, even when the app is closed.
+
+MORE THAN ONE HOME
+Holiday home, parents' flat, rented apartment: add as many homes as you need, each with its own meters.
+
+YOUR DATA, ON YOUR PHONE
+• No account and no sign-up
+• Works without internet
+• Export all readings to a spreadsheet (CSV)
+• Save a backup copy and restore it on a new phone
+
+16 LANGUAGES
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese.
+
+Letturo is free and shows a small ad banner. It is an independent app, not affiliated with any energy, gas or water supplier: costs are estimates based on the tariff you enter.
+
+RELEASE NOTES (max 500)
+First version of Letturo: readings for electricity, gas, water, solar panels and fuel, photo of the meter, use per day and per month with a chart, estimated costs with your tariff, self-reading reminder, more homes, CSV export and backup, 16 languages.

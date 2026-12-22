@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: letture contatori
+
+SHORT DESCRIPTION (max 80)
+Letture di luce, gas e acqua, consumi e costi stimati, tutto senza internet
+
+FULL DESCRIPTION (max 4000)
+Letturo è un quaderno semplice per i contatori di casa: luce, gas, acqua, fotovoltaico e carburante. Scrivi il numero che vedi sul contatore e Letturo ti mostra quanto consumi al giorno e al mese e quanto spendi. Niente account, niente cloud: tutto resta sul tuo telefono.
+
+UNA LETTURA IN DIECI SECONDI
+Apri il contatore, tocca "Nuova lettura", scrivi il numero e hai finito. Puoi aggiungere la foto del contatore con la fotocamera, così hai sempre la prova della lettura. Se un numero sembra sbagliato (più basso dell'ultimo o molto più alto del solito), Letturo ti chiede di controllarlo.
+
+I TUOI CONSUMI A COLPO D'OCCHIO
+• Consumo medio al giorno
+• Consumo di questo mese e stima annuale
+• Grafico a barre degli ultimi 12 mesi
+• Consumi divisi in modo giusto tra i mesi, anche se leggi il contatore in giorni diversi
+• Contatore sostituito o azzerato? Letturo lo capisce
+
+QUANTO SPENDI
+Inserisci il prezzo per unità (kWh, m³ o litro) e la quota fissa al mese della bolletta: Letturo stima il costo del mese e di tutto l'anno. Per il fotovoltaico mostra l'energia prodotta e il risparmio.
+
+PROMEMORIA DELL'AUTOLETTURA
+Molti fornitori chiedono l'autolettura in certi giorni del mese. Scegli il giorno e Letturo te lo ricorda con una notifica, anche con l'app chiusa.
+
+PIÙ CASE
+Casa al mare, casa dei genitori, appartamento in affitto: aggiungi tutte le case che vuoi, ognuna con i suoi contatori.
+
+I TUOI DATI, SUL TUO TELEFONO
+• Nessun account e nessuna registrazione
+• Funziona senza internet
+• Esporta tutte le letture in un foglio di calcolo (CSV)
+• Salva una copia di sicurezza e ripristinala su un telefono nuovo
+
+16 LINGUE
+Inglese, italiano, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese.
+
+Letturo è gratis e mostra un piccolo banner pubblicitario. È un'app indipendente, non collegata a nessun fornitore di luce, gas o acqua: i costi sono stime basate sulla tariffa che inserisci.
+
+RELEASE NOTES (max 500)
+Prima versione di Letturo: letture di luce, gas, acqua, fotovoltaico e carburante, foto del contatore, consumi al giorno e al mese con grafico, costi stimati con la tua tariffa, promemoria dell'autolettura, più case, esportazione CSV e copia di sicurezza, 16 lingue.

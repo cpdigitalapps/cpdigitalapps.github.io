@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Sayaç Okuma & Fatura
+
+SHORT DESCRIPTION (max 80)
+Elektrik, gaz ve su sayaç okumalarını kaydet, tüketim ve maliyet, çevrimdışı
+
+FULL DESCRIPTION (max 4000)
+Letturo, evdeki sayaçlar için basit bir kayıt defteridir: elektrik, doğalgaz, su, güneş paneli ve yakıt. Sayaçta gördüğünüz sayıyı yazın, Letturo günlük ve aylık ne kadar tükettiğinizi ve bunun maliyetini göstersin. Hesap yok, bulut yok: her şey telefonunuzda kalır.
+
+ON SANİYEDE BİR OKUMA
+Sayaca bakın, "Yeni okuma"ya dokunun, sayıyı yazın, bitti. Kamerayla sayacın fotoğrafını ekleyebilir, böylece okumanın kanıtını her zaman saklayabilirsiniz. Bir sayı yanlış görünürse (öncekinden düşük veya olağandan çok yüksek), Letturo kontrol etmenizi ister.
+
+TÜKETİMİNİZ BİR BAKIŞTA NET
+• Günlük ortalama tüketim
+• Bu ayın tüketimi ve yıllık tahmin
+• Son 12 ayın çubuk grafiği
+• Sayacı rastgele günlerde okusanız bile tüketim aylara adil biçimde dağıtılır
+• Sayaç değişti mi veya sıfırlandı mı? Letturo anlar
+
+NE KADAR HARCIYORSUNUZ
+Faturanızdaki birim fiyatı (kWh, m³ veya litre) ve aylık sabit bedeli girin: Letturo bu ayın ve tüm yılın tahmini maliyetini hesaplar. Güneş panellerinde üretilen enerjiyi ve tasarruf edilen parayı gösterir.
+
+KENDİ OKUMA HATIRLATICISI
+Birçok şirket ayın belirli günlerinde sayaç beyanı ister. Günü seçin, uygulama kapalıyken bile Letturo bildirimle hatırlatsın.
+
+BİRDEN FAZLA EV
+Yazlık, ailenizin dairesi, kiralık ev: ihtiyacınız kadar ev ekleyin, her birinin kendi sayaçları olsun.
+
+VERİLERİNİZ TELEFONUNUZDA
+• Hesap ve kayıt yok
+• İnternetsiz çalışır
+• Tüm okumaları e-tabloya (CSV) aktarın
+• Yedek alın ve yeni telefonda geri yükleyin
+
+16 DİL
+İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Türkçe, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince.
+
+Letturo ücretsizdir ve küçük bir reklam bannerı gösterir. Bağımsız bir uygulamadır, hiçbir elektrik, gaz veya su şirketiyle bağlantısı yoktur: maliyetler, girdiğiniz tarifeye dayalı tahminlerdir.
+
+RELEASE NOTES (max 500)
+Letturo'nun ilk sürümü: elektrik, gaz, su, güneş paneli ve yakıt okumaları, sayaç fotoğrafı, grafikli günlük ve aylık tüketim, tarifenizle tahmini maliyet, sayaç beyanı hatırlatıcısı, birden fazla ev, CSV dışa aktarma ve yedekleme, 16 dil.

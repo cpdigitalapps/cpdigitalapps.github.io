@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Odczyty liczników
+
+SHORT DESCRIPTION (max 80)
+Zapisuj odczyty prądu, gazu i wody, sprawdzaj zużycie i koszt, bez internetu
+
+FULL DESCRIPTION (max 4000)
+Letturo to prosty dziennik liczników w domu: prąd, gaz, woda, panele słoneczne i paliwo. Wpisz liczbę widoczną na liczniku, a Letturo pokaże, ile zużywasz dziennie i miesięcznie oraz ile to kosztuje. Bez konta i bez chmury: wszystko zostaje na Twoim telefonie.
+
+ODCZYT W DZIESIĘĆ SEKUND
+Podejdź do licznika, dotknij „Nowy odczyt", wpisz liczbę i gotowe. Możesz dodać zdjęcie licznika aparatem, aby zawsze mieć dowód odczytu. Jeśli liczba wygląda podejrzanie (niższa niż poprzednia lub dużo wyższa niż zwykle), Letturo poprosi o sprawdzenie.
+
+TWOJE ZUŻYCIE, JASNO I CZYTELNIE
+• Średnie zużycie dzienne
+• Zużycie w tym miesiącu i prognoza roczna
+• Wykres słupkowy z ostatnich 12 miesięcy
+• Zużycie uczciwie podzielone na miesiące, nawet jeśli odczytujesz licznik w przypadkowe dni
+• Wymiana lub wyzerowanie licznika? Letturo to rozumie
+
+ILE WYDAJESZ
+Wpisz cenę za jednostkę (kWh, m³ lub litr) i miesięczną opłatę stałą z rachunku: Letturo oszacuje koszt tego miesiąca i całego roku. Dla paneli słonecznych pokazuje wyprodukowaną energię i zaoszczędzone pieniądze.
+
+PRZYPOMNIENIE O PODANIU ODCZYTU
+Wielu dostawców prosi o podanie odczytu w określone dni miesiąca. Wybierz dzień, a Letturo przypomni powiadomieniem, nawet gdy aplikacja jest zamknięta.
+
+WIĘCEJ NIŻ JEDEN DOM
+Domek letniskowy, mieszkanie rodziców, wynajmowane mieszkanie: dodaj tyle domów, ile potrzebujesz, każdy z własnymi licznikami.
+
+TWOJE DANE NA TWOIM TELEFONIE
+• Bez konta i rejestracji
+• Działa bez internetu
+• Eksport wszystkich odczytów do arkusza (CSV)
+• Kopia zapasowa i przywracanie na nowym telefonie
+
+16 JĘZYKÓW
+Angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, polski, niderlandzki, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński.
+
+Letturo jest bezpłatne i wyświetla mały baner reklamowy. To niezależna aplikacja, niepowiązana z żadnym dostawcą prądu, gazu ani wody: koszty to szacunki oparte na wpisanej przez Ciebie taryfie.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Letturo: odczyty prądu, gazu, wody, paneli słonecznych i paliwa, zdjęcie licznika, zużycie dzienne i miesięczne z wykresem, szacowane koszty według Twojej taryfy, przypomnienie o odczycie, wiele domów, eksport CSV i kopia zapasowa, 16 języków.

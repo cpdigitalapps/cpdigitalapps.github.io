@@ -1,0 +1,41 @@
+TITLE (max 30)
+Letturo: Catat Meter & Tagihan
+
+SHORT DESCRIPTION (max 80)
+Catat meter listrik, gas dan air, lihat pemakaian dan biaya, tanpa internet
+
+FULL DESCRIPTION (max 4000)
+Letturo adalah buku catatan sederhana untuk meter di rumah: listrik, gas, air, panel surya, dan bahan bakar. Tulis angka yang Anda lihat di meter, lalu Letturo menunjukkan berapa pemakaian Anda per hari dan per bulan serta berapa biayanya. Tanpa akun, tanpa cloud: semuanya tersimpan di ponsel Anda.
+
+CATAT METER DALAM SEPULUH DETIK
+Buka meter, ketuk "Catatan baru", ketik angkanya, selesai. Anda bisa menambahkan foto meter dengan kamera, sehingga selalu ada bukti catatan. Jika angka tampak janggal (lebih rendah dari sebelumnya, atau jauh lebih tinggi dari biasanya), Letturo meminta Anda memeriksanya.
+
+PEMAKAIAN ANDA, JELAS SEKILAS
+• Rata-rata pemakaian per hari
+• Pemakaian bulan ini dan perkiraan setahun
+• Grafik batang 12 bulan terakhir
+• Pemakaian dibagi adil antar bulan, meski Anda mencatat meter pada hari yang acak
+• Meter diganti atau di-reset? Letturo mengerti
+
+BERAPA YANG ANDA KELUARKAN
+Masukkan harga per satuan (kWh, m³ atau liter) dan biaya tetap bulanan dari tagihan Anda: Letturo memperkirakan biaya bulan ini dan setahun penuh. Untuk panel surya, aplikasi menampilkan energi yang dihasilkan dan uang yang dihemat.
+
+PENGINGAT CATAT METER
+Banyak penyedia meminta catatan meter pada tanggal tertentu setiap bulan. Pilih harinya dan Letturo mengingatkan Anda lewat notifikasi, bahkan saat aplikasi ditutup.
+
+LEBIH DARI SATU RUMAH
+Rumah liburan, rumah orang tua, rumah kontrakan: tambahkan rumah sebanyak yang Anda perlukan, masing-masing dengan meternya sendiri.
+
+DATA ANDA, DI PONSEL ANDA
+• Tanpa akun dan tanpa pendaftaran
+• Berfungsi tanpa internet
+• Ekspor semua catatan ke spreadsheet (CSV)
+• Simpan cadangan dan pulihkan di ponsel baru
+
+16 BAHASA
+Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Indonesia, Vietnam, Jepang, Korea, dan Tiongkok.
+
+Letturo gratis dan menampilkan banner iklan kecil. Ini adalah aplikasi independen, tidak berafiliasi dengan penyedia listrik, gas, atau air mana pun: biaya merupakan perkiraan berdasarkan tarif yang Anda masukkan.
+
+RELEASE NOTES (max 500)
+Versi pertama Letturo: catatan meter listrik, gas, air, panel surya, dan bahan bakar, foto meter, pemakaian per hari dan per bulan dengan grafik, perkiraan biaya sesuai tarif Anda, pengingat catat meter, beberapa rumah, ekspor CSV dan cadangan, 16 bahasa.
