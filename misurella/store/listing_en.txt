@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Unit Converter
+
+SHORT DESCRIPTION (max 80)
+Convert units and calculate tax, discounts, percent, dates and BMI, offline
+
+FULL DESCRIPTION (max 4000)
+Misurella is the everyday unit converter and practical calculator: simple, fast and it works without internet.
+
+9 CONVERTERS
+• Length: millimeters, centimeters, meters, kilometers, inches, feet, yards, miles
+• Weight: grams, kilograms, ounces, pounds and more
+• Volume: liters, milliliters, gallons, fluid ounces
+• Temperature: Celsius, Fahrenheit, Kelvin
+• Cooking: cups, tablespoons, teaspoons, milliliters
+• Shoe sizes: EU, UK, US men and women
+• Speed, area and data (KB, MB, GB, TB)
+• See the value in every unit at once
+
+7 PRACTICAL CALCULATORS
+• Percentage: what is 20% of a number, percent change
+• Discount: final price, even with a double discount
+• Sales tax / VAT: add or remove tax at any rate
+• Tip and bill split between friends
+• Days between two dates
+• Exact age in years, months and days
+• BMI with its reference range
+
+HANDY
+• Star your favorites to open them in one tap
+• Remembers your last values and units
+• Swap button for the units
+• In 16 languages, with numbers written the way your country writes them
+
+WHY MISURELLA
+• Free, works offline, no account
+• Just a small banner, never full-screen ads while you calculate
+• No personal data collected: everything stays on your phone
+
+BMI is only a guide and is not medical advice. Misurella does not convert currencies.
+
+RELEASE NOTES (max 500)
+First version of Misurella: 9 unit converters and 7 practical calculators (percentage, discount, tax, tip, dates, age, BMI), favorites, 16 languages, fully offline.

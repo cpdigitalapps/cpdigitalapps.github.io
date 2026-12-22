@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Convertisseur
+
+SHORT DESCRIPTION (max 80)
+Convertissez des unités, calculez TVA, remises, pourcentages, dates, IMC
+
+FULL DESCRIPTION (max 4000)
+Misurella est le convertisseur d'unités et la calculatrice pratique de tous les jours : simple, rapide et sans internet.
+
+9 CONVERTISSEURS
+• Longueur : millimètres, centimètres, mètres, kilomètres, pouces, pieds, yards, miles
+• Poids : grammes, kilos, onces, livres et plus
+• Volume : litres, millilitres, gallons, onces liquides
+• Température : Celsius, Fahrenheit, Kelvin
+• Cuisine : tasses, cuillères à soupe, cuillères à café, millilitres
+• Pointures : UE, Royaume-Uni, États-Unis homme et femme
+• Vitesse, surface et données (Ko, Mo, Go, To)
+• Voyez la valeur dans toutes les unités en même temps
+
+7 CALCULATRICES PRATIQUES
+• Pourcentage : combien font 20 % d'un nombre, variation en pourcentage
+• Remise : prix final, même avec une double remise
+• TVA : ajoutez ou retirez la taxe avec le taux de votre choix
+• Pourboire et addition partagée entre amis
+• Jours entre deux dates
+• Âge exact en années, mois et jours
+• IMC avec sa plage de référence
+
+PRATIQUE
+• Mettez vos favoris en étoile pour les ouvrir d'un geste
+• Se souvient de vos dernières valeurs et unités
+• Bouton pour inverser les unités
+• En 16 langues, avec les nombres écrits comme dans votre pays
+
+POURQUOI MISURELLA
+• Gratuit, fonctionne sans internet, sans compte
+• Juste une petite bannière, jamais de publicité plein écran pendant vos calculs
+• Aucune donnée personnelle collectée : tout reste sur votre téléphone
+
+L'IMC est donné à titre indicatif et ne constitue pas un avis médical. Misurella ne convertit pas les devises.
+
+RELEASE NOTES (max 500)
+Première version de Misurella : 9 convertisseurs d'unités et 7 calculatrices pratiques (pourcentage, remise, TVA, pourboire, dates, âge, IMC), favoris, 16 langues, entièrement hors ligne.

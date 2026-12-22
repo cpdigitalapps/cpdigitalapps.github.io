@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Konwerter jednostek
+
+SHORT DESCRIPTION (max 80)
+Przeliczaj jednostki, licz VAT, rabaty, procenty, daty i BMI, także offline
+
+FULL DESCRIPTION (max 4000)
+Misurella to konwerter jednostek i praktyczny kalkulator na co dzień: prosty, szybki i działa bez internetu.
+
+9 KONWERTERÓW
+• Długość: milimetry, centymetry, metry, kilometry, cale, stopy, jardy, mile
+• Waga: gramy, kilogramy, uncje, funty i inne
+• Objętość: litry, mililitry, galony, uncje płynu
+• Temperatura: Celsjusz, Fahrenheit, Kelvin
+• Kuchnia: szklanki, łyżki, łyżeczki, mililitry
+• Rozmiary butów: UE, Wielka Brytania, USA damskie i męskie
+• Prędkość, powierzchnia i dane (KB, MB, GB, TB)
+• Wartość od razu we wszystkich jednostkach
+
+7 PRAKTYCZNYCH KALKULATORÓW
+• Procent: ile to 20% liczby, zmiana procentowa
+• Rabat: cena końcowa, także przy podwójnym rabacie
+• VAT: dodaj lub odejmij podatek przy dowolnej stawce
+• Napiwek i podział rachunku między znajomych
+• Liczba dni między dwiema datami
+• Dokładny wiek w latach, miesiącach i dniach
+• BMI z przedziałem referencyjnym
+
+WYGODNIE
+• Oznaczaj ulubione gwiazdką i otwieraj jednym dotknięciem
+• Pamięta ostatnie wartości i jednostki
+• Przycisk zamiany jednostek
+• W 16 językach, z liczbami zapisanymi tak jak w Twoim kraju
+
+DLACZEGO MISURELLA
+• Za darmo, działa bez internetu, bez konta
+• Tylko mały baner, nigdy reklam na pełnym ekranie podczas liczenia
+• Brak zbierania danych osobowych: wszystko zostaje w telefonie
+
+BMI ma charakter orientacyjny i nie jest poradą medyczną. Misurella nie przelicza walut.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Misurella: 9 konwerterów jednostek i 7 praktycznych kalkulatorów (procent, rabat, VAT, napiwek, daty, wiek, BMI), ulubione, 16 języków, w pełni offline.

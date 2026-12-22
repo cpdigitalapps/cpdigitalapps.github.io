@@ -1,0 +1,48 @@
+<en-US>
+First version of Misurella: 9 unit converters and 7 practical calculators (percentage, discount, tax, tip, dates, age, BMI), favorites, 16 languages, fully offline.
+</en-US>
+<it-IT>
+Prima versione di Misurella: 9 convertitori di unità e 7 calcolatrici pratiche (percentuale, sconto, IVA, mancia, date, età, BMI), preferiti, 16 lingue, tutto offline.
+</it-IT>
+<es-ES>
+Primera versión de Misurella: 9 conversores de unidades y 7 calculadoras prácticas (porcentaje, descuento, IVA, propina, fechas, edad, IMC), favoritos, 16 idiomas, todo sin conexión.
+</es-ES>
+<fr-FR>
+Première version de Misurella : 9 convertisseurs d'unités et 7 calculatrices pratiques (pourcentage, remise, TVA, pourboire, dates, âge, IMC), favoris, 16 langues, entièrement hors ligne.
+</fr-FR>
+<de-DE>
+Erste Version von Misurella: 9 Einheitenumrechner und 7 praktische Rechner (Prozent, Rabatt, MwSt., Trinkgeld, Datum, Alter, BMI), Favoriten, 16 Sprachen, komplett offline.
+</de-DE>
+<pt-BR>
+Primeira versão do Misurella: 9 conversores de unidades e 7 calculadoras práticas (porcentagem, desconto, imposto, gorjeta, datas, idade, IMC), favoritos, 16 idiomas, totalmente offline.
+</pt-BR>
+<ru-RU>
+Первая версия Misurella: 9 конвертеров единиц и 7 практических калькуляторов (проценты, скидка, НДС, чаевые, даты, возраст, ИМТ), избранное, 16 языков, полностью без интернета.
+</ru-RU>
+<tr-TR>
+Misurella'nın ilk sürümü: 9 birim çevirici ve 7 pratik hesap makinesi (yüzde, indirim, KDV, bahşiş, tarih, yaş, VKİ), favoriler, 16 dil, tamamen çevrimdışı.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Misurella: 9 konwerterów jednostek i 7 praktycznych kalkulatorów (procent, rabat, VAT, napiwek, daty, wiek, BMI), ulubione, 16 języków, w pełni offline.
+</pl-PL>
+<nl-NL>
+Eerste versie van Misurella: 9 eenhedenomrekenaars en 7 handige rekenmachines (procent, korting, btw, fooi, datums, leeftijd, BMI), favorieten, 16 talen, volledig offline.
+</nl-NL>
+<uk>
+Перша версія Misurella: 9 конвертерів одиниць і 7 зручних калькуляторів (відсотки, знижка, ПДВ, чайові, дати, вік, ІМТ), улюблене, 16 мов, повністю офлайн.
+</uk>
+<id>
+Versi pertama Misurella: 9 konverter satuan dan 7 kalkulator praktis (persen, diskon, PPN, tip, tanggal, usia, BMI), favorit, 16 bahasa, sepenuhnya offline.
+</id>
+<vi>
+Phiên bản đầu tiên của Misurella: 9 bộ đổi đơn vị và 7 máy tính tiện ích (phần trăm, giảm giá, thuế VAT, tiền boa, ngày, tuổi, BMI), mục yêu thích, 16 ngôn ngữ, hoạt động hoàn toàn ngoại tuyến.
+</vi>
+<ja-JP>
+Misurellaの最初のバージョン：9種類の単位変換と7つの便利な計算機（パーセント、割引、消費税、チップ、日付、年齢、BMI）、お気に入り、16言語、完全オフライン対応。
+</ja-JP>
+<ko-KR>
+Misurella 첫 번째 버전: 단위 변환기 9종과 실용 계산기 7종(퍼센트, 할인, 부가세, 팁, 날짜, 나이, BMI), 즐겨찾기, 16개 언어, 완전 오프라인 지원.
+</ko-KR>
+<zh-CN>
+Misurella 首个版本：9 种单位换算器和 7 种实用计算器（百分比、折扣、增值税、小费、日期、年龄、BMI），收藏夹，16 种语言，完全离线。
+</zh-CN>

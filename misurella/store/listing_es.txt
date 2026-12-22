@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Conversor Unidades
+
+SHORT DESCRIPTION (max 80)
+Convierte unidades y calcula IVA, descuentos, porcentajes, fechas e IMC offline
+
+FULL DESCRIPTION (max 4000)
+Misurella es el conversor de unidades y la calculadora práctica de todos los días: sencilla, rápida y sin internet.
+
+9 CONVERSORES
+• Longitud: milímetros, centímetros, metros, kilómetros, pulgadas, pies, yardas, millas
+• Peso: gramos, kilos, onzas, libras y más
+• Volumen: litros, mililitros, galones, onzas líquidas
+• Temperatura: Celsius, Fahrenheit, Kelvin
+• Cocina: tazas, cucharadas, cucharaditas, mililitros
+• Tallas de calzado: UE, Reino Unido, EE. UU. hombre y mujer
+• Velocidad, superficie y datos (KB, MB, GB, TB)
+• Ve el valor en todas las unidades a la vez
+
+7 CALCULADORAS PRÁCTICAS
+• Porcentaje: cuánto es el 20% de un número, variación porcentual
+• Descuento: precio final, incluso con doble descuento
+• IVA: suma o quita el impuesto con la tasa que quieras
+• Propina y cuenta dividida entre amigos
+• Días entre dos fechas
+• Edad exacta en años, meses y días
+• IMC con su rango de referencia
+
+PRÁCTICA
+• Marca favoritos con una estrella para abrirlos con un toque
+• Recuerda tus últimos valores y unidades
+• Botón para intercambiar las unidades
+• En 16 idiomas, con los números escritos como en tu país
+
+POR QUÉ MISURELLA
+• Gratis, funciona sin internet, sin cuenta
+• Solo un banner pequeño, nunca anuncios a pantalla completa mientras calculas
+• No recoge datos personales: todo se queda en tu teléfono
+
+El IMC es solo orientativo y no es un consejo médico. Misurella no convierte divisas.
+
+RELEASE NOTES (max 500)
+Primera versión de Misurella: 9 conversores de unidades y 7 calculadoras prácticas (porcentaje, descuento, IVA, propina, fechas, edad, IMC), favoritos, 16 idiomas, todo sin conexión.

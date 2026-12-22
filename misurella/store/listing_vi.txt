@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Đổi đơn vị
+
+SHORT DESCRIPTION (max 80)
+Đổi đơn vị và tính thuế VAT, giảm giá, phần trăm, ngày, BMI, không cần mạng
+
+FULL DESCRIPTION (max 4000)
+Misurella là ứng dụng đổi đơn vị và máy tính tiện ích dùng hằng ngày: đơn giản, nhanh và hoạt động không cần internet.
+
+9 BỘ ĐỔI ĐƠN VỊ
+• Chiều dài: milimét, centimét, mét, kilômét, inch, feet, yard, dặm
+• Khối lượng: gam, kilôgam, ounce, pound và nhiều hơn nữa
+• Thể tích: lít, mililít, gallon, ounce chất lỏng
+• Nhiệt độ: Celsius, Fahrenheit, Kelvin
+• Nấu ăn: cốc, muỗng canh, muỗng cà phê, mililít
+• Cỡ giày: EU, UK, US nam và nữ
+• Tốc độ, diện tích và dữ liệu (KB, MB, GB, TB)
+• Xem ngay giá trị ở mọi đơn vị cùng lúc
+
+7 MÁY TÍNH TIỆN ÍCH
+• Phần trăm: 20% của một số là bao nhiêu, thay đổi theo phần trăm
+• Giảm giá: giá cuối cùng, kể cả khi giảm giá hai lần
+• Thuế VAT: cộng thêm hoặc tách thuế VAT với bất kỳ mức thuế nào
+• Tiền boa và chia hóa đơn với bạn bè
+• Số ngày giữa hai ngày
+• Tuổi chính xác theo năm, tháng và ngày
+• BMI kèm khoảng tham chiếu
+
+TIỆN LỢI
+• Gắn sao mục yêu thích để mở chỉ với một chạm
+• Nhớ các giá trị và đơn vị gần nhất của bạn
+• Nút hoán đổi đơn vị
+• Có 16 ngôn ngữ, số được viết theo cách của quốc gia bạn
+
+VÌ SAO CHỌN MISURELLA
+• Miễn phí, dùng được khi không có mạng, không cần tài khoản
+• Chỉ có một biểu ngữ nhỏ, không bao giờ có quảng cáo toàn màn hình khi bạn tính toán
+• Không thu thập dữ liệu cá nhân: mọi thứ nằm trên điện thoại của bạn
+
+BMI chỉ mang tính tham khảo và không phải lời khuyên y tế. Misurella không đổi tiền tệ.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Misurella: 9 bộ đổi đơn vị và 7 máy tính tiện ích (phần trăm, giảm giá, thuế VAT, tiền boa, ngày, tuổi, BMI), mục yêu thích, 16 ngôn ngữ, hoạt động hoàn toàn ngoại tuyến.

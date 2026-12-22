@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Einheitenrechner
+
+SHORT DESCRIPTION (max 80)
+Einheiten umrechnen, MwSt., Rabatt, Prozent, Datum und BMI berechnen, offline
+
+FULL DESCRIPTION (max 4000)
+Misurella ist der Einheitenrechner und praktische Taschenrechner für jeden Tag: einfach, schnell und ohne Internet.
+
+9 UMRECHNER
+• Länge: Millimeter, Zentimeter, Meter, Kilometer, Zoll, Fuß, Yards, Meilen
+• Gewicht: Gramm, Kilogramm, Unzen, Pfund und mehr
+• Volumen: Liter, Milliliter, Gallonen, Flüssigunzen
+• Temperatur: Celsius, Fahrenheit, Kelvin
+• Küche: Tassen, Esslöffel, Teelöffel, Milliliter
+• Schuhgrößen: EU, UK, US Herren und Damen
+• Geschwindigkeit, Fläche und Daten (KB, MB, GB, TB)
+• Der Wert in allen Einheiten auf einen Blick
+
+7 PRAKTISCHE RECHNER
+• Prozent: wie viel sind 20 % einer Zahl, prozentuale Änderung
+• Rabatt: Endpreis, auch mit doppeltem Rabatt
+• MwSt.: Steuer hinzufügen oder herausrechnen, mit jedem Satz
+• Trinkgeld und Rechnung unter Freunden teilen
+• Tage zwischen zwei Daten
+• Genaues Alter in Jahren, Monaten und Tagen
+• BMI mit Referenzbereich
+
+PRAKTISCH
+• Favoriten mit dem Stern markieren und mit einem Tipp öffnen
+• Merkt sich die letzten Werte und Einheiten
+• Tausch-Taste für die Einheiten
+• In 16 Sprachen, mit Zahlen so geschrieben wie in Ihrem Land
+
+WARUM MISURELLA
+• Kostenlos, funktioniert offline, kein Konto
+• Nur ein kleines Banner, nie Vollbildwerbung beim Rechnen
+• Keine personenbezogenen Daten: alles bleibt auf Ihrem Handy
+
+Der BMI dient nur zur Orientierung und ist keine medizinische Beratung. Misurella rechnet keine Währungen um.
+
+RELEASE NOTES (max 500)
+Erste Version von Misurella: 9 Einheitenumrechner und 7 praktische Rechner (Prozent, Rabatt, MwSt., Trinkgeld, Datum, Alter, BMI), Favoriten, 16 Sprachen, komplett offline.

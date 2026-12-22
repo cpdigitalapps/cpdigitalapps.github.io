@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Convertitore Unità
+
+SHORT DESCRIPTION (max 80)
+Converti unità e calcola IVA, sconti, percentuali, date e BMI, anche offline
+
+FULL DESCRIPTION (max 4000)
+Misurella è il convertitore di unità e la calcolatrice pratica di tutti i giorni: semplice, veloce e senza internet.
+
+9 CONVERTITORI
+• Lunghezza: millimetri, centimetri, metri, chilometri, pollici, piedi, iarde, miglia
+• Peso: grammi, chili, once, libbre e altro
+• Volume: litri, millilitri, galloni, once liquide
+• Temperatura: Celsius, Fahrenheit, Kelvin
+• Cucina: tazze, cucchiai, cucchiaini, millilitri
+• Taglie delle scarpe: UE, Regno Unito, USA uomo e donna
+• Velocità, superficie e dati (KB, MB, GB, TB)
+• Vedi subito il valore in tutte le unità insieme
+
+7 CALCOLATRICI PRATICHE
+• Percentuale: quanto è il 20% di un numero, variazione in percentuale
+• Sconto: prezzo finale, anche con doppio sconto
+• IVA: aggiungi o scorpora l'IVA con l'aliquota che vuoi
+• Mancia e conto diviso tra amici
+• Giorni tra due date
+• Età esatta in anni, mesi e giorni
+• BMI con la fascia di riferimento
+
+COMODA
+• Stella sui preferiti per aprirli in un tocco
+• Ricorda gli ultimi valori e le unità scelte
+• Pulsante per scambiare le unità
+• In 16 lingue, con i numeri scritti come nel tuo paese
+
+PERCHÉ MISURELLA
+• Gratis, funziona senza internet, nessun account
+• Solo un piccolo banner, mai pubblicità a schermo intero mentre calcoli
+• Nessun dato personale raccolto: tutto resta sul tuo telefono
+
+Il BMI è solo indicativo e non è un consiglio medico. Misurella non converte le valute.
+
+RELEASE NOTES (max 500)
+Prima versione di Misurella: 9 convertitori di unità e 7 calcolatrici pratiche (percentuale, sconto, IVA, mancia, date, età, BMI), preferiti, 16 lingue, tutto offline.

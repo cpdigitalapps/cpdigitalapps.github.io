@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Birim Çevirici
+
+SHORT DESCRIPTION (max 80)
+Birimleri çevirin; KDV, indirim, yüzde, tarih ve VKİ hesaplayın, çevrimdışı
+
+FULL DESCRIPTION (max 4000)
+Misurella, her günün birim çeviricisi ve pratik hesap makinesidir: basit, hızlı ve internetsiz çalışır.
+
+9 ÇEVİRİCİ
+• Uzunluk: milimetre, santimetre, metre, kilometre, inç, fit, yarda, mil
+• Ağırlık: gram, kilogram, ons, pound ve daha fazlası
+• Hacim: litre, mililitre, galon, sıvı ons
+• Sıcaklık: Celsius, Fahrenheit, Kelvin
+• Mutfak: su bardağı, yemek kaşığı, çay kaşığı, mililitre
+• Ayakkabı numaraları: AB, Birleşik Krallık, ABD erkek ve kadın
+• Hız, alan ve veri (KB, MB, GB, TB)
+• Değeri tüm birimlerde aynı anda görün
+
+7 PRATİK HESAP MAKİNESİ
+• Yüzde: bir sayının %20'si kaç eder, yüzde değişim
+• İndirim: son fiyat, çift indirimle bile
+• KDV: istediğiniz oranla vergiyi ekleyin veya çıkarın
+• Bahşiş ve arkadaşlar arasında hesap bölüşme
+• İki tarih arasındaki gün sayısı
+• Yıl, ay ve gün olarak tam yaş
+• Referans aralığıyla VKİ
+
+KULLANIŞLI
+• Favorilerinizi yıldızlayın, tek dokunuşla açın
+• Son değerleri ve birimleri hatırlar
+• Birimleri değiştirme düğmesi
+• 16 dilde, sayılar ülkenizdeki yazımla
+
+NEDEN MISURELLA
+• Ücretsiz, internetsiz çalışır, hesap gerekmez
+• Sadece küçük bir banner, hesap yaparken asla tam ekran reklam yok
+• Kişisel veri toplanmaz: her şey telefonunuzda kalır
+
+VKİ yalnızca bir göstergedir ve tıbbi tavsiye değildir. Misurella para birimi çevirmez.
+
+RELEASE NOTES (max 500)
+Misurella'nın ilk sürümü: 9 birim çevirici ve 7 pratik hesap makinesi (yüzde, indirim, KDV, bahşiş, tarih, yaş, VKİ), favoriler, 16 dil, tamamen çevrimdışı.

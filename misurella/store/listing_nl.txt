@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Eenhedenomrekenaar
+
+SHORT DESCRIPTION (max 80)
+Reken eenheden om en bereken btw, korting, procent, datums en BMI, offline
+
+FULL DESCRIPTION (max 4000)
+Misurella is de eenhedenomrekenaar en handige rekenmachine voor elke dag: eenvoudig, snel en zonder internet.
+
+9 OMREKENAARS
+• Lengte: millimeters, centimeters, meters, kilometers, inches, voet, yards, mijlen
+• Gewicht: gram, kilogram, ounces, ponden en meer
+• Volume: liters, milliliters, gallons, vloeibare ounces
+• Temperatuur: Celsius, Fahrenheit, Kelvin
+• Koken: kopjes, eetlepels, theelepels, milliliters
+• Schoenmaten: EU, UK, US heren en dames
+• Snelheid, oppervlakte en data (KB, MB, GB, TB)
+• Zie de waarde meteen in alle eenheden tegelijk
+
+7 HANDIGE REKENMACHINES
+• Procenten: hoeveel is 20% van een getal, procentuele verandering
+• Korting: eindprijs, ook bij dubbele korting
+• Btw: btw erbij of eraf rekenen tegen elk tarief
+• Fooi en rekening delen met vrienden
+• Aantal dagen tussen twee datums
+• Exacte leeftijd in jaren, maanden en dagen
+• BMI met het bijbehorende bereik
+
+HANDIG
+• Geef favorieten een ster en open ze met één tik
+• Onthoudt je laatste waarden en eenheden
+• Wisselknop voor de eenheden
+• In 16 talen, met getallen geschreven zoals in jouw land
+
+WAAROM MISURELLA
+• Gratis, werkt offline, geen account nodig
+• Alleen een kleine banner, nooit schermvullende advertenties tijdens het rekenen
+• Geen persoonlijke gegevens verzameld: alles blijft op je telefoon
+
+BMI is slechts een richtlijn en geen medisch advies. Misurella rekent geen valuta om.
+
+RELEASE NOTES (max 500)
+Eerste versie van Misurella: 9 eenhedenomrekenaars en 7 handige rekenmachines (procent, korting, btw, fooi, datums, leeftijd, BMI), favorieten, 16 talen, volledig offline.

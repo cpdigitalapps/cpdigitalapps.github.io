@@ -1,0 +1,43 @@
+TITLE (max 30)
+Misurella: Konverter Satuan
+
+SHORT DESCRIPTION (max 80)
+Konversi satuan dan hitung PPN, diskon, persen, tanggal dan BMI, tanpa internet
+
+FULL DESCRIPTION (max 4000)
+Misurella adalah konverter satuan dan kalkulator praktis untuk sehari-hari: sederhana, cepat, dan bisa dipakai tanpa internet.
+
+9 KONVERTER
+• Panjang: milimeter, sentimeter, meter, kilometer, inci, kaki, yard, mil
+• Berat: gram, kilogram, ons, pon, dan lainnya
+• Volume: liter, mililiter, galon, ons cair
+• Suhu: Celsius, Fahrenheit, Kelvin
+• Memasak: cangkir, sendok makan, sendok teh, mililiter
+• Ukuran sepatu: EU, UK, US pria dan wanita
+• Kecepatan, luas, dan data (KB, MB, GB, TB)
+• Lihat nilainya di semua satuan sekaligus
+
+7 KALKULATOR PRAKTIS
+• Persen: berapa 20% dari sebuah angka, perubahan persentase
+• Diskon: harga akhir, bahkan dengan diskon ganda
+• PPN: tambahkan atau pisahkan PPN dengan tarif apa pun
+• Tip dan patungan tagihan bersama teman
+• Jumlah hari di antara dua tanggal
+• Usia tepat dalam tahun, bulan, dan hari
+• BMI beserta rentang acuannya
+
+PRAKTIS
+• Beri bintang pada favorit untuk membukanya dengan satu ketukan
+• Mengingat nilai dan satuan terakhir Anda
+• Tombol tukar satuan
+• Tersedia dalam 16 bahasa, dengan angka ditulis sesuai kebiasaan negara Anda
+
+KENAPA MISURELLA
+• Gratis, bisa offline, tanpa akun
+• Hanya banner kecil, tidak ada iklan layar penuh saat Anda menghitung
+• Tidak mengumpulkan data pribadi: semuanya tetap di ponsel Anda
+
+BMI hanyalah panduan dan bukan saran medis. Misurella tidak mengonversi mata uang.
+
+RELEASE NOTES (max 500)
+Versi pertama Misurella: 9 konverter satuan dan 7 kalkulator praktis (persen, diskon, PPN, tip, tanggal, usia, BMI), favorit, 16 bahasa, sepenuhnya offline.
