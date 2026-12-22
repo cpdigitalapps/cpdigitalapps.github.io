@@ -1,0 +1,48 @@
+<en-US>
+First release: 25 story missions, 19 open zones, your own base, 10 companions, non-lethal weapons, vehicles and squad play with friends.
+</en-US>
+<it-IT>
+Prima versione: 25 missioni di storia, 19 zone aperte, la tua base, 10 compagni, armi non letali, veicoli e gioco in squadra con gli amici.
+</it-IT>
+<es-ES>
+Primera versión: 25 misiones de historia, 19 zonas abiertas, tu propia base, 10 compañeros, armas no letales, vehículos y juego en equipo con amigos.
+</es-ES>
+<fr-FR>
+Première version : 25 missions d'histoire, 19 zones ouvertes, votre propre base, 10 compagnons, armes non létales, véhicules et jeu en équipe avec des amis.
+</fr-FR>
+<de-DE>
+Erste Version: 25 Story-Missionen, 19 offene Zonen, eigene Basis, 10 Gefährten, nicht-tödliche Waffen, Fahrzeuge und Teamspiel mit Freunden.
+</de-DE>
+<pt-BR>
+Primeira versão: 25 missões de história, 19 zonas abertas, sua própria base, 10 companheiros, armas não letais, veículos e jogo em equipe com amigos.
+</pt-BR>
+<ru-RU>
+Первая версия: 25 сюжетных миссий, 19 открытых локаций, своя база, 10 помощников, нелетальное оружие, транспорт и игра отрядом с друзьями.
+</ru-RU>
+<tr-TR>
+İlk sürüm: 25 hikaye görevi, 19 açık bölge, kendi üssün, 10 yoldaş, öldürmeyen silahlar, araçlar ve arkadaşlarla takım oyunu.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja: 25 misji fabularnych, 19 otwartych stref, własna baza, 10 towarzyszy, broń nieśmiertelna, pojazdy i gra w drużynie ze znajomymi.
+</pl-PL>
+<nl-NL>
+Eerste versie: 25 verhaalmissies, 19 open zones, je eigen basis, 10 metgezellen, niet-dodelijke wapens, voertuigen en teamspel met vrienden.
+</nl-NL>
+<uk>
+Перша версія: 25 сюжетних місій, 19 відкритих локацій, власна база, 10 помічників, нелетальна зброя, транспорт і гра загоном з друзями.
+</uk>
+<id>
+Rilis pertama: 25 misi cerita, 19 zona terbuka, markas sendiri, 10 rekan, senjata non-mematikan, kendaraan, dan bermain tim bersama teman.
+</id>
+<vi>
+Phiên bản đầu tiên: 25 nhiệm vụ cốt truyện, 19 khu vực mở, căn cứ riêng, 10 đồng đội, vũ khí không gây chết người, phương tiện và chơi đội cùng bạn bè.
+</vi>
+<ja-JP>
+初回リリース:ストーリーミッション25個、オープンゾーン19か所、自分の基地、仲間10人、非殺傷武器、乗り物、友達とのチームプレイ。
+</ja-JP>
+<ko-KR>
+첫 출시: 스토리 미션 25개, 오픈 지역 19곳, 나만의 기지, 동료 10명, 비살상 무기, 차량, 친구와 함께하는 분대 플레이.
+</ko-KR>
+<zh-CN>
+首个版本：25 个剧情任务、19 个开放区域、专属基地、10 名伙伴、非致命武器、载具，以及与好友的小队合作。
+</zh-CN>
