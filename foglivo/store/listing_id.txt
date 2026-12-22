@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Pemindai Dokumen PDF
+
+SHORT DESCRIPTION (max 80)
+Pindai dokumen dan struk ke PDF secara offline, tanpa akun dan tanpa cloud
+
+FULL DESCRIPTION (max 4000)
+Foglivo mengubah ponselmu menjadi pemindai dokumen yang sederhana dan privat. Ambil foto selembar kertas, kontrak, struk, atau catatan: aplikasi menemukan tepinya sendiri, meluruskan halaman, dan membuatnya bersih serta mudah dibaca. Lalu simpan semuanya sebagai PDF satu halaman atau lebih, siap dikirim.
+
+Semuanya terjadi di ponselmu. Tanpa akun, tanpa cloud, tanpa unggahan: dokumenmu tidak pernah keluar dari perangkat.
+
+CARA KERJA
+1. Ambil foto atau pilih dari galeri.
+2. Foglivo menemukan keempat sudut kertas. Kalau perlu, geser dengan jarimu.
+3. Pilih filter dan tambahkan halaman lain.
+4. Simpan PDF di Unduhan atau bagikan ke aplikasi apa pun.
+
+HALAMAN BERSIH
+- Warna: menghilangkan bayangan dan membuat kertas putih
+- Abu-abu: lembut dan mudah dibaca
+- H/P: hitam putih tajam, paling bagus untuk teks
+- Asli: foto apa adanya, hanya diluruskan
+
+PDF BANYAK HALAMAN
+Tambahkan halaman sebanyak yang kamu mau, ubah urutannya dengan tombol panah, putar atau pangkas ulang halaman mana pun. PDF berukuran A4 dan halaman yang lebar otomatis menjadi lanskap.
+
+DOKUMENMU
+Semua hasil pindaian tersimpan dalam daftar di ponsel: buka lagi, ganti nama, tambah halaman nanti, atau hapus.
+
+DIBUAT AGAR SEDERHANA
+- Bekerja offline
+- Tidak perlu izin kamera atau penyimpanan
+- Ringan dan cepat
+- 16 bahasa
+
+Foglivo gratis dan didukung oleh banner iklan kecil di daftar. Iklan tidak pernah menutupi halamanmu.
+
+RELEASE NOTES (max 500)
+Versi pertama Foglivo: pindai dokumen dengan deteksi tepi otomatis, empat filter bersih, PDF banyak halaman disimpan di Unduhan atau dibagikan, semuanya offline dan privat.

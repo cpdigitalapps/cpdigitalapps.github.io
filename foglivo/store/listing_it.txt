@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Scanner Documenti PDF
+
+SHORT DESCRIPTION (max 80)
+Scansiona documenti e scontrini in PDF offline, senza account e senza cloud
+
+FULL DESCRIPTION (max 4000)
+Foglivo trasforma il telefono in uno scanner di documenti semplice e riservato. Fotografa un foglio, un contratto, uno scontrino o un appunto: l'app trova da sola i bordi, raddrizza la pagina e la rende pulita e leggibile. Poi salva tutto in un PDF di una o più pagine, pronto da inviare.
+
+Tutto succede sul telefono. Niente account, niente cloud, niente caricamenti: i tuoi documenti non escono mai dal dispositivo.
+
+COME FUNZIONA
+1. Scatta una foto o scegline una dalla galleria.
+2. Foglivo trova i quattro angoli del foglio. Se serve li sposti col dito.
+3. Scegli un filtro e aggiungi altre pagine.
+4. Salva il PDF in Download o condividilo con qualsiasi app.
+
+PAGINE PULITE
+- Colore: toglie le ombre e rende bianca la carta
+- Grigio: morbido e leggibile
+- B/N: bianco e nero netto, il migliore per i testi
+- Originale: la foto così com'è, solo raddrizzata
+
+PDF DI PIÙ PAGINE
+Aggiungi tutte le pagine che vuoi, riordinale con le frecce, ruota o ritaglia di nuovo ogni pagina. Il PDF è in formato A4 e le pagine larghe si girano da sole in orizzontale.
+
+I TUOI DOCUMENTI
+Tutte le scansioni restano in un elenco sul telefono: riaprile, rinominale, aggiungi pagine più tardi o eliminale.
+
+FATTA PER ESSERE SEMPLICE
+- Funziona senza internet
+- Nessun permesso per fotocamera o archivio
+- Leggera e veloce
+- 16 lingue
+
+Foglivo è gratis e si sostiene con un piccolo banner pubblicitario nell'elenco. La pubblicità non copre mai le tue pagine.
+
+RELEASE NOTES (max 500)
+Prima versione di Foglivo: scansione dei documenti con bordi automatici, quattro filtri puliti, PDF di più pagine salvato in Download o condiviso, tutto offline e riservato.

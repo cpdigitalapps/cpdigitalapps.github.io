@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Skaner dokumentów PDF
+
+SHORT DESCRIPTION (max 80)
+Skanuj dokumenty i paragony do PDF offline, bez konta i bez chmury
+
+FULL DESCRIPTION (max 4000)
+Foglivo zmienia Twój telefon w prosty i prywatny skaner dokumentów. Zrób zdjęcie kartki, umowy, paragonu lub notatki: aplikacja sama znajdzie krawędzie, wyprostuje stronę i zrobi z niej czysty, czytelny obraz. Potem zapisz wszystko jako PDF z jedną lub wieloma stronami, gotowy do wysłania.
+
+Wszystko dzieje się na Twoim telefonie. Bez konta, bez chmury, bez wysyłania: Twoje dokumenty nigdy nie opuszczają urządzenia.
+
+JAK TO DZIAŁA
+1. Zrób zdjęcie lub wybierz je z galerii.
+2. Foglivo znajdzie cztery rogi kartki. W razie potrzeby przesuń je palcem.
+3. Wybierz filtr i dodaj kolejne strony.
+4. Zapisz PDF w Pobranych lub udostępnij go w dowolnej aplikacji.
+
+CZYSTE STRONY
+- Kolor: usuwa cienie i wybiela papier
+- Szary: miękki i czytelny
+- Cz/B: ostra czerń i biel, najlepsze do tekstu
+- Oryginał: zdjęcie takie, jakie jest, tylko wyprostowane
+
+WIELOSTRONICOWY PDF
+Dodawaj tyle stron, ile chcesz, zmieniaj ich kolejność strzałkami, obracaj lub ponownie przycinaj dowolną stronę. PDF ma format A4, a szerokie strony same przechodzą na poziom.
+
+TWOJE DOKUMENTY
+Wszystkie skany zostają na liście w telefonie: otwieraj je ponownie, zmieniaj nazwy, dodawaj strony później lub usuwaj.
+
+ZROBIONE, BY BYŁO PROSTO
+- Działa offline
+- Nie wymaga zgody na aparat ani pamięć
+- Lekka i szybka
+- 16 języków
+
+Foglivo jest darmowe i utrzymuje się z małego banera reklamowego na liście. Reklamy nigdy nie zasłaniają Twoich stron.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Foglivo: skanuj dokumenty z automatycznym wykrywaniem krawędzi, cztery czyste filtry, wielostronicowy PDF zapisany w Pobranych lub udostępniony, wszystko offline i prywatnie.

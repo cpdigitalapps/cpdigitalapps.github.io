@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Scanner de PDF
+
+SHORT DESCRIPTION (max 80)
+Digitalize documentos e recibos em PDF offline, sem conta e sem nuvem
+
+FULL DESCRIPTION (max 4000)
+O Foglivo transforma seu celular em um digitalizador de documentos simples e privado. Tire uma foto de uma folha, um contrato, um recibo ou uma anotação: o app encontra as bordas sozinho, endireita a página e a deixa limpa e legível. Depois salve tudo como um PDF de uma ou mais páginas, pronto para enviar.
+
+Tudo acontece no seu celular. Sem conta, sem nuvem, sem upload: seus documentos nunca saem do seu aparelho.
+
+COMO FUNCIONA
+1. Tire uma foto ou escolha uma da galeria.
+2. O Foglivo encontra os quatro cantos da folha. Se precisar, você pode movê-los com o dedo.
+3. Escolha um filtro e adicione mais páginas.
+4. Salve o PDF em Downloads ou compartilhe com qualquer app.
+
+PÁGINAS LIMPAS
+- Cor: remove as sombras e deixa o papel branco
+- Cinza: suave e legível
+- P/B: preto e branco nítido, o melhor para texto
+- Original: a foto como ela é, apenas endireitada
+
+PDF COM VÁRIAS PÁGINAS
+Adicione quantas páginas quiser, reordene com as setas, gire ou recorte qualquer página de novo. O PDF é A4 e as páginas largas ficam na horizontal sozinhas.
+
+SEUS DOCUMENTOS
+Todas as suas digitalizações ficam em uma lista no celular: abra de novo, renomeie, adicione páginas depois ou exclua.
+
+FEITO PARA SER SIMPLES
+- Funciona offline
+- Não precisa de permissão de câmera nem de armazenamento
+- Leve e rápido
+- 16 idiomas
+
+O Foglivo é grátis e mantido por um pequeno banner de anúncio na lista. Os anúncios nunca cobrem suas páginas.
+
+RELEASE NOTES (max 500)
+Primeira versão do Foglivo: digitalize documentos com bordas automáticas, quatro filtros limpos, PDF com várias páginas salvo em Downloads ou compartilhado, tudo offline e privado.

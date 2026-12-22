@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Belge Tarayıcı PDF
+
+SHORT DESCRIPTION (max 80)
+Belge ve fişleri çevrimdışı PDF olarak tarayın, hesap ve bulut gerekmez
+
+FULL DESCRIPTION (max 4000)
+Foglivo telefonunuzu basit ve gizli bir belge tarayıcıya dönüştürür. Bir kâğıdın, sözleşmenin, fişin veya notun fotoğrafını çekin: uygulama kenarları kendisi bulur, sayfayı düzeltir ve temiz, okunaklı hale getirir. Sonra her şeyi bir veya daha fazla sayfalık PDF olarak kaydedin, göndermeye hazır.
+
+Her şey telefonunuzda olur. Hesap yok, bulut yok, yükleme yok: belgeleriniz cihazınızdan asla çıkmaz.
+
+NASIL ÇALIŞIR
+1. Fotoğraf çekin veya galeriden seçin.
+2. Foglivo kâğıdın dört köşesini bulur. Gerekirse parmağınızla taşıyabilirsiniz.
+3. Bir filtre seçin ve başka sayfalar ekleyin.
+4. PDF'yi İndirilenler klasörüne kaydedin veya herhangi bir uygulamayla paylaşın.
+
+TEMİZ SAYFALAR
+- Renkli: gölgeleri kaldırır, kâğıdı beyaz yapar
+- Gri: yumuşak ve okunaklı
+- S/B: net siyah beyaz, yazılar için en iyisi
+- Orijinal: fotoğraf olduğu gibi, yalnızca düzeltilmiş
+
+ÇOK SAYFALI PDF
+İstediğiniz kadar sayfa ekleyin, okları kullanarak sıralayın, herhangi bir sayfayı döndürün veya yeniden kırpın. PDF A4 boyutundadır ve geniş sayfalar kendiliğinden yatay olur.
+
+BELGELERİNİZ
+Tüm taramalarınız telefonunuzda bir listede durur: tekrar açın, yeniden adlandırın, daha sonra sayfa ekleyin veya silin.
+
+BASİT OLSUN DİYE YAPILDI
+- Çevrimdışı çalışır
+- Kamera veya depolama izni gerekmez
+- Hafif ve hızlı
+- 16 dil
+
+Foglivo ücretsizdir ve listedeki küçük bir reklam bannerı ile desteklenir. Reklamlar sayfalarınızı asla kapatmaz.
+
+RELEASE NOTES (max 500)
+Foglivo'nun ilk sürümü: otomatik kenar bulma ile belge tarama, dört temiz filtre, İndirilenler'e kaydedilen veya paylaşılan çok sayfalı PDF, her şey çevrimdışı ve gizli.

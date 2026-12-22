@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Documentscanner PDF
+
+SHORT DESCRIPTION (max 80)
+Scan documenten en bonnetjes offline naar PDF, zonder account en zonder cloud
+
+FULL DESCRIPTION (max 4000)
+Foglivo verandert je telefoon in een eenvoudige, privé documentscanner. Maak een foto van een vel, een contract, een bonnetje of een notitie: de app vindt zelf de randen, rechtet de pagina en maakt hem schoon en leesbaar. Sla daarna alles op als PDF van een of meer pagina's, klaar om te versturen.
+
+Alles gebeurt op je telefoon. Geen account, geen cloud, geen upload: je documenten verlaten je toestel nooit.
+
+HOE HET WERKT
+1. Maak een foto of kies er een uit de galerij.
+2. Foglivo vindt de vier hoeken van het vel. Je kunt ze zo nodig met je vinger verplaatsen.
+3. Kies een filter en voeg meer pagina's toe.
+4. Sla de PDF op in Downloads of deel hem met elke app.
+
+SCHONE PAGINA'S
+- Kleur: haalt schaduwen weg en maakt het papier wit
+- Grijs: zacht en leesbaar
+- Z/W: scherp zwart-wit, het beste voor tekst
+- Origineel: de foto zoals hij is, alleen gerecht
+
+PDF MET MEERDERE PAGINA'S
+Voeg zoveel pagina's toe als je wilt, wijzig de volgorde met de pijlen, draai of snij elke pagina opnieuw bij. De PDF is A4 en brede pagina's worden vanzelf liggend.
+
+JE DOCUMENTEN
+Al je scans blijven in een lijst op de telefoon staan: open ze opnieuw, hernoem ze, voeg later pagina's toe of verwijder ze.
+
+GEMAAKT OM EENVOUDIG TE ZIJN
+- Werkt offline
+- Geen toestemming voor camera of opslag nodig
+- Licht en snel
+- 16 talen
+
+Foglivo is gratis en wordt gefinancierd door een kleine advertentiebanner in de lijst. Advertenties bedekken je pagina's nooit.
+
+RELEASE NOTES (max 500)
+Eerste versie van Foglivo: scan documenten met automatische randdetectie, vier schone filters, PDF met meerdere pagina's opgeslagen in Downloads of gedeeld, alles offline en privé.

@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Document Scanner PDF
+
+SHORT DESCRIPTION (max 80)
+Scan documents and receipts to PDF offline, no account and no cloud
+
+FULL DESCRIPTION (max 4000)
+Foglivo turns your phone into a simple, private document scanner. Take a photo of a sheet, a contract, a receipt or a note: the app finds the edges by itself, straightens the page and makes it clean and readable. Then save everything as a PDF of one or more pages, ready to send.
+
+Everything happens on your phone. No account, no cloud, no upload: your documents never leave your device.
+
+HOW IT WORKS
+1. Take a photo or choose one from the gallery.
+2. Foglivo finds the four corners of the sheet. You can move them with your finger if needed.
+3. Choose a filter and add more pages.
+4. Save the PDF in Downloads or share it with any app.
+
+CLEAN PAGES
+- Color: removes shadows and makes the paper white
+- Gray: soft and readable
+- B/W: sharp black and white, the best for text
+- Original: the photo just as it is, only straightened
+
+MULTI-PAGE PDF
+Add as many pages as you want, reorder them with the arrows, rotate or recrop any page. The PDF is A4 and the wide pages turn landscape by themselves.
+
+YOUR DOCUMENTS
+All your scans stay in a list on the phone: open them again, rename them, add pages later or delete them.
+
+MADE TO BE SIMPLE
+- Works offline
+- No camera or storage permission needed
+- Light and fast
+- 16 languages
+
+Foglivo is free and supported by a small ad banner in the list. Ads never cover your pages.
+
+RELEASE NOTES (max 500)
+First version of Foglivo: scan documents with automatic edges, four clean filters, multi-page PDF saved in Downloads or shared, everything offline and private.

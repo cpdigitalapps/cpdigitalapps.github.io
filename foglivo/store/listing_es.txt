@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Escáner PDF
+
+SHORT DESCRIPTION (max 80)
+Escanea documentos y recibos a PDF sin conexión, sin cuenta y sin nube
+
+FULL DESCRIPTION (max 4000)
+Foglivo convierte tu teléfono en un escáner de documentos sencillo y privado. Haz una foto de una hoja, un contrato, un recibo o una nota: la app encuentra los bordes sola, endereza la página y la deja limpia y legible. Después guarda todo como un PDF de una o más páginas, listo para enviar.
+
+Todo ocurre en tu teléfono. Sin cuenta, sin nube, sin subidas: tus documentos nunca salen de tu dispositivo.
+
+CÓMO FUNCIONA
+1. Haz una foto o elige una de la galería.
+2. Foglivo encuentra las cuatro esquinas de la hoja. Si hace falta, puedes moverlas con el dedo.
+3. Elige un filtro y añade más páginas.
+4. Guarda el PDF en Descargas o compártelo con cualquier app.
+
+PÁGINAS LIMPIAS
+- Color: quita las sombras y deja el papel blanco
+- Gris: suave y legible
+- B/N: blanco y negro nítido, el mejor para texto
+- Original: la foto tal cual, solo enderezada
+
+PDF DE VARIAS PÁGINAS
+Añade todas las páginas que quieras, reordénalas con las flechas, gira o recorta de nuevo cualquier página. El PDF es A4 y las páginas anchas se ponen en horizontal solas.
+
+TUS DOCUMENTOS
+Todos tus escaneos quedan en una lista en el teléfono: ábrelos otra vez, renómbralos, añade páginas más tarde o elimínalos.
+
+PENSADA PARA SER SIMPLE
+- Funciona sin conexión
+- No necesita permiso de cámara ni de almacenamiento
+- Ligera y rápida
+- 16 idiomas
+
+Foglivo es gratis y se mantiene con un pequeño banner publicitario en la lista. Los anuncios nunca tapan tus páginas.
+
+RELEASE NOTES (max 500)
+Primera versión de Foglivo: escanea documentos con bordes automáticos, cuatro filtros limpios, PDF de varias páginas guardado en Descargas o compartido, todo sin conexión y en privado.

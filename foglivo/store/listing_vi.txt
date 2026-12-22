@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Quét Tài liệu PDF
+
+SHORT DESCRIPTION (max 80)
+Quét tài liệu và hóa đơn ra PDF ngoại tuyến, không tài khoản, không đám mây
+
+FULL DESCRIPTION (max 4000)
+Foglivo biến điện thoại của bạn thành một máy quét tài liệu đơn giản và riêng tư. Chụp ảnh một tờ giấy, hợp đồng, hóa đơn hay ghi chú: ứng dụng tự tìm mép giấy, làm thẳng trang và giúp trang sạch, dễ đọc. Sau đó lưu tất cả thành PDF một hoặc nhiều trang, sẵn sàng để gửi.
+
+Mọi thứ diễn ra trên điện thoại của bạn. Không tài khoản, không đám mây, không tải lên: tài liệu của bạn không bao giờ rời khỏi thiết bị.
+
+CÁCH HOẠT ĐỘNG
+1. Chụp ảnh hoặc chọn một ảnh từ thư viện.
+2. Foglivo tìm bốn góc của tờ giấy. Nếu cần, bạn có thể kéo chúng bằng ngón tay.
+3. Chọn bộ lọc và thêm các trang khác.
+4. Lưu PDF vào Tải xuống hoặc chia sẻ với bất kỳ ứng dụng nào.
+
+TRANG SẠCH SẼ
+- Màu: xóa bóng đổ và làm giấy trắng
+- Xám: mềm mại, dễ đọc
+- Đen trắng: đen trắng sắc nét, tốt nhất cho chữ
+- Gốc: ảnh giữ nguyên, chỉ được làm thẳng
+
+PDF NHIỀU TRANG
+Thêm bao nhiêu trang tùy ý, sắp xếp lại bằng mũi tên, xoay hoặc cắt lại bất kỳ trang nào. PDF khổ A4 và các trang rộng tự chuyển sang nằm ngang.
+
+TÀI LIỆU CỦA BẠN
+Mọi bản quét nằm trong một danh sách trên điện thoại: mở lại, đổi tên, thêm trang sau hoặc xóa.
+
+LÀM RA ĐỂ ĐƠN GIẢN
+- Hoạt động ngoại tuyến
+- Không cần quyền máy ảnh hay bộ nhớ
+- Nhẹ và nhanh
+- 16 ngôn ngữ
+
+Foglivo miễn phí và được duy trì nhờ một biểu ngữ quảng cáo nhỏ trong danh sách. Quảng cáo không bao giờ che các trang của bạn.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Foglivo: quét tài liệu với tự động tìm mép giấy, bốn bộ lọc sạch sẽ, PDF nhiều trang lưu vào Tải xuống hoặc chia sẻ, tất cả ngoại tuyến và riêng tư.

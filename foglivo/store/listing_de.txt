@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Dokumentenscanner PDF
+
+SHORT DESCRIPTION (max 80)
+Dokumente und Belege offline als PDF scannen, ohne Konto und ohne Cloud
+
+FULL DESCRIPTION (max 4000)
+Foglivo macht dein Handy zu einem einfachen, privaten Dokumentenscanner. Fotografiere ein Blatt, einen Vertrag, einen Beleg oder eine Notiz: Die App findet die Ränder selbst, richtet die Seite gerade und macht sie sauber und lesbar. Danach speicherst du alles als PDF mit einer oder mehreren Seiten, bereit zum Versenden.
+
+Alles passiert auf deinem Handy. Kein Konto, keine Cloud, kein Upload: Deine Dokumente verlassen nie dein Gerät.
+
+SO FUNKTIONIERT ES
+1. Mach ein Foto oder wähle eines aus der Galerie.
+2. Foglivo findet die vier Ecken des Blatts. Bei Bedarf kannst du sie mit dem Finger verschieben.
+3. Wähle einen Filter und füge weitere Seiten hinzu.
+4. Speichere das PDF in Downloads oder teile es mit jeder App.
+
+SAUBERE SEITEN
+- Farbe: entfernt Schatten und macht das Papier weiß
+- Grau: weich und gut lesbar
+- S/W: scharfes Schwarzweiß, am besten für Text
+- Original: das Foto, wie es ist, nur gerade gerichtet
+
+MEHRSEITIGES PDF
+Füge so viele Seiten hinzu, wie du willst, ordne sie mit den Pfeilen neu, drehe oder beschneide jede Seite erneut. Das PDF ist im A4-Format, breite Seiten werden automatisch quer gesetzt.
+
+DEINE DOKUMENTE
+Alle deine Scans bleiben in einer Liste auf dem Handy: Öffne sie wieder, benenne sie um, füge später Seiten hinzu oder lösche sie.
+
+EINFACH GEMACHT
+- Funktioniert offline
+- Keine Kamera- oder Speicherberechtigung nötig
+- Leicht und schnell
+- 16 Sprachen
+
+Foglivo ist kostenlos und wird durch ein kleines Werbebanner in der Liste finanziert. Werbung verdeckt nie deine Seiten.
+
+RELEASE NOTES (max 500)
+Erste Version von Foglivo: Dokumente mit automatischer Randerkennung scannen, vier saubere Filter, mehrseitiges PDF in Downloads gespeichert oder geteilt, alles offline und privat.

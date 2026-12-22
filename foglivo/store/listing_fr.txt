@@ -1,0 +1,39 @@
+TITLE (max 30)
+Foglivo: Scanner Document PDF
+
+SHORT DESCRIPTION (max 80)
+Numérisez documents et reçus en PDF hors ligne, sans compte ni cloud
+
+FULL DESCRIPTION (max 4000)
+Foglivo transforme votre téléphone en un scanner de documents simple et privé. Prenez en photo une feuille, un contrat, un reçu ou une note : l'app trouve les bords toute seule, redresse la page et la rend nette et lisible. Enregistrez ensuite le tout en PDF d'une ou plusieurs pages, prêt à envoyer.
+
+Tout se passe sur votre téléphone. Pas de compte, pas de cloud, pas d'envoi : vos documents ne quittent jamais votre appareil.
+
+COMMENT ÇA MARCHE
+1. Prenez une photo ou choisissez-en une dans la galerie.
+2. Foglivo trouve les quatre coins de la feuille. Vous pouvez les déplacer du doigt si besoin.
+3. Choisissez un filtre et ajoutez d'autres pages.
+4. Enregistrez le PDF dans Téléchargements ou partagez-le avec n'importe quelle app.
+
+DES PAGES PROPRES
+- Couleur : supprime les ombres et rend le papier blanc
+- Gris : doux et lisible
+- N/B : noir et blanc net, idéal pour le texte
+- Original : la photo telle quelle, simplement redressée
+
+PDF MULTIPAGE
+Ajoutez autant de pages que vous voulez, réorganisez-les avec les flèches, pivotez ou recadrez n'importe quelle page. Le PDF est en A4 et les pages larges passent toutes seules en paysage.
+
+VOS DOCUMENTS
+Tous vos scans restent dans une liste sur le téléphone : rouvrez-les, renommez-les, ajoutez des pages plus tard ou supprimez-les.
+
+CONÇUE POUR ÊTRE SIMPLE
+- Fonctionne hors ligne
+- Aucune autorisation d'appareil photo ni de stockage
+- Légère et rapide
+- 16 langues
+
+Foglivo est gratuite et financée par une petite bannière publicitaire dans la liste. Les pubs ne cachent jamais vos pages.
+
+RELEASE NOTES (max 500)
+Première version de Foglivo : numérisez vos documents avec détection automatique des bords, quatre filtres nets, PDF multipage enregistré dans Téléchargements ou partagé, tout hors ligne et en toute confidentialité.
