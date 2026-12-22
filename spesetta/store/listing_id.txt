@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: Daftar Belanja
+
+SHORT DESCRIPTION (max 80)
+Daftar per lorong, dapur dengan pengingat kedaluwarsa dan resep, tanpa internet
+
+FULL DESCRIPTION (max 4000)
+Spesetta menggabungkan daftar belanja dan persediaan dapur dalam satu aplikasi sederhana. Tulis yang kamu butuhkan, centang di toko, dan pantau isi rumah sebelum kedaluwarsa. Tanpa akun, tanpa cloud: semuanya tetap di ponselmu.
+
+DAFTAR SESUAI URUTAN LORONG
+Ketik "susu" atau "tomat" dan Spesetta menaruhnya di bagian yang tepat: buah dan sayur, produk susu, daging, roti, bahan pokok, beku, rumah tangga, dan lainnya. Di toko kamu menyusuri lorong berurutan dan tidak ada yang terlupa.
+• Beberapa daftar, satu untuk tiap toko
+• Jumlah di samping setiap barang
+• Barang yang sering dibeli muncul sebagai tombol cepat
+
+DARI KERANJANG KE DAPUR
+Selesai belanja, ketuk "Masukkan ke dapur": produk masuk ke persediaan dengan tanggal kedaluwarsa yang bisa kamu ubah.
+
+PENGINGAT KEDALUWARSA
+Persediaan menampilkan dengan warna mana yang sudah kedaluwarsa, habis hari ini, atau beberapa hari lagi. Setiap pagi sekitar pukul 9 kamu mendapat notifikasi jika ada yang hampir kedaluwarsa, bahkan saat aplikasi ditutup.
+
+MASAK APA DENGAN YANG ADA?
+Tab Masak menyarankan resep sederhana dari bahan yang sudah ada di rumah, dimulai dari produk yang hampir kedaluwarsa. Lebih sedikit makanan terbuang, lebih sedikit uang terbuang.
+
+PRIBADI DAN TANPA INTERNET
+• Tanpa akun dan tanpa pendaftaran
+• Berfungsi tanpa internet
+• Daftarmu tetap di ponsel
+
+16 BAHASA
+Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Indonesia, Vietnam, Jepang, Korea, dan Tiongkok.
+
+Spesetta gratis dan menampilkan spanduk iklan kecil.
+
+RELEASE NOTES (max 500)
+Versi pertama Spesetta: daftar belanja per lorong, barang yang sering dibeli, persediaan dengan tanggal kedaluwarsa dan pengingat pagi, ide resep dari bahan yang ada, 16 bahasa, berfungsi tanpa internet.

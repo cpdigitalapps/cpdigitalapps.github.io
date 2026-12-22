@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: lista zakupów
+
+SHORT DESCRIPTION (max 80)
+Lista według działów, spiżarnia z alertami o terminach i przepisy, offline
+
+FULL DESCRIPTION (max 4000)
+Spesetta to lista zakupów i spiżarnia w jednej prostej aplikacji. Zapisz, czego potrzebujesz, odhaczaj w sklepie i pilnuj tego, co masz w domu, zanim minie termin. Bez konta i chmury: wszystko zostaje na Twoim telefonie.
+
+LISTA WEDŁUG DZIAŁÓW
+Wpisz „mleko" albo „pomidory", a Spesetta przypisze je do właściwego działu: owoce i warzywa, nabiał, mięso, pieczywo, produkty suche, mrożonki, dom i inne. W sklepie idziesz alejkami po kolei i niczego nie zapominasz.
+• Kilka list, po jednej na sklep
+• Ilość przy każdym produkcie
+• To, co kupujesz często, pojawia się jako szybkie przyciski
+
+Z KOSZYKA DO SPIŻARNI
+Po zakupach dotknij „Kupione do spiżarni": produkty trafiają do spiżarni z datą ważności, którą możesz zmienić.
+
+PRZYPOMNIENIA O TERMINACH
+Spiżarnia pokazuje kolorami, co jest przeterminowane, co kończy się dziś i w najbliższych dniach. Każdego ranka około 9:00 dostajesz powiadomienie, jeśli coś zaraz się przeterminuje, nawet przy zamkniętej aplikacji.
+
+CO UGOTOWAĆ Z TEGO, CO MAM?
+Karta Gotowanie podpowiada proste przepisy z tego, co już masz w domu, najpierw z produktami, którym kończy się termin. Mniej jedzenia w koszu, mniej zmarnowanych pieniędzy.
+
+PRYWATNIE I BEZ INTERNETU
+• Bez konta i rejestracji
+• Działa bez internetu
+• Twoje listy zostają na telefonie
+
+16 JĘZYKÓW
+Angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, polski, niderlandzki, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński.
+
+Spesetta jest darmowa i wyświetla mały baner reklamowy.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Spesetty: listy zakupów według działów, częste produkty, spiżarnia z datami ważności i porannym przypomnieniem, pomysły na przepisy z tego, co masz w domu, 16 języków, działa offline.

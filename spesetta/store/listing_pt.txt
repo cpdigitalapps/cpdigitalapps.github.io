@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: lista de compras
+
+SHORT DESCRIPTION (max 80)
+Lista por seções, despensa com avisos de validade e receitas, sem internet
+
+FULL DESCRIPTION (max 4000)
+Spesetta junta lista de compras e despensa num só app simples. Escreva o que precisa, marque no supermercado e acompanhe o que tem em casa antes de passar a validade. Sem conta, sem nuvem: tudo fica no seu telemóvel.
+
+UMA LISTA PELA ORDEM DAS SEÇÕES
+Escreva "leite" ou "tomates" e o Spesetta coloca-os na seção certa: frutas e legumes, laticínios, carne, padaria, mercearia, congelados, casa e mais. No supermercado percorre os corredores por ordem e não se esquece de nada.
+• Várias listas, uma para cada loja
+• A quantidade ao lado de cada produto
+• O que compra muitas vezes aparece como botão rápido
+
+DO CARRINHO PARA A DESPENSA
+No fim das compras, toque em "Comprados para a despensa": os produtos passam para a despensa com uma data de validade que pode mudar.
+
+AVISOS DE VALIDADE
+A despensa mostra a cores o que já passou do prazo, o que vence hoje e nos próximos dias. Todas as manhãs por volta das 9h recebe uma notificação se algo está quase a vencer, mesmo com o app fechado.
+
+O QUE COZINHO COM O QUE TENHO?
+O separador Cozinha sugere receitas simples com o que já tem em casa, primeiro as que usam produtos quase a vencer. Menos comida no lixo, menos dinheiro desperdiçado.
+
+PRIVADO E SEM INTERNET
+• Sem conta e sem registo
+• Funciona sem internet
+• As suas listas ficam no telemóvel
+
+16 IDIOMAS
+Inglês, italiano, espanhol, francês, alemão, português, russo, turco, polaco, neerlandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês.
+
+O Spesetta é grátis e mostra um pequeno banner de publicidade.
+
+RELEASE NOTES (max 500)
+Primeira versão do Spesetta: listas de compras por seção, produtos frequentes, despensa com datas de validade e aviso de manhã, ideias de receitas com o que tem em casa, 16 idiomas, funciona sem internet.

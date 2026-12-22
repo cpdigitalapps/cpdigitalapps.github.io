@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: lista della spesa
+
+SHORT DESCRIPTION (max 80)
+Lista per reparti, dispensa con avvisi di scadenza e ricette, senza internet
+
+FULL DESCRIPTION (max 4000)
+Spesetta è una lista della spesa e una dispensa in un'unica app semplice. Scrivi cosa ti serve, spunta le voci al supermercato e tieni d'occhio quello che hai in casa prima che scada. Niente account, niente cloud: tutto resta sul tuo telefono.
+
+UNA LISTA IN ORDINE DI REPARTO
+Scrivi "latte" o "pomodori" e Spesetta li mette nel reparto giusto: frutta e verdura, latticini, carne, panetteria, dispensa, surgelati, casa e altri. Al supermercato giri i reparti in ordine e non dimentichi niente.
+• Più liste, una per ogni negozio
+• La quantità accanto a ogni voce
+• Le cose che compri spesso diventano pulsanti rapidi
+
+DAL CARRELLO ALLA DISPENSA
+Finita la spesa, tocca "Presi in dispensa": i prodotti passano nella dispensa con una data di scadenza che puoi cambiare.
+
+AVVISI DI SCADENZA
+La dispensa mostra a colori cosa è scaduto, cosa scade oggi e cosa scade nei prossimi giorni. Ogni mattina verso le 9 ricevi una notifica se qualcosa sta per scadere, anche con l'app chiusa.
+
+COSA CUCINO CON QUELLO CHE HO?
+La scheda Cucina propone ricette semplici con quello che hai già in casa, prima quelle con i prodotti in scadenza. Meno cibo buttato, meno soldi sprecati.
+
+PRIVATA E SENZA INTERNET
+• Nessun account e nessuna registrazione
+• Funziona senza internet
+• Le tue liste restano sul telefono
+
+16 LINGUE
+Inglese, italiano, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese.
+
+Spesetta è gratis e mostra un piccolo banner pubblicitario.
+
+RELEASE NOTES (max 500)
+Prima versione di Spesetta: liste della spesa in ordine di reparto, voci frequenti, dispensa con scadenze e avviso al mattino, idee di ricette con quello che hai in casa, 16 lingue, funziona senza internet.

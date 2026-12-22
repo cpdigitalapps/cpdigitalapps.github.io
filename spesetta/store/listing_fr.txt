@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: liste de courses
+
+SHORT DESCRIPTION (max 80)
+Liste par rayon, garde-manger avec alertes de péremption et recettes, hors ligne
+
+FULL DESCRIPTION (max 4000)
+Spesetta réunit une liste de courses et un garde-manger dans une seule app simple. Notez ce qu'il vous faut, cochez au magasin et surveillez ce que vous avez à la maison avant la date de péremption. Pas de compte, pas de cloud : tout reste sur votre téléphone.
+
+UNE LISTE DANS L'ORDRE DES RAYONS
+Écrivez « lait » ou « tomates » et Spesetta les range dans le bon rayon : fruits et légumes, produits laitiers, viande, boulangerie, épicerie, surgelés, maison et autres. Au magasin, vous parcourez les rayons dans l'ordre sans rien oublier.
+• Plusieurs listes, une par magasin
+• La quantité à côté de chaque article
+• Ce que vous achetez souvent devient un bouton rapide
+
+DU CADDIE AU GARDE-MANGER
+Les courses finies, touchez « Achetés au garde-manger » : les produits passent dans le garde-manger avec une date de péremption modifiable.
+
+ALERTES DE PÉREMPTION
+Le garde-manger montre en couleur ce qui est périmé, ce qui expire aujourd'hui et dans les prochains jours. Chaque matin vers 9 h, une notification vous prévient si un produit va expirer, même app fermée.
+
+QUE CUISINER AVEC CE QUE J'AI ?
+L'onglet Cuisine propose des recettes simples avec ce que vous avez déjà, d'abord celles qui utilisent les produits bientôt périmés. Moins de gaspillage, moins d'argent perdu.
+
+PRIVÉE ET HORS LIGNE
+• Aucun compte, aucune inscription
+• Fonctionne sans internet
+• Vos listes restent sur votre téléphone
+
+16 LANGUES
+Anglais, italien, espagnol, français, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois.
+
+Spesetta est gratuite et affiche une petite bannière publicitaire.
+
+RELEASE NOTES (max 500)
+Première version de Spesetta : listes de courses triées par rayon, articles fréquents, garde-manger avec dates de péremption et alerte le matin, idées de recettes avec ce que vous avez, 16 langues, fonctionne hors ligne.

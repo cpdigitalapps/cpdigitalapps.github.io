@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: Alışveriş Listesi
+
+SHORT DESCRIPTION (max 80)
+Reyonlara göre liste, son kullanma uyarılı kiler ve tarifler, internetsiz
+
+FULL DESCRIPTION (max 4000)
+Spesetta, alışveriş listesi ile kileri tek ve basit bir uygulamada toplar. İhtiyacını yaz, markette işaretle ve evdekileri son kullanma tarihi geçmeden takip et. Hesap yok, bulut yok: her şey telefonunda kalır.
+
+REYON SIRASINA GÖRE LİSTE
+"Süt" ya da "domates" yaz, Spesetta onları doğru reyona koysun: meyve ve sebze, süt ürünleri, et, fırın, kuru gıda, dondurulmuş, ev ve daha fazlası. Markette reyonları sırayla gezersin, hiçbir şeyi unutmazsın.
+• Birden fazla liste, her mağaza için bir tane
+• Her ürünün yanında miktar
+• Sık aldıkların hızlı düğme olarak görünür
+
+ARABADAN KİLERE
+Alışveriş bitince "Alınanları kilere" düğmesine dokun: ürünler değiştirebileceğin bir son kullanma tarihiyle kilere geçer.
+
+SON KULLANMA UYARILARI
+Kiler, süresi geçenleri, bugün bitenleri ve önümüzdeki günlerde bitecekleri renkli gösterir. Her sabah saat 9 civarında, bir ürünün süresi dolmak üzereyse uygulama kapalı olsa bile bildirim alırsın.
+
+ELİMDEKİYLE NE PİŞİREBİLİRİM?
+Yemek sekmesi, evde olanlarla basit tarifler önerir; önce süresi dolmak üzere olan ürünleri kullananlar gelir. Daha az çöpe giden yiyecek, daha az boşa giden para.
+
+GİZLİ VE İNTERNETSİZ
+• Hesap ve kayıt yok
+• İnternet olmadan çalışır
+• Listelerin telefonunda kalır
+
+16 DİL
+İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Türkçe, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince.
+
+Spesetta ücretsizdir ve küçük bir reklam bandı gösterir.
+
+RELEASE NOTES (max 500)
+Spesetta'nın ilk sürümü: reyonlara göre sıralanan alışveriş listeleri, sık alınan ürünler, son kullanma tarihli kiler ve sabah uyarısı, evdekilerle tarif fikirleri, 16 dil, internetsiz çalışır.

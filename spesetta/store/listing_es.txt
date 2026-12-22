@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: lista de la compra
+
+SHORT DESCRIPTION (max 80)
+Lista por secciones, despensa con avisos de caducidad y recetas, sin internet
+
+FULL DESCRIPTION (max 4000)
+Spesetta es una lista de la compra y una despensa en una sola app sencilla. Escribe lo que necesitas, márcalo en el súper y controla lo que tienes en casa antes de que caduque. Sin cuenta y sin nube: todo se queda en tu móvil.
+
+UNA LISTA ORDENADA POR SECCIONES
+Escribe "leche" o "tomates" y Spesetta los coloca en la sección correcta: frutas y verduras, lácteos, carne, panadería, despensa, congelados, hogar y más. En el súper recorres los pasillos en orden y no olvidas nada.
+• Varias listas, una para cada tienda
+• La cantidad junto a cada producto
+• Lo que compras a menudo aparece como botones rápidos
+
+DEL CARRITO A LA DESPENSA
+Al terminar, toca "Comprados a la despensa": los productos pasan a la despensa con una fecha de caducidad que puedes cambiar.
+
+AVISOS DE CADUCIDAD
+La despensa muestra en colores lo que ha caducado, lo que caduca hoy y lo que caduca en los próximos días. Cada mañana hacia las 9 recibes una notificación si algo está a punto de caducar, incluso con la app cerrada.
+
+¿QUÉ COCINO CON LO QUE TENGO?
+La pestaña Cocina propone recetas sencillas con lo que ya tienes en casa, primero las que usan productos a punto de caducar. Menos comida a la basura, menos dinero perdido.
+
+PRIVADA Y SIN INTERNET
+• Sin cuenta y sin registro
+• Funciona sin internet
+• Tus listas se quedan en el móvil
+
+16 IDIOMAS
+Inglés, italiano, español, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, indonesio, vietnamita, japonés, coreano y chino.
+
+Spesetta es gratis y muestra un pequeño anuncio.
+
+RELEASE NOTES (max 500)
+Primera versión de Spesetta: listas de la compra ordenadas por secciones, productos frecuentes, despensa con fechas de caducidad y aviso por la mañana, ideas de recetas con lo que tienes en casa, 16 idiomas, funciona sin internet.

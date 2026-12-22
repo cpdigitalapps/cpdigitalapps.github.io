@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: Danh sách đi chợ
+
+SHORT DESCRIPTION (max 80)
+Danh sách theo quầy, tủ bếp nhắc hạn dùng và công thức, không cần mạng
+
+FULL DESCRIPTION (max 4000)
+Spesetta gộp danh sách đi chợ và tủ bếp vào một ứng dụng đơn giản. Ghi những gì cần mua, đánh dấu khi ở siêu thị và theo dõi đồ trong nhà trước khi hết hạn. Không tài khoản, không đám mây: mọi thứ ở trên điện thoại của bạn.
+
+DANH SÁCH THEO THỨ TỰ QUẦY HÀNG
+Gõ "sữa" hay "cà chua", Spesetta sẽ xếp vào đúng quầy: rau quả, sữa, thịt, bánh, đồ khô, đông lạnh, đồ gia dụng và nhiều hơn. Ở siêu thị bạn đi lần lượt các quầy và không quên gì.
+• Nhiều danh sách, mỗi cửa hàng một danh sách
+• Số lượng bên cạnh từng món
+• Món hay mua hiện thành nút bấm nhanh
+
+TỪ XE ĐẨY VÀO TỦ BẾP
+Mua xong, chạm "Đã mua vào tủ bếp": sản phẩm chuyển vào tủ bếp với hạn dùng bạn có thể sửa.
+
+NHẮC HẠN DÙNG
+Tủ bếp hiển thị bằng màu món đã hết hạn, hết hạn hôm nay và trong vài ngày tới. Mỗi sáng khoảng 9 giờ bạn nhận thông báo nếu có món sắp hết hạn, kể cả khi đã đóng ứng dụng.
+
+NẤU GÌ VỚI ĐỒ ĐANG CÓ?
+Thẻ Nấu ăn gợi ý công thức đơn giản từ đồ có sẵn trong nhà, ưu tiên món dùng sản phẩm sắp hết hạn. Ít đồ ăn bỏ đi, ít tiền lãng phí.
+
+RIÊNG TƯ VÀ KHÔNG CẦN MẠNG
+• Không tài khoản, không đăng ký
+• Hoạt động không cần internet
+• Danh sách của bạn ở trên điện thoại
+
+16 NGÔN NGỮ
+Tiếng Anh, Ý, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha, Nga, Thổ Nhĩ Kỳ, Ba Lan, Hà Lan, Ukraina, Indonesia, Việt, Nhật, Hàn và Trung.
+
+Spesetta miễn phí và hiển thị một biểu ngữ quảng cáo nhỏ.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Spesetta: danh sách đi chợ theo quầy, món hay mua, tủ bếp có hạn dùng và nhắc buổi sáng, gợi ý món ăn từ đồ có sẵn, 16 ngôn ngữ, dùng không cần mạng.

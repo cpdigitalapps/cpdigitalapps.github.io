@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: Einkaufsliste
+
+SHORT DESCRIPTION (max 80)
+Einkaufsliste nach Abteilungen, Vorrat mit Ablaufwarnung und Rezepte, offline
+
+FULL DESCRIPTION (max 4000)
+Spesetta ist Einkaufsliste und Vorratsliste in einer einfachen App. Schreib auf, was du brauchst, hak es im Laden ab und behalte im Blick, was du zu Hause hast, bevor es abläuft. Kein Konto, keine Cloud: alles bleibt auf deinem Handy.
+
+EINE LISTE NACH ABTEILUNGEN
+Schreib „Milch" oder „Tomaten" und Spesetta ordnet sie der richtigen Abteilung zu: Obst und Gemüse, Milchprodukte, Fleisch, Backwaren, Vorrat, Tiefkühl, Haushalt und mehr. Im Laden gehst du die Gänge der Reihe nach ab und vergisst nichts.
+• Mehrere Listen, eine für jeden Laden
+• Menge neben jedem Artikel
+• Was du oft kaufst, erscheint als Schnellknopf
+
+VOM EINKAUFSWAGEN IN DEN VORRAT
+Nach dem Einkauf tippst du auf „Gekauft in den Vorrat": die Produkte kommen mit einem änderbaren Ablaufdatum in den Vorrat.
+
+ABLAUF-ERINNERUNG
+Der Vorrat zeigt farbig, was abgelaufen ist, was heute abläuft und was in den nächsten Tagen abläuft. Jeden Morgen gegen 9 Uhr bekommst du eine Benachrichtigung, wenn etwas bald abläuft, auch wenn die App geschlossen ist.
+
+WAS KOCHE ICH MIT DEM, WAS ICH HABE?
+Der Tab Kochen schlägt einfache Rezepte mit dem vor, was du schon zu Hause hast, zuerst mit den Produkten, die bald ablaufen. Weniger Lebensmittel im Müll, weniger Geld verschwendet.
+
+PRIVAT UND OFFLINE
+• Kein Konto, keine Registrierung
+• Funktioniert ohne Internet
+• Deine Listen bleiben auf dem Handy
+
+16 SPRACHEN
+Englisch, Italienisch, Spanisch, Französisch, Deutsch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch.
+
+Spesetta ist kostenlos und zeigt ein kleines Werbebanner.
+
+RELEASE NOTES (max 500)
+Erste Version von Spesetta: Einkaufslisten nach Abteilungen sortiert, häufige Artikel, Vorrat mit Ablaufdaten und Erinnerung am Morgen, Rezeptideen mit dem, was du zu Hause hast, 16 Sprachen, funktioniert offline.

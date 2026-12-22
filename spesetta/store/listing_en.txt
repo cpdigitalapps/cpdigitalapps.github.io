@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: Grocery & Pantry
+
+SHORT DESCRIPTION (max 80)
+Shopping list by aisle, pantry with expiry alerts and recipes, works offline
+
+FULL DESCRIPTION (max 4000)
+Spesetta is a simple shopping list and pantry in one app. Write what you need, tick it off in the store, and keep track of what you have at home before it expires. No account, no cloud: everything stays on your phone.
+
+A LIST IN AISLE ORDER
+Type "milk" or "tomatoes" and Spesetta puts it in the right aisle: fruit and vegetables, dairy, meat, bakery, pantry, frozen, household and more. In the store you walk the aisles in order and nothing is forgotten.
+• Several lists, one for each store
+• Quantity next to every item
+• The things you buy often appear as quick buttons
+
+FROM THE CART TO THE PANTRY
+When you are done, tap "Bought to pantry": the items go into your pantry with an expiry date you can change.
+
+EXPIRY ALERTS
+The pantry shows in color what has expired, what expires today and what expires in the next days. Every morning around 9:00 you get a notification if something is about to expire, even with the app closed.
+
+WHAT CAN I COOK?
+The Cook tab suggests simple recipes with what you already have at home, starting with the products that are about to expire. Less food in the bin, less money wasted.
+
+PRIVATE AND OFFLINE
+• No account and no registration
+• Works without internet
+• Your lists stay on your phone
+
+16 LANGUAGES
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese.
+
+Spesetta is free and shows a small ad banner.
+
+RELEASE NOTES (max 500)
+First version of Spesetta: shopping lists sorted by aisle, frequent items, pantry with expiry dates and a morning alert, recipe ideas with what you have at home, 16 languages, works offline.

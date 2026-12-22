@@ -1,0 +1,36 @@
+TITLE (max 30)
+Spesetta: boodschappenlijst
+
+SHORT DESCRIPTION (max 80)
+Lijst per afdeling, voorraad met houdbaarheidsmeldingen en recepten, offline
+
+FULL DESCRIPTION (max 4000)
+Spesetta is een boodschappenlijst en voorraadkast in één eenvoudige app. Schrijf op wat je nodig hebt, vink het af in de winkel en houd bij wat je thuis hebt voordat het over de datum gaat. Geen account, geen cloud: alles blijft op je telefoon.
+
+EEN LIJST IN DE VOLGORDE VAN DE WINKEL
+Typ "melk" of "tomaten" en Spesetta zet ze bij de juiste afdeling: groente en fruit, zuivel, vlees, brood, voorraad, diepvries, huishouden en meer. In de winkel loop je de gangpaden op volgorde en vergeet je niets.
+• Meerdere lijsten, één per winkel
+• Hoeveelheid naast elk product
+• Wat je vaak koopt verschijnt als snelknop
+
+VAN WINKELWAGEN NAAR VOORRAAD
+Klaar met boodschappen? Tik op "Gekocht naar voorraad": de producten gaan naar je voorraad met een houdbaarheidsdatum die je kunt aanpassen.
+
+HOUDBAARHEIDSMELDINGEN
+De voorraad toont in kleur wat verlopen is, wat vandaag verloopt en wat de komende dagen verloopt. Elke ochtend rond 9 uur krijg je een melding als iets bijna verloopt, ook als de app gesloten is.
+
+WAT KOOK IK MET WAT IK HEB?
+Het tabblad Koken stelt eenvoudige recepten voor met wat je al in huis hebt, eerst met producten die bijna verlopen. Minder eten weggooien, minder geld verspillen.
+
+PRIVÉ EN OFFLINE
+• Geen account en geen registratie
+• Werkt zonder internet
+• Je lijsten blijven op je telefoon
+
+16 TALEN
+Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Nederlands, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees.
+
+Spesetta is gratis en toont een kleine advertentiebanner.
+
+RELEASE NOTES (max 500)
+Eerste versie van Spesetta: boodschappenlijsten op afdeling, vaak gekochte producten, voorraad met houdbaarheidsdatums en een melding in de ochtend, receptideeën met wat je in huis hebt, 16 talen, werkt offline.
