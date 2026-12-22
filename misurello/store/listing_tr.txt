@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Su Terazisi
+
+SHORT DESCRIPTION (max 80)
+Su terazisi, cetvel, pusula, desibel ölçer, fener ve iletki, ücretsiz
+
+FULL DESCRIPTION (max 4000)
+Misurello cebinize 7 pratik araç koyar: büyük, net ekranlar ve gereksiz hiçbir şey yok.
+
+SU TERAZİSİ VE EĞİM ÖLÇER
+• Rafları, çerçeveleri ve tabloları kontrol etmek için telefonu düz yatırın veya kenarı üzerinde dik tutun
+• Derece cinsinden açı ve yüzde cinsinden eğim
+• Hassas sıfır için iki adımlı kalibrasyon, değeri kilitleme, düz olduğunda titreşim
+
+CETVEL
+• Küçük nesneleri doğrudan ekranda santimetre veya inç olarak ölçün
+• Azami doğruluk için herhangi bir banka kartıyla yalnızca bir kez kalibre edin
+
+PUSULA
+• Kuzeyi bulun: derece cinsinden yön ve 8 ana yön
+
+DESİBEL ÖLÇER
+• Desibel cinsinden gürültü düzeyi, en düşük, ortalama ve en yüksek değerlerle
+• Canlı grafik ve ayarlanabilir kalibrasyon
+
+FENER
+• Kamera LED ışığı, flaş efekti ve Mors koduyla SOS
+• Telefonda LED yoksa ekran ışığı
+
+İLETKİ
+• Herhangi bir açıyı ölçmek için iki kolu sürükleyin
+
+BÜYÜTEÇ
+• Kamerayı büyüteç olarak kullanın: yakınlaştırma, görüntüyü dondurma ve ışık
+
+NEDEN MISURELLO
+• Ücretsiz, çevrimdışı çalışır, hesap gerekmez
+• Ölçüm yaparken araçların içinde reklam yok
+• 16 dilde mevcut
+• Hiçbir şey kaydedilmez veya yüklenmez: sensörler, mikrofon ve kamera yalnızca araç açıkken kullanılır
+
+Ölçümler yaklaşık değerlerdir: telefon sertifikalı bir cihaz değildir.
+
+RELEASE NOTES (max 500)
+Misurello'nun ilk sürümü: su terazisi, eğim ölçer, cetvel, pusula, desibel ölçer, fener, iletki ve büyüteç tek bir ücretsiz uygulamada.

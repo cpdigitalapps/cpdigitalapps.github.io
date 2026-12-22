@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Niveau à bulle
+
+SHORT DESCRIPTION (max 80)
+Niveau à bulle, règle, boussole, sonomètre, lampe torche et rapporteur gratuits
+
+FULL DESCRIPTION (max 4000)
+Misurello met 7 outils pratiques dans votre poche, avec de grands écrans clairs et sans fioritures.
+
+NIVEAU À BULLE ET INCLINOMÈTRE
+• Posez le téléphone à plat ou sur la tranche pour vérifier étagères, cadres et tableaux
+• Angle en degrés et pente en pourcentage
+• Calibrage en deux étapes pour un zéro précis, verrouillage de la mesure et vibration quand c'est de niveau
+
+RÈGLE
+• Mesurez de petits objets directement sur l'écran, en centimètres ou en pouces
+• Calibrez-la une seule fois avec n'importe quelle carte bancaire pour une précision maximale
+
+BOUSSOLE
+• Trouvez le nord avec le cap en degrés et les 8 points cardinaux
+
+SONOMÈTRE
+• Niveau sonore en décibels avec minimum, moyenne et maximum
+• Graphique en direct et calibrage réglable
+
+LAMPE TORCHE
+• Lumière du flash LED de l'appareil photo, stroboscope et SOS en code Morse
+• Lumière de l'écran si le téléphone n'a pas de LED
+
+RAPPORTEUR
+• Faites glisser les deux bras pour mesurer n'importe quel angle
+
+LOUPE
+• Utilisez l'appareil photo comme une loupe, avec zoom, image figée et lumière
+
+POURQUOI MISURELLO
+• Gratuit, fonctionne hors ligne, sans compte
+• Aucune publicité dans les outils pendant que vous mesurez
+• Disponible en 16 langues
+• Rien n'est enregistré ni envoyé : capteurs, micro et appareil photo ne servent que lorsque l'outil est ouvert
+
+Les mesures sont indicatives : le téléphone n'est pas un instrument certifié.
+
+RELEASE NOTES (max 500)
+Première version de Misurello : niveau à bulle, inclinomètre, règle, boussole, sonomètre, lampe torche, rapporteur et loupe dans une seule application gratuite.

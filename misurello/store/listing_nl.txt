@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Waterpas & Tools
+
+SHORT DESCRIPTION (max 80)
+Waterpas, liniaal, kompas, geluidsmeter, zaklamp en gradenboog, gratis
+
+FULL DESCRIPTION (max 4000)
+Misurello stopt 7 handige gereedschappen in je zak, met grote duidelijke schermen en zonder rommel.
+
+WATERPAS EN HELLINGMETER
+• Leg de telefoon plat of zet hem op zijn kant om planken, lijsten en schilderijen te controleren
+• Hoek in graden en helling in procenten
+• Kalibratie in twee stappen voor een nauwkeurige nul, meting vastzetten, trilling als alles waterpas is
+
+LINIAAL
+• Meet kleine voorwerpen direct op het scherm, in centimeters of inches
+• Kalibreer één keer met een willekeurige bankpas voor maximale nauwkeurigheid
+
+KOMPAS
+• Vind het noorden met richting in graden en de 8 windstreken
+
+GELUIDSMETER
+• Geluidsniveau in decibel met minimum, gemiddelde en maximum
+• Live grafiek en instelbare kalibratie
+
+ZAKLAMP
+• Licht van de camera-LED, stroboscoop en SOS in morsecode
+• Schermlicht als de telefoon geen LED heeft
+
+GRADENBOOG
+• Sleep de twee armen om elke hoek te meten
+
+VERGROOTGLAS
+• Gebruik de camera als vergrootglas, met zoom, stilstaand beeld en licht
+
+WAAROM MISURELLO
+• Gratis, werkt offline, geen account nodig
+• Geen advertenties in de gereedschappen terwijl je meet
+• Beschikbaar in 16 talen
+• Er wordt niets opgenomen of geüpload: sensoren, microfoon en camera worden alleen gebruikt zolang het gereedschap open is
+
+De metingen zijn indicatief: de telefoon is geen gecertificeerd meetinstrument.
+
+RELEASE NOTES (max 500)
+Eerste versie van Misurello: waterpas, hellingmeter, liniaal, kompas, geluidsmeter, zaklamp, gradenboog en vergrootglas in één gratis app.

@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Dụng cụ đo lường
+
+SHORT DESCRIPTION (max 80)
+Thước thủy, thước kẻ, la bàn, đo tiếng ồn, đèn pin và thước đo góc, miễn phí
+
+FULL DESCRIPTION (max 4000)
+Misurello mang 7 dụng cụ tiện lợi vào túi của bạn, với màn hình lớn, rõ ràng và gọn gàng.
+
+THƯỚC THỦY VÀ ĐO ĐỘ NGHIÊNG
+• Đặt điện thoại nằm phẳng hoặc dựng đứng cạnh để kiểm tra kệ, khung và tranh treo tường
+• Góc theo độ và độ dốc theo phần trăm
+• Hiệu chuẩn hai bước để có mốc không chính xác, khóa kết quả, rung khi đã cân bằng
+
+THƯỚC KẺ
+• Đo vật nhỏ trực tiếp trên màn hình, theo centimet hoặc inch
+• Chỉ cần hiệu chuẩn một lần bằng thẻ ngân hàng bất kỳ để đạt độ chính xác cao nhất
+
+LA BÀN
+• Tìm hướng bắc với góc phương vị theo độ và 8 hướng chính
+
+ĐO TIẾNG ỒN
+• Mức ồn theo decibel với giá trị nhỏ nhất, trung bình và lớn nhất
+• Biểu đồ trực tiếp và hiệu chuẩn có thể điều chỉnh
+
+ĐÈN PIN
+• Ánh sáng từ đèn LED camera, nhấp nháy và SOS bằng mã Morse
+• Dùng ánh sáng màn hình khi điện thoại không có đèn LED
+
+THƯỚC ĐO GÓC
+• Kéo hai cạnh để đo mọi góc
+
+KÍNH LÚP
+• Dùng camera như kính lúp, có thu phóng, đóng băng hình và đèn chiếu sáng
+
+VÌ SAO CHỌN MISURELLO
+• Miễn phí, hoạt động ngoại tuyến, không cần tài khoản
+• Không có quảng cáo bên trong các dụng cụ khi bạn đang đo
+• Có sẵn 16 ngôn ngữ
+• Không ghi âm hay tải lên bất cứ thứ gì: cảm biến, micro và camera chỉ được dùng khi dụng cụ đang mở
+
+Kết quả đo chỉ mang tính tham khảo: điện thoại không phải thiết bị đo được chứng nhận.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Misurello: thước thủy, đo độ nghiêng, thước kẻ, la bàn, đo tiếng ồn, đèn pin, thước đo góc và kính lúp trong một ứng dụng miễn phí.

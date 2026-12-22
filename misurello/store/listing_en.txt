@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Level & Tool Box
+
+SHORT DESCRIPTION (max 80)
+Bubble level, ruler, compass, sound meter, flashlight and protractor, free
+
+FULL DESCRIPTION (max 4000)
+Misurello puts 7 handy tools in your pocket, with big clear screens and no clutter.
+
+BUBBLE LEVEL AND INCLINOMETER
+• Lay the phone flat or stand it on its edge to check shelves, frames and pictures
+• Angle in degrees and slope in percent
+• Two-step calibration for a precise zero, lock the reading, vibration when level
+
+RULER
+• Measure small objects directly on the screen, in centimeters or inches
+• Calibrate it once with any bank card for maximum accuracy
+
+COMPASS
+• Find north with heading in degrees and the 8 cardinal points
+
+SOUND METER
+• Noise level in decibels with min, average and max
+• Live chart and adjustable calibration
+
+FLASHLIGHT
+• Camera LED light, strobe and SOS in Morse code
+• Screen light when the phone has no LED
+
+PROTRACTOR
+• Drag the two arms to measure any angle
+
+MAGNIFIER
+• Use the camera as a magnifying glass, with zoom, freeze frame and light
+
+WHY MISURELLO
+• Free, works offline, no account
+• No ads inside the tools while you are measuring
+• Available in 16 languages
+• Nothing is recorded or uploaded: sensors, microphone and camera are used only while the tool is open
+
+Measurements are indicative: the phone is not a certified instrument.
+
+RELEASE NOTES (max 500)
+First release of Misurello: level, inclinometer, ruler, compass, sound meter, flashlight, protractor and magnifier in one free app.
