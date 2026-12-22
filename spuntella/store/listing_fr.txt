@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Suivi d'Habitudes
+
+SHORT DESCRIPTION (max 80)
+Suivi d'habitudes avec séries, rappels et jours de pause, simple et hors ligne
+
+FULL DESCRIPTION (max 4000)
+Spuntella est un suivi d'habitudes tout simple : un geste pour cocher une habitude, une série qui grandit chaque jour et un calendrier qui montre vos progrès d'un coup d'œil. Pas de compte, pas d'inscription, tout reste sur votre téléphone.
+
+UN GESTE PAR JOUR
+Ouvrez l'application, touchez le cercle à côté de l'habitude accomplie et c'est fait. Votre série grandit et le jour devient vert dans le calendrier.
+
+PASSEZ UN JOUR SANS PERDRE VOTRE SÉRIE
+Malade, en voyage ou simple jour de repos ? Touchez « Passer aujourd'hui » : le jour ne compte pas et votre série est préservée. Appuyez longuement sur une habitude ou utilisez le bouton ⋯.
+
+CHAQUE JOUR, CERTAINS JOURS OU X FOIS PAR SEMAINE
+• Tous les jours : boire de l'eau, lire, prendre ses vitamines
+• Certains jours seulement : salle de sport le lundi, le mercredi et le vendredi
+• Un nombre de fois par semaine : courir 3 fois par semaine, quand vous voulez
+Pour les habitudes hebdomadaires, la semaine est réussie quand vous atteignez votre objectif.
+
+RAPPELS
+Choisissez une heure pour chaque habitude et recevez une notification, uniquement si vous ne l'avez pas encore cochée ce jour-là.
+
+SÉRIES, RECORDS ET STATISTIQUES
+• Série actuelle et meilleure série pour chaque habitude
+• Taux de réussite des 30 derniers jours
+• Un calendrier en carrés sur 12 semaines : touchez un jour pour le corriger
+• Nombre total de validations
+
+PRIVÉ ET HORS LIGNE
+Pas de compte et pas de cloud : vos habitudes restent sur votre téléphone. Avec « Exporter la sauvegarde » puis « Importer la sauvegarde », retrouvez tout sur un nouveau téléphone quand vous voulez.
+
+16 LANGUES
+Français, anglais, italien, espagnol, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois.
+
+Spuntella est gratuite et affiche une petite bannière publicitaire en bas de l'écran.
+
+Commencez aujourd'hui : boire plus d'eau, lire chaque jour, bouger davantage, mieux dormir. Petits pas, chaque jour.
+
+RELEASE NOTES (max 500)
+Première version de Spuntella : habitudes quotidiennes, certains jours ou X fois par semaine, validation en un geste, séries et records, pause d'un jour sans perdre la série, calendrier de 12 semaines, rappels, statistiques, fichier de sauvegarde, 16 langues.

@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Habit Tracker
+
+SHORT DESCRIPTION (max 80)
+Daily habit tracker with streaks, reminders and skip days, simple and offline
+
+FULL DESCRIPTION (max 4000)
+Spuntella is a simple habit tracker: one tap to check a habit, a streak that grows every day and a calendar that shows your progress at a glance. No account, no sign-up, everything stays on your phone.
+
+ONE TAP A DAY
+Open the app, tap the circle next to the habit you did, and you are done. Your streak grows and the day turns green in the calendar.
+
+SKIP A DAY WITHOUT LOSING YOUR STREAK
+Sick, traveling or just a rest day? Tap "Skip today": the day does not count and your streak stays safe. Long-press a habit or use the ⋯ button.
+
+DAILY, SOME DAYS OR X TIMES A WEEK
+• Every day: drink water, read, take your vitamins
+• Only on some days: gym on Monday, Wednesday and Friday
+• A number of times per week: run 3 times a week, whenever you want
+For weekly habits the week is a success when you reach your goal.
+
+REMINDERS
+Choose a time for each habit and get a notification, only if you have not checked it yet that day.
+
+STREAKS, RECORDS AND STATISTICS
+• Current streak and best streak for every habit
+• Completion rate of the last 30 days
+• A 12-week square calendar: tap any day to fix it
+• Total number of check-ins
+
+PRIVATE AND OFFLINE
+No account and no cloud: your habits stay on your phone. Export a backup file and import it again on a new phone whenever you want.
+
+16 LANGUAGES
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese.
+
+Spuntella is free and shows a small banner ad at the bottom of the screen.
+
+Start today: drink more water, read every day, move more, sleep better. Small steps, every day.
+
+RELEASE NOTES (max 500)
+First version of Spuntella: habits every day, on chosen days or X times a week, one-tap check, streaks and records, skip a day without losing your streak, 12-week calendar, reminders, statistics, backup file, 16 languages.

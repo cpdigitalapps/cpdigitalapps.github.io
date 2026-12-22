@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Tracker Abitudini
+
+SHORT DESCRIPTION (max 80)
+Tracker di abitudini con serie, promemoria e giorni saltati, semplice e offline
+
+FULL DESCRIPTION (max 4000)
+Spuntella è un tracker di abitudini semplice: un tocco per spuntare un'abitudine, una serie che cresce ogni giorno e un calendario che mostra i tuoi progressi a colpo d'occhio. Niente account, niente registrazione, tutto resta sul telefono.
+
+UN TOCCO AL GIORNO
+Apri l'app, tocca il cerchio accanto all'abitudine che hai fatto, ed è fatta. La serie cresce e il giorno si colora nel calendario.
+
+SALTA UN GIORNO SENZA PERDERE LA SERIE
+Malato, in viaggio o giorno di riposo? Tocca "Salta oggi": il giorno non conta e la serie resta. Tieni premuto su un'abitudine o usa il pulsante ⋯.
+
+OGNI GIORNO, ALCUNI GIORNI O X VOLTE A SETTIMANA
+• Ogni giorno: bere acqua, leggere, prendere le vitamine
+• Solo alcuni giorni: palestra lunedì, mercoledì e venerdì
+• Un numero di volte a settimana: correre 3 volte a settimana, quando vuoi
+Per le abitudini settimanali la settimana è riuscita quando raggiungi l'obiettivo.
+
+PROMEMORIA
+Scegli un orario per ogni abitudine e ricevi una notifica, solo se quel giorno non l'hai ancora spuntata.
+
+SERIE, RECORD E STATISTICHE
+• Serie attuale e record per ogni abitudine
+• Percentuale degli ultimi 30 giorni
+• Calendario a quadretti di 12 settimane: tocca un giorno per correggerlo
+• Totale delle volte fatte
+
+PRIVATO E OFFLINE
+Niente account e niente cloud: le tue abitudini restano sul telefono. Esporta un file di copia e importalo su un telefono nuovo quando vuoi.
+
+16 LINGUE
+Italiano, inglese, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese.
+
+Spuntella è gratuita e mostra un piccolo banner pubblicitario in fondo allo schermo.
+
+Comincia oggi: bevi più acqua, leggi ogni giorno, muoviti di più, dormi meglio. Piccoli passi, ogni giorno.
+
+RELEASE NOTES (max 500)
+Prima versione di Spuntella: abitudini ogni giorno, in giorni scelti o X volte a settimana, spunta con un tocco, serie e record, salta un giorno senza perdere la serie, calendario di 12 settimane, promemoria, statistiche, file di copia, 16 lingue.

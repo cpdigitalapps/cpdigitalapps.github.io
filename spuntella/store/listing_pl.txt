@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Nawyki Codzienne
+
+SHORT DESCRIPTION (max 80)
+Tracker nawyków z seriami, przypomnieniami i dniami przerwy, prosty i offline
+
+FULL DESCRIPTION (max 4000)
+Spuntella to prosty tracker nawyków: jedno dotknięcie, by odhaczyć nawyk, seria rosnąca z każdym dniem i kalendarz pokazujący postępy na pierwszy rzut oka. Bez konta, bez rejestracji, wszystko zostaje w Twoim telefonie.
+
+JEDNO DOTKNIĘCIE DZIENNIE
+Otwórz aplikację, dotknij kółka przy wykonanym nawyku i gotowe. Seria rośnie, a dzień w kalendarzu robi się zielony.
+
+POMIŃ DZIEŃ BEZ UTRATY SERII
+Chorujesz, jesteś w podróży albo po prostu masz dzień odpoczynku? Dotknij „Pomiń dziś": dzień się nie liczy, a seria jest bezpieczna. Przytrzymaj nawyk lub użyj przycisku ⋯.
+
+CODZIENNIE, W WYBRANE DNI LUB X RAZY W TYGODNIU
+• Codziennie: pić wodę, czytać, brać witaminy
+• Tylko w wybrane dni: siłownia w poniedziałek, środę i piątek
+• Kilka razy w tygodniu: biegać 3 razy w tygodniu, kiedy chcesz
+W nawykach tygodniowych tydzień jest udany, gdy osiągniesz cel.
+
+PRZYPOMNIENIA
+Wybierz godzinę dla każdego nawyku i otrzymuj powiadomienie, tylko jeśli danego dnia jeszcze go nie odhaczyłeś.
+
+SERIE, REKORDY I STATYSTYKI
+• Bieżąca i najlepsza seria dla każdego nawyku
+• Odsetek wykonania z ostatnich 30 dni
+• Kalendarz kwadracików na 12 tygodni: dotknij dowolny dzień, by go poprawić
+• Łączna liczba odhaczeń
+
+PRYWATNIE I OFFLINE
+Bez konta i bez chmury: Twoje nawyki zostają w telefonie. „Eksportuj kopię" zapisuje plik, a „Importuj kopię" przywraca go na nowym telefonie, kiedy chcesz.
+
+16 JĘZYKÓW
+Polski, angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, niderlandzki, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński.
+
+Spuntella jest darmowa i wyświetla mały baner reklamowy u dołu ekranu.
+
+Zacznij dziś: pij więcej wody, czytaj codziennie, ruszaj się więcej, śpij lepiej. Małe kroki, każdego dnia.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Spuntella: nawyki codzienne, w wybrane dni lub X razy w tygodniu, odhaczanie jednym dotknięciem, serie i rekordy, pominięcie dnia bez utraty serii, kalendarz 12 tygodni, przypomnienia, statystyki, plik kopii, 16 języków.

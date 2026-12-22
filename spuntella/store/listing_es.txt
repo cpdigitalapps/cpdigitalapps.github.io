@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Hábitos Diarios
+
+SHORT DESCRIPTION (max 80)
+Hábitos con rachas, recordatorios y días libres, simple y sin conexión
+
+FULL DESCRIPTION (max 4000)
+Spuntella es un seguimiento de hábitos sencillo: un toque para marcar un hábito, una racha que crece cada día y un calendario que muestra tu progreso de un vistazo. Sin cuenta, sin registro, todo se queda en tu teléfono.
+
+UN TOQUE AL DÍA
+Abre la app, toca el círculo junto al hábito que has hecho y listo. Tu racha crece y el día se vuelve verde en el calendario.
+
+SALTA UN DÍA SIN PERDER LA RACHA
+¿Enfermo, de viaje o simplemente un día de descanso? Toca "Saltar hoy": el día no cuenta y tu racha queda a salvo. Mantén pulsado un hábito o usa el botón ⋯.
+
+CADA DÍA, ALGUNOS DÍAS O X VECES POR SEMANA
+• Cada día: beber agua, leer, tomar tus vitaminas
+• Solo algunos días: gimnasio lunes, miércoles y viernes
+• Un número de veces por semana: correr 3 veces por semana, cuando quieras
+En los hábitos semanales, la semana es un éxito cuando alcanzas tu objetivo.
+
+RECORDATORIOS
+Elige una hora para cada hábito y recibe una notificación, solo si ese día todavía no lo has marcado.
+
+RACHAS, RÉCORDS Y ESTADÍSTICAS
+• Racha actual y mejor racha de cada hábito
+• Porcentaje de cumplimiento de los últimos 30 días
+• Un calendario de cuadraditos de 12 semanas: toca cualquier día para corregirlo
+• Número total de marcas
+
+PRIVADO Y SIN CONEXIÓN
+Sin cuenta y sin nube: tus hábitos se quedan en tu teléfono. Usa "Exportar copia" para guardar un archivo y "Importar copia" para recuperarlo en un teléfono nuevo cuando quieras.
+
+16 IDIOMAS
+Español, inglés, italiano, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, indonesio, vietnamita, japonés, coreano y chino.
+
+Spuntella es gratis y muestra un pequeño banner publicitario en la parte inferior de la pantalla.
+
+Empieza hoy: beber más agua, leer cada día, moverte más, dormir mejor. Pequeños pasos, cada día.
+
+RELEASE NOTES (max 500)
+Primera versión de Spuntella: hábitos diarios, en días elegidos o X veces por semana, marca con un toque, rachas y récords, salta un día sin perder la racha, calendario de 12 semanas, recordatorios, estadísticas, archivo de copia, 16 idiomas.

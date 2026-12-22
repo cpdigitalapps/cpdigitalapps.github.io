@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Gewohnheiten
+
+SHORT DESCRIPTION (max 80)
+Gewohnheits-Tracker mit Serien, Erinnerungen und freien Tagen, einfach offline
+
+FULL DESCRIPTION (max 4000)
+Spuntella ist ein einfacher Gewohnheits-Tracker: ein Tipp zum Abhaken, eine Serie, die jeden Tag wächst, und ein Kalender, der deinen Fortschritt auf einen Blick zeigt. Kein Konto, keine Registrierung, alles bleibt auf deinem Handy.
+
+EIN TIPP PRO TAG
+App öffnen, den Kreis neben der erledigten Gewohnheit antippen, fertig. Deine Serie wächst und der Tag wird im Kalender grün.
+
+EINEN TAG AUSSETZEN, OHNE DIE SERIE ZU VERLIEREN
+Krank, unterwegs oder einfach ein Ruhetag? Tippe auf „Heute aussetzen“: Der Tag zählt nicht und deine Serie bleibt sicher. Halte eine Gewohnheit gedrückt oder nutze die Schaltfläche ⋯.
+
+TÄGLICH, AN BESTIMMTEN TAGEN ODER X-MAL PRO WOCHE
+• Jeden Tag: Wasser trinken, lesen, Vitamine nehmen
+• Nur an bestimmten Tagen: Fitnessstudio montags, mittwochs und freitags
+• Eine Anzahl pro Woche: 3-mal pro Woche laufen, wann du willst
+Bei wöchentlichen Gewohnheiten ist die Woche geschafft, wenn du dein Ziel erreichst.
+
+ERINNERUNGEN
+Wähle für jede Gewohnheit eine Uhrzeit und erhalte eine Benachrichtigung, nur wenn du sie an diesem Tag noch nicht abgehakt hast.
+
+SERIEN, REKORDE UND STATISTIKEN
+• Aktuelle und beste Serie für jede Gewohnheit
+• Erfolgsquote der letzten 30 Tage
+• Ein Kachelkalender über 12 Wochen: Tippe auf einen Tag, um ihn zu korrigieren
+• Gesamtzahl der Häkchen
+
+PRIVAT UND OFFLINE
+Kein Konto und keine Cloud: Deine Gewohnheiten bleiben auf deinem Handy. Mit „Sicherung exportieren“ speicherst du eine Datei und mit „Sicherung importieren“ stellst du sie jederzeit auf einem neuen Handy wieder her.
+
+16 SPRACHEN
+Deutsch, Englisch, Italienisch, Spanisch, Französisch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch.
+
+Spuntella ist kostenlos und zeigt am unteren Bildschirmrand ein kleines Werbebanner.
+
+Fang heute an: mehr Wasser trinken, jeden Tag lesen, mehr bewegen, besser schlafen. Kleine Schritte, jeden Tag.
+
+RELEASE NOTES (max 500)
+Erste Version von Spuntella: Gewohnheiten täglich, an gewählten Tagen oder X-mal pro Woche, Abhaken mit einem Tipp, Serien und Rekorde, einen Tag aussetzen ohne Serienverlust, 12-Wochen-Kalender, Erinnerungen, Statistiken, Sicherungsdatei, 16 Sprachen.

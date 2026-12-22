@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Hábitos Diários
+
+SHORT DESCRIPTION (max 80)
+Rastreador de hábitos com sequências, lembretes e dias livres, simples e offline
+
+FULL DESCRIPTION (max 4000)
+O Spuntella é um rastreador de hábitos simples: um toque para marcar um hábito, uma sequência que cresce a cada dia e um calendário que mostra seu progresso num relance. Sem conta, sem cadastro, tudo fica no seu celular.
+
+UM TOQUE POR DIA
+Abra o app, toque no círculo ao lado do hábito que você fez e pronto. Sua sequência cresce e o dia fica verde no calendário.
+
+PULE UM DIA SEM PERDER A SEQUÊNCIA
+Doente, viajando ou só um dia de descanso? Toque em "Pular hoje": o dia não conta e sua sequência fica protegida. Mantenha um hábito pressionado ou use o botão ⋯.
+
+TODO DIA, ALGUNS DIAS OU X VEZES POR SEMANA
+• Todo dia: beber água, ler, tomar suas vitaminas
+• Só em alguns dias: academia na segunda, quarta e sexta
+• Um número de vezes por semana: correr 3 vezes por semana, quando quiser
+Nos hábitos semanais, a semana é um sucesso quando você atinge sua meta.
+
+LEMBRETES
+Escolha um horário para cada hábito e receba uma notificação, só se você ainda não o marcou naquele dia.
+
+SEQUÊNCIAS, RECORDES E ESTATÍSTICAS
+• Sequência atual e melhor sequência de cada hábito
+• Taxa de conclusão dos últimos 30 dias
+• Um calendário de quadradinhos de 12 semanas: toque em qualquer dia para corrigir
+• Número total de marcações
+
+PRIVADO E OFFLINE
+Sem conta e sem nuvem: seus hábitos ficam no seu celular. Use "Exportar backup" para salvar um arquivo e "Importar backup" para recuperá-lo num celular novo quando quiser.
+
+16 IDIOMAS
+Português, inglês, italiano, espanhol, francês, alemão, russo, turco, polonês, holandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês.
+
+O Spuntella é gratuito e mostra um pequeno banner de anúncio na parte de baixo da tela.
+
+Comece hoje: beber mais água, ler todos os dias, se mexer mais, dormir melhor. Pequenos passos, todos os dias.
+
+RELEASE NOTES (max 500)
+Primeira versão do Spuntella: hábitos diários, em dias escolhidos ou X vezes por semana, marcação com um toque, sequências e recordes, pule um dia sem perder a sequência, calendário de 12 semanas, lembretes, estatísticas, arquivo de backup, 16 idiomas.

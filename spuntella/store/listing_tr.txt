@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Alışkanlık Takibi
+
+SHORT DESCRIPTION (max 80)
+Seriler, hatırlatıcılar ve izin günleriyle alışkanlık takibi, basit, çevrimdışı
+
+FULL DESCRIPTION (max 4000)
+Spuntella basit bir alışkanlık takip uygulamasıdır: bir dokunuşla alışkanlığı işaretle, her gün büyüyen bir seri ve ilerlemeni tek bakışta gösteren bir takvim. Hesap yok, kayıt yok, her şey telefonunda kalır.
+
+GÜNDE BİR DOKUNUŞ
+Uygulamayı aç, yaptığın alışkanlığın yanındaki daireye dokun, bu kadar. Serin büyür ve takvimde o gün yeşile döner.
+
+SERİNİ KAYBETMEDEN BİR GÜNÜ ATLA
+Hasta mısın, yolculukta mısın, yoksa sadece dinlenme günü mü? "Bugünü atla" seçeneğine dokun: o gün sayılmaz ve serin korunur. Bir alışkanlığa uzun bas veya ⋯ düğmesini kullan.
+
+HER GÜN, BAZI GÜNLER VEYA HAFTADA X KEZ
+• Her gün: su iç, kitap oku, vitaminlerini al
+• Sadece bazı günler: pazartesi, çarşamba ve cuma spor salonu
+• Haftada belirli sayıda: haftada 3 kez koş, istediğin zaman
+Haftalık alışkanlıklarda hedefine ulaştığında hafta başarılı sayılır.
+
+HATIRLATICILAR
+Her alışkanlık için bir saat seç ve bildirim al, yalnızca o gün henüz işaretlemediysen.
+
+SERİLER, REKORLAR VE İSTATİSTİKLER
+• Her alışkanlık için mevcut seri ve en iyi seri
+• Son 30 günün tamamlama oranı
+• 12 haftalık kare takvim: düzeltmek için herhangi bir güne dokun
+• Toplam işaretleme sayısı
+
+ÖZEL VE ÇEVRİMDIŞI
+Hesap yok, bulut yok: alışkanlıkların telefonunda kalır. "Yedeği dışa aktar" ile bir dosya kaydet, "Yedeği içe aktar" ile istediğin zaman yeni telefonda geri yükle.
+
+16 DİL
+Türkçe, İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince.
+
+Spuntella ücretsizdir ve ekranın altında küçük bir banner reklam gösterir.
+
+Bugün başla: daha çok su iç, her gün kitap oku, daha fazla hareket et, daha iyi uyu. Küçük adımlar, her gün.
+
+RELEASE NOTES (max 500)
+Spuntella ilk sürüm: her gün, seçili günlerde veya haftada X kez alışkanlıklar, tek dokunuşla işaretleme, seriler ve rekorlar, seriyi kaybetmeden gün atlama, 12 haftalık takvim, hatırlatıcılar, istatistikler, yedek dosyası, 16 dil.

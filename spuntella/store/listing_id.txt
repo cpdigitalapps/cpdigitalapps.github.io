@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Pelacak Kebiasaan
+
+SHORT DESCRIPTION (max 80)
+Pelacak kebiasaan dengan rangkaian, pengingat dan hari libur, simpel dan offline
+
+FULL DESCRIPTION (max 4000)
+Spuntella adalah pelacak kebiasaan yang simpel: satu ketukan untuk mencentang kebiasaan, rangkaian yang bertambah setiap hari, dan kalender yang menampilkan kemajuanmu sekilas. Tanpa akun, tanpa pendaftaran, semuanya tersimpan di ponselmu.
+
+SATU KETUKAN SEHARI
+Buka aplikasi, ketuk lingkaran di samping kebiasaan yang sudah kamu lakukan, selesai. Rangkaianmu bertambah dan hari itu berubah hijau di kalender.
+
+LEWATI SATU HARI TANPA KEHILANGAN RANGKAIAN
+Sakit, bepergian, atau sekadar hari istirahat? Ketuk "Lewati hari ini": hari itu tidak dihitung dan rangkaianmu tetap aman. Tekan lama sebuah kebiasaan atau gunakan tombol ⋯.
+
+SETIAP HARI, HARI TERTENTU, ATAU X KALI SEMINGGU
+• Setiap hari: minum air, membaca, minum vitamin
+• Hanya hari tertentu: gym pada Senin, Rabu, dan Jumat
+• Sekian kali per minggu: lari 3 kali seminggu, kapan saja
+Untuk kebiasaan mingguan, minggu dianggap berhasil saat kamu mencapai targetmu.
+
+PENGINGAT
+Pilih jam untuk setiap kebiasaan dan terima notifikasi, hanya jika hari itu kamu belum mencentangnya.
+
+RANGKAIAN, REKOR, DAN STATISTIK
+• Rangkaian saat ini dan rangkaian terbaik untuk setiap kebiasaan
+• Persentase penyelesaian 30 hari terakhir
+• Kalender kotak 12 minggu: ketuk hari mana pun untuk memperbaikinya
+• Jumlah total centang
+
+PRIVAT DAN OFFLINE
+Tanpa akun dan tanpa cloud: kebiasaanmu tetap di ponselmu. Gunakan "Ekspor cadangan" untuk menyimpan file dan "Impor cadangan" untuk memulihkannya di ponsel baru kapan saja.
+
+16 BAHASA
+Indonesia, Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Vietnam, Jepang, Korea, dan Tionghoa.
+
+Spuntella gratis dan menampilkan iklan banner kecil di bagian bawah layar.
+
+Mulai hari ini: minum lebih banyak air, membaca setiap hari, lebih banyak bergerak, tidur lebih baik. Langkah kecil, setiap hari.
+
+RELEASE NOTES (max 500)
+Versi pertama Spuntella: kebiasaan setiap hari, pada hari pilihan, atau X kali seminggu, centang sekali ketuk, rangkaian dan rekor, lewati sehari tanpa kehilangan rangkaian, kalender 12 minggu, pengingat, statistik, file cadangan, 16 bahasa.

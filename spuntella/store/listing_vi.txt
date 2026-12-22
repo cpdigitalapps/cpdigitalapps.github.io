@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Theo Dõi Thói Quen
+
+SHORT DESCRIPTION (max 80)
+Theo dõi thói quen với chuỗi, nhắc nhở và ngày nghỉ, đơn giản, ngoại tuyến
+
+FULL DESCRIPTION (max 4000)
+Spuntella là ứng dụng theo dõi thói quen đơn giản: một chạm để đánh dấu thói quen, chuỗi tăng lên mỗi ngày và lịch cho bạn thấy tiến trình chỉ trong nháy mắt. Không cần tài khoản, không cần đăng ký, mọi thứ nằm trên điện thoại của bạn.
+
+MỘT CHẠM MỖI NGÀY
+Mở ứng dụng, chạm vào vòng tròn cạnh thói quen bạn đã làm là xong. Chuỗi của bạn tăng lên và ngày đó chuyển sang màu xanh trên lịch.
+
+BỎ QUA MỘT NGÀY MÀ KHÔNG MẤT CHUỖI
+Ốm, đi xa hay chỉ là ngày nghỉ? Chạm "Bỏ qua hôm nay": ngày đó không được tính và chuỗi của bạn vẫn an toàn. Nhấn giữ một thói quen hoặc dùng nút ⋯.
+
+MỖI NGÀY, MỘT SỐ NGÀY HOẶC X LẦN MỖI TUẦN
+• Mỗi ngày: uống nước, đọc sách, uống vitamin
+• Chỉ vài ngày: tập gym thứ Hai, thứ Tư và thứ Sáu
+• Số lần mỗi tuần: chạy bộ 3 lần mỗi tuần, vào lúc nào cũng được
+Với thói quen theo tuần, tuần được tính là thành công khi bạn đạt mục tiêu.
+
+NHẮC NHỞ
+Chọn giờ cho từng thói quen và nhận thông báo, chỉ khi hôm đó bạn chưa đánh dấu.
+
+CHUỖI, KỶ LỤC VÀ THỐNG KÊ
+• Chuỗi hiện tại và chuỗi tốt nhất của từng thói quen
+• Tỷ lệ hoàn thành 30 ngày gần nhất
+• Lịch ô vuông 12 tuần: chạm vào bất kỳ ngày nào để chỉnh sửa
+• Tổng số lần đánh dấu
+
+RIÊNG TƯ VÀ NGOẠI TUYẾN
+Không tài khoản, không đám mây: thói quen của bạn ở lại trên điện thoại. Dùng "Xuất bản sao lưu" để lưu tệp và "Nhập bản sao lưu" để khôi phục trên điện thoại mới bất cứ lúc nào.
+
+16 NGÔN NGỮ
+Tiếng Việt, tiếng Anh, tiếng Ý, tiếng Tây Ban Nha, tiếng Pháp, tiếng Đức, tiếng Bồ Đào Nha, tiếng Nga, tiếng Thổ Nhĩ Kỳ, tiếng Ba Lan, tiếng Hà Lan, tiếng Ukraina, tiếng Indonesia, tiếng Nhật, tiếng Hàn và tiếng Trung.
+
+Spuntella miễn phí và hiển thị một biểu ngữ quảng cáo nhỏ ở cuối màn hình.
+
+Bắt đầu hôm nay: uống nhiều nước hơn, đọc sách mỗi ngày, vận động nhiều hơn, ngủ ngon hơn. Những bước nhỏ, mỗi ngày.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Spuntella: thói quen mỗi ngày, vào ngày chọn hoặc X lần mỗi tuần, đánh dấu một chạm, chuỗi và kỷ lục, bỏ qua một ngày không mất chuỗi, lịch 12 tuần, nhắc nhở, thống kê, tệp sao lưu, 16 ngôn ngữ.

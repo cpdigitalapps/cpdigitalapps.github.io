@@ -1,0 +1,42 @@
+TITLE (max 30)
+Spuntella: Gewoonte Tracker
+
+SHORT DESCRIPTION (max 80)
+Gewoontetracker met reeksen, herinneringen en vrije dagen, eenvoudig en offline
+
+FULL DESCRIPTION (max 4000)
+Spuntella is een eenvoudige gewoontetracker: één tik om een gewoonte af te vinken, een reeks die elke dag groeit en een kalender die je voortgang in één oogopslag toont. Geen account, geen aanmelding, alles blijft op je telefoon.
+
+ÉÉN TIK PER DAG
+Open de app, tik op het rondje naast de gewoonte die je hebt gedaan en klaar. Je reeks groeit en de dag wordt groen in de kalender.
+
+SLA EEN DAG OVER ZONDER JE REEKS TE VERLIEZEN
+Ziek, onderweg of gewoon een rustdag? Tik op "Vandaag overslaan": de dag telt niet mee en je reeks blijft veilig. Houd een gewoonte ingedrukt of gebruik de knop ⋯.
+
+ELKE DAG, OP BEPAALDE DAGEN OF X KEER PER WEEK
+• Elke dag: water drinken, lezen, je vitamines nemen
+• Alleen op bepaalde dagen: sportschool op maandag, woensdag en vrijdag
+• Een aantal keer per week: 3 keer per week hardlopen, wanneer je wilt
+Bij wekelijkse gewoontes is de week geslaagd zodra je je doel haalt.
+
+HERINNERINGEN
+Kies een tijdstip voor elke gewoonte en ontvang een melding, alleen als je die dag nog niet hebt afgevinkt.
+
+REEKSEN, RECORDS EN STATISTIEKEN
+• Huidige en beste reeks voor elke gewoonte
+• Slagingspercentage van de laatste 30 dagen
+• Een vierkantjeskalender van 12 weken: tik op een dag om hem te corrigeren
+• Totaal aantal afvinkmomenten
+
+PRIVÉ EN OFFLINE
+Geen account en geen cloud: je gewoontes blijven op je telefoon. Met "Back-up exporteren" sla je een bestand op en met "Back-up importeren" zet je het op een nieuwe telefoon terug wanneer je wilt.
+
+16 TALEN
+Nederlands, Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees.
+
+Spuntella is gratis en toont onderaan het scherm een kleine banneradvertentie.
+
+Begin vandaag: meer water drinken, elke dag lezen, meer bewegen, beter slapen. Kleine stappen, elke dag.
+
+RELEASE NOTES (max 500)
+Eerste versie van Spuntella: gewoontes elke dag, op gekozen dagen of X keer per week, afvinken met één tik, reeksen en records, een dag overslaan zonder je reeks te verliezen, kalender van 12 weken, herinneringen, statistieken, back-upbestand, 16 talen.
