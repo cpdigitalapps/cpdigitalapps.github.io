@@ -1,0 +1,42 @@
+TITLE:
+Codivo: Pemindai QR & Barcode
+SHORT:
+Pindai kode QR dan barcode offline, cek tautan sebelum dibuka, buat kode QR
+FULL:
+Codivo adalah pemindai kode QR dan barcode yang cepat, sekaligus melindungi Anda dari tautan mencurigakan.
+
+Arahkan kamera ke kode, atau pilih foto dari galeri: Codivo membacanya dalam sekejap dan menampilkan tindakan yang tepat. Sebelum membuka tautan, Codivo memeriksanya dari trik yang paling umum dan memberi tahu persis ke mana tautan itu mengarah.
+
+PINDAI SEMUANYA
+• Kode QR, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 dan Aztec
+• Pindai dari kamera, dari foto, atau bagikan gambar ke Codivo
+• Senter untuk tempat gelap
+• Bekerja offline: tidak perlu internet untuk membaca kode
+
+CEK TAUTAN SEBELUM DIBUKA
+Kode QR di meteran parkir, brosur, dan pesan palsu sering dipakai untuk penipuan. Codivo memeriksa setiap tautan di ponsel Anda dan memperingatkan tentang:
+• situs palsu yang meniru merek terkenal
+• huruf yang mirip dan alamat tersembunyi
+• tautan pendek yang menyembunyikan tujuan sebenarnya
+• unduhan aplikasi dan program
+• koneksi yang tidak aman (http)
+Anda selalu melihat tujuan sebenarnya sebelum membuka. Tidak ada pemeriksaan yang sempurna: buka hanya tautan yang Anda percaya.
+
+TINDAKAN PINTAR
+• Wi-Fi: lihat nama jaringan dan salin kata sandi
+• Kontak: tambahkan ke ponsel dengan satu ketukan
+• Email, telepon, SMS, lokasi peta, teks, dan pencarian web
+
+BUAT KODE QR
+• Teks, tautan, jaringan Wi-Fi, dan kartu kontak
+• Simpan di galeri atau bagikan
+
+RIWAYAT HANYA DI PONSEL ANDA
+• Pencarian, filter, dan favorit
+• Matikan riwayat kapan saja
+• Tanpa akun, tanpa cloud: kode Anda tetap di ponsel
+
+IKLAN YANG ADIL
+Aplikasi ini gratis dengan iklan. Iklan tidak pernah menutupi kamera, dan Anda bisa menonton iklan untuk menghilangkan iklan selama 30 menit.
+
+Kebijakan privasi: https://cpdigitalapps.github.io/codivo/privacy.html

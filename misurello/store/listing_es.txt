@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Nivel de burbuja
+
+SHORT DESCRIPTION (max 80)
+Nivel de burbuja, regla, brújula, sonómetro, linterna y transportador gratis
+
+FULL DESCRIPTION (max 4000)
+Misurello pone 7 herramientas prácticas en tu bolsillo, con pantallas grandes y claras y sin estorbos.
+
+NIVEL DE BURBUJA E INCLINÓMETRO
+• Apoya el móvil plano o de canto para comprobar estantes, marcos y cuadros
+• Ángulo en grados y pendiente en porcentaje
+• Calibración en dos pasos para un cero preciso, bloqueo de la lectura y vibración al nivelar
+
+REGLA
+• Mide objetos pequeños directamente en la pantalla, en centímetros o pulgadas
+• Calíbrala una sola vez con cualquier tarjeta bancaria para máxima precisión
+
+BRÚJULA
+• Encuentra el norte con el rumbo en grados y los 8 puntos cardinales
+
+SONÓMETRO
+• Nivel de ruido en decibelios con mínimo, media y máximo
+• Gráfico en tiempo real y calibración ajustable
+
+LINTERNA
+• Luz del LED de la cámara, estroboscopio y SOS en código Morse
+• Luz de pantalla si el móvil no tiene LED
+
+TRANSPORTADOR
+• Arrastra los dos brazos para medir cualquier ángulo
+
+LUPA
+• Usa la cámara como lupa, con zoom, congelar imagen y luz
+
+POR QUÉ MISURELLO
+• Gratis, funciona sin conexión, sin cuenta
+• Sin anuncios dentro de las herramientas mientras mides
+• Disponible en 16 idiomas
+• No se graba ni se sube nada: sensores, micrófono y cámara se usan solo mientras la herramienta está abierta
+
+Las mediciones son orientativas: el móvil no es un instrumento certificado.
+
+RELEASE NOTES (max 500)
+Primera versión de Misurello: nivel de burbuja, inclinómetro, regla, brújula, sonómetro, linterna, transportador y lupa en una sola app gratuita.

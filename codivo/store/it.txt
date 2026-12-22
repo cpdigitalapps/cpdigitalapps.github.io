@@ -1,0 +1,42 @@
+TITLE:
+Codivo: Lettore QR e Barcode
+SHORT:
+Leggi QR e codici a barre offline, controlla i link prima di aprirli, crea QR
+FULL:
+Codivo è un lettore veloce di codici QR e codici a barre che ti protegge anche dai link sospetti.
+
+Inquadra un codice o scegli una foto dalla galleria: Codivo lo legge in un attimo e ti mostra il pulsante giusto. Prima di aprire un link lo controlla contro i trucchi più comuni e ti dice esattamente dove porta.
+
+LEGGE TUTTO
+• QR, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 e Aztec
+• Dalla fotocamera, da una foto o condividendo un'immagine con Codivo
+• Torcia per i posti bui
+• Funziona offline: non serve internet per leggere i codici
+
+CONTROLLO DEI LINK PRIMA DI APRIRLI
+I QR sui parchimetri, sui volantini e nei falsi messaggi sono spesso usati per le truffe. Codivo controlla ogni link sul telefono e ti avvisa di:
+• siti falsi che imitano marchi famosi
+• lettere simili e indirizzi nascosti
+• link accorciati che nascondono la destinazione vera
+• download di app e programmi
+• collegamenti non sicuri (http)
+Vedi sempre la destinazione vera prima di aprirla. Nessun controllo è perfetto: apri solo link di cui ti fidi.
+
+AZIONI INTELLIGENTI
+• Wi-Fi: vedi il nome della rete e copia la password
+• Contatti: aggiungili alla rubrica con un tocco
+• Email, telefono, SMS, posizioni sulla mappa, testo e ricerca sul web
+
+CREA CODICI QR
+• Testo, link, reti Wi-Fi e biglietti da visita
+• Salvali nella galleria o condividili
+
+CRONOLOGIA SOLO SUL TELEFONO
+• Ricerca, filtri e preferiti
+• Puoi spegnere la cronologia quando vuoi
+• Niente account, niente cloud: i tuoi codici restano sul telefono
+
+PUBBLICITÀ CORRETTA
+L'app è gratuita con pubblicità. La pubblicità non copre mai la fotocamera e puoi guardare un video per togliere la pubblicità per 30 minuti.
+
+Privacy: https://cpdigitalapps.github.io/codivo/privacy.html

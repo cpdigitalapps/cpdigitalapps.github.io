@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Wasserwaage & Tools
+
+SHORT DESCRIPTION (max 80)
+Wasserwaage, Lineal, Kompass, Lärmmesser, Taschenlampe und Winkelmesser gratis
+
+FULL DESCRIPTION (max 4000)
+Misurello packt 7 praktische Werkzeuge in deine Hosentasche, mit großen, klaren Anzeigen und ohne Schnickschnack.
+
+WASSERWAAGE UND NEIGUNGSMESSER
+• Leg das Handy flach hin oder stell es hochkant, um Regale, Rahmen und Bilder zu prüfen
+• Winkel in Grad und Neigung in Prozent
+• Kalibrierung in zwei Schritten für einen genauen Nullpunkt, Messwert sperren, Vibration bei waagerechter Lage
+
+LINEAL
+• Miss kleine Gegenstände direkt auf dem Bildschirm, in Zentimetern oder Zoll
+• Einmal mit einer beliebigen Bankkarte kalibrieren für maximale Genauigkeit
+
+KOMPASS
+• Finde Norden mit Kurs in Grad und den 8 Himmelsrichtungen
+
+SCHALLPEGELMESSER
+• Lautstärke in Dezibel mit Minimum, Durchschnitt und Maximum
+• Live-Diagramm und einstellbare Kalibrierung
+
+TASCHENLAMPE
+• Licht der Kamera-LED, Stroboskop und SOS im Morsecode
+• Bildschirmlicht, wenn das Handy keine LED hat
+
+WINKELMESSER
+• Zieh die beiden Schenkel, um jeden Winkel zu messen
+
+LUPE
+• Nutze die Kamera als Vergrößerungsglas, mit Zoom, Standbild und Licht
+
+WARUM MISURELLO
+• Kostenlos, funktioniert offline, kein Konto nötig
+• Keine Werbung in den Werkzeugen, während du misst
+• In 16 Sprachen verfügbar
+• Nichts wird aufgezeichnet oder hochgeladen: Sensoren, Mikrofon und Kamera werden nur genutzt, solange das Werkzeug geöffnet ist
+
+Die Messwerte sind Richtwerte: Das Handy ist kein zertifiziertes Messgerät.
+
+RELEASE NOTES (max 500)
+Erste Version von Misurello: Wasserwaage, Neigungsmesser, Lineal, Kompass, Schallpegelmesser, Taschenlampe, Winkelmesser und Lupe in einer kostenlosen App.

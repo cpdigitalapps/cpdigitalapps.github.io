@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Livella e Attrezzi
+
+SHORT DESCRIPTION (max 80)
+Livella a bolla, righello, bussola, fonometro, torcia e goniometro, gratis
+
+FULL DESCRIPTION (max 4000)
+Misurello ti mette in tasca 7 attrezzi utili, con schermate grandi e chiare.
+
+LIVELLA A BOLLA E INCLINOMETRO
+• Telefono in piano o in piedi per controllare mensole, cornici e quadri
+• Angolo in gradi e pendenza in percentuale
+• Calibrazione in due passi per uno zero preciso, blocco della misura, vibrazione quando è in bolla
+
+RIGHELLO
+• Misura piccoli oggetti direttamente sullo schermo, in centimetri o pollici
+• Calibralo una volta con una carta bancomat per la massima precisione
+
+BUSSOLA
+• Trova il nord con i gradi e gli 8 punti cardinali
+
+FONOMETRO
+• Rumore in decibel con minimo, media e massimo
+• Grafico dal vivo e calibrazione regolabile
+
+TORCIA
+• Luce del LED della fotocamera, lampeggio e SOS in codice Morse
+• Luce dallo schermo se il telefono non ha il LED
+
+GONIOMETRO
+• Trascina i due bracci per misurare qualsiasi angolo
+
+LENTE
+• Usa la fotocamera come lente d'ingrandimento, con zoom, foto ferma e luce
+
+PERCHÉ MISURELLO
+• Gratis, funziona senza internet, nessun account
+• Nessuna pubblicità dentro gli attrezzi mentre misuri
+• In 16 lingue
+• Niente viene registrato o inviato: sensori, microfono e fotocamera si usano solo mentre l'attrezzo è aperto
+
+Le misure sono indicative: il telefono non è uno strumento certificato.
+
+RELEASE NOTES (max 500)
+Prima versione di Misurello: livella, inclinometro, righello, bussola, fonometro, torcia, goniometro e lente in un'unica app gratuita.

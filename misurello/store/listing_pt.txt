@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Nível de Bolha
+
+SHORT DESCRIPTION (max 80)
+Nível de bolha, régua, bússola, decibelímetro, lanterna e transferidor grátis
+
+FULL DESCRIPTION (max 4000)
+O Misurello coloca 7 ferramentas úteis no seu bolso, com telas grandes e claras e sem poluição visual.
+
+NÍVEL DE BOLHA E INCLINÔMETRO
+• Deite o celular de lado ou apoie-o em pé para conferir prateleiras, molduras e quadros
+• Ângulo em graus e inclinação em porcentagem
+• Calibração em dois passos para um zero preciso, trava da leitura e vibração quando estiver nivelado
+
+RÉGUA
+• Meça objetos pequenos direto na tela, em centímetros ou polegadas
+• Calibre uma única vez com qualquer cartão de banco para máxima precisão
+
+BÚSSOLA
+• Encontre o norte com a direção em graus e os 8 pontos cardeais
+
+DECIBELÍMETRO
+• Nível de ruído em decibéis com mínimo, média e máximo
+• Gráfico ao vivo e calibração ajustável
+
+LANTERNA
+• Luz do LED da câmera, estroboscópio e SOS em código Morse
+• Luz da tela quando o celular não tem LED
+
+TRANSFERIDOR
+• Arraste os dois braços para medir qualquer ângulo
+
+LUPA
+• Use a câmera como lupa, com zoom, congelar imagem e luz
+
+POR QUE MISURELLO
+• Grátis, funciona offline, sem conta
+• Sem anúncios dentro das ferramentas enquanto você mede
+• Disponível em 16 idiomas
+• Nada é gravado nem enviado: sensores, microfone e câmera só são usados enquanto a ferramenta está aberta
+
+As medições são indicativas: o celular não é um instrumento certificado.
+
+RELEASE NOTES (max 500)
+Primeira versão do Misurello: nível de bolha, inclinômetro, régua, bússola, decibelímetro, lanterna, transferidor e lupa em um único app gratuito.

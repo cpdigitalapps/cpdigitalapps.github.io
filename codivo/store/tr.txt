@@ -1,0 +1,42 @@
+TITLE:
+Codivo: QR ve Barkod Okuyucu
+SHORT:
+QR ve barkodları internetsiz tarayın, bağlantıları kontrol edin, QR oluşturun
+FULL:
+Codivo, sizi şüpheli bağlantılardan da koruyan hızlı bir QR kod ve barkod tarayıcısıdır.
+
+Kamerayı bir koda doğrultun ya da galerinizden bir fotoğraf seçin: Codivo kodu anında okur ve doğru işlemi gösterir. Bir bağlantıyı açmadan önce en yaygın hilelere karşı kontrol eder ve bağlantının tam olarak nereye gittiğini söyler.
+
+HER ŞEYİ TARAYIN
+• QR kodlar, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 ve Aztec
+• Kameradan, fotoğraftan tarayın veya bir görseli Codivo ile paylaşın
+• Karanlık yerler için el feneri
+• Çevrimdışı çalışır: kod okumak için internet gerekmez
+
+AÇMADAN ÖNCE BAĞLANTI KONTROLÜ
+Otoparklardaki, broşürlerdeki ve sahte mesajlardaki QR kodlar çoğu zaman dolandırıcılıkta kullanılır. Codivo her bağlantıyı telefonunuzda kontrol eder ve şunlar için sizi uyarır:
+• ünlü markaları taklit eden sahte siteler
+• birbirine benzeyen harfler ve gizli adresler
+• gerçek hedefi saklayan kısaltılmış bağlantılar
+• uygulama ve program indirmeleri
+• güvenli olmayan bağlantılar (http)
+Açmadan önce her zaman gerçek hedefi görürsünüz. Hiçbir kontrol kusursuz değildir: yalnızca güvendiğiniz bağlantıları açın.
+
+AKILLI İŞLEMLER
+• Wi-Fi: ağ adını görün ve şifreyi kopyalayın
+• Kişiler: tek dokunuşla telefonunuza ekleyin
+• E-posta, telefon, SMS, harita konumları, metin ve web araması
+
+QR KOD OLUŞTURUN
+• Metin, bağlantılar, Wi-Fi ağları ve kişi kartları
+• Galerinize kaydedin veya paylaşın
+
+GEÇMİŞ YALNIZCA TELEFONUNUZDA
+• Arama, filtreler ve favoriler
+• Geçmişi istediğiniz zaman kapatın
+• Hesap yok, bulut yok: kodlarınız telefonunuzda kalır
+
+ADİL REKLAMLAR
+Uygulama reklamlarla ücretsizdir. Reklamlar kamerayı asla kapatmaz ve bir reklam izleyerek 30 dakika boyunca reklamları kaldırabilirsiniz.
+
+Gizlilik politikası: https://cpdigitalapps.github.io/codivo/privacy.html

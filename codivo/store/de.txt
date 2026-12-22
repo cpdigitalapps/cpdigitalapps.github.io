@@ -1,0 +1,42 @@
+TITLE:
+Codivo: QR-Scanner & Barcode
+SHORT:
+QR-Codes und Barcodes offline scannen, Links prüfen, eigene QR-Codes erstellen
+FULL:
+Codivo ist ein schneller Scanner für QR-Codes und Barcodes, der dich außerdem vor verdächtigen Links schützt.
+
+Richte die Kamera auf einen Code oder wähle ein Foto aus deiner Galerie: Codivo liest ihn sofort und zeigt die passende Aktion. Bevor ein Link geöffnet wird, prüft Codivo ihn auf die häufigsten Tricks und zeigt dir genau, wohin er führt.
+
+ALLES SCANNEN
+• QR-Codes, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 und Aztec
+• Scannen mit der Kamera, aus einem Foto oder ein Bild mit Codivo teilen
+• Taschenlampe für dunkle Orte
+• Funktioniert offline: Zum Lesen von Codes ist kein Internet nötig
+
+LINK-PRÜFUNG VOR DEM ÖFFNEN
+QR-Codes auf Parkautomaten, Flyern und gefälschten Nachrichten werden oft für Betrug genutzt. Codivo prüft jeden Link auf deinem Handy und warnt dich vor:
+• gefälschten Seiten, die bekannte Marken nachahmen
+• ähnlich aussehenden Buchstaben und versteckten Adressen
+• Kurzlinks, die das echte Ziel verbergen
+• Downloads von Apps und Programmen
+• nicht sicheren Verbindungen (http)
+Du siehst immer das echte Ziel, bevor du es öffnest. Keine Prüfung ist perfekt: Öffne nur Links, denen du vertraust.
+
+INTELLIGENTE AKTIONEN
+• WLAN: Netzwerkname ansehen und Passwort kopieren
+• Kontakte: mit einem Tipp zum Handy hinzufügen
+• E-Mail, Telefon, SMS, Orte auf der Karte, Text und Websuche
+
+QR-CODES ERSTELLEN
+• Text, Links, WLAN-Netzwerke und Kontaktkarten
+• In der Galerie speichern oder teilen
+
+VERLAUF NUR AUF DEINEM HANDY
+• Suche, Filter und Favoriten
+• Verlauf jederzeit ausschaltbar
+• Kein Konto, keine Cloud: Deine Codes bleiben auf deinem Handy
+
+FAIRE WERBUNG
+Die App ist kostenlos mit Werbung. Anzeigen verdecken nie die Kamera, und du kannst eine Anzeige ansehen, um 30 Minuten lang keine Werbung zu sehen.
+
+Datenschutzerklärung: https://cpdigitalapps.github.io/codivo/privacy.html

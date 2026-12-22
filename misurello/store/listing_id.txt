@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Waterpass & Alat
+
+SHORT DESCRIPTION (max 80)
+Waterpass, penggaris, kompas, pengukur suara, senter dan busur derajat, gratis
+
+FULL DESCRIPTION (max 4000)
+Misurello menaruh 7 alat praktis di saku Anda, dengan layar besar yang jelas dan tanpa tampilan berantakan.
+
+WATERPASS DAN PENGUKUR KEMIRINGAN
+• Letakkan ponsel datar atau berdiri di sisinya untuk memeriksa rak, bingkai, dan lukisan
+• Sudut dalam derajat dan kemiringan dalam persen
+• Kalibrasi dua langkah untuk nol yang presisi, kunci hasil ukur, getar saat sudah rata
+
+PENGGARIS
+• Ukur benda kecil langsung di layar, dalam sentimeter atau inci
+• Kalibrasi sekali dengan kartu bank apa pun untuk akurasi maksimal
+
+KOMPAS
+• Temukan arah utara dengan arah dalam derajat dan 8 mata angin
+
+PENGUKUR SUARA
+• Tingkat kebisingan dalam desibel dengan nilai minimum, rata-rata, dan maksimum
+• Grafik langsung dan kalibrasi yang dapat diatur
+
+SENTER
+• Cahaya LED kamera, strobo, dan SOS dalam kode Morse
+• Cahaya layar jika ponsel tidak punya LED
+
+BUSUR DERAJAT
+• Geser dua lengan untuk mengukur sudut apa pun
+
+KACA PEMBESAR
+• Gunakan kamera sebagai kaca pembesar, dengan zoom, bekukan gambar, dan lampu
+
+MENGAPA MISURELLO
+• Gratis, bekerja offline, tanpa akun
+• Tidak ada iklan di dalam alat saat Anda mengukur
+• Tersedia dalam 16 bahasa
+• Tidak ada yang direkam atau diunggah: sensor, mikrofon, dan kamera hanya dipakai selama alat terbuka
+
+Hasil pengukuran bersifat perkiraan: ponsel bukan alat ukur bersertifikat.
+
+RELEASE NOTES (max 500)
+Rilis pertama Misurello: waterpass, pengukur kemiringan, penggaris, kompas, pengukur suara, senter, busur derajat, dan kaca pembesar dalam satu aplikasi gratis.

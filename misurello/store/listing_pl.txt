@@ -1,0 +1,45 @@
+TITLE (max 30)
+Misurello: Poziomica
+
+SHORT DESCRIPTION (max 80)
+Poziomica, linijka, kompas, decybelomierz, latarka i kątomierz za darmo
+
+FULL DESCRIPTION (max 4000)
+Misurello mieści w Twojej kieszeni 7 przydatnych narzędzi, z dużymi, czytelnymi ekranami i bez zbędnych dodatków.
+
+POZIOMICA I KĄTOMIERZ NACHYLENIA
+• Połóż telefon płasko lub ustaw na krawędzi, aby sprawdzić półki, ramki i obrazy
+• Kąt w stopniach i nachylenie w procentach
+• Dwuetapowa kalibracja dla dokładnego zera, blokada odczytu, wibracja przy ustawieniu w poziomie
+
+LINIJKA
+• Mierz małe przedmioty bezpośrednio na ekranie, w centymetrach lub calach
+• Skalibruj ją raz za pomocą dowolnej karty płatniczej, by uzyskać maksymalną dokładność
+
+KOMPAS
+• Znajdź północ dzięki kierunkowi w stopniach i 8 stronom świata
+
+DECYBELOMIERZ
+• Poziom hałasu w decybelach z wartością minimalną, średnią i maksymalną
+• Wykres na żywo i regulowana kalibracja
+
+LATARKA
+• Światło diody LED aparatu, stroboskop i SOS alfabetem Morse'a
+• Światło z ekranu, gdy telefon nie ma diody LED
+
+KĄTOMIERZ
+• Przeciągnij dwa ramiona, aby zmierzyć dowolny kąt
+
+LUPA
+• Użyj aparatu jako szkła powiększającego: zoom, zatrzymanie obrazu i światło
+
+DLACZEGO MISURELLO
+• Za darmo, działa offline, bez konta
+• Bez reklam wewnątrz narzędzi podczas pomiaru
+• Dostępna w 16 językach
+• Nic nie jest nagrywane ani wysyłane: czujniki, mikrofon i aparat są używane tylko, gdy narzędzie jest otwarte
+
+Pomiary mają charakter orientacyjny: telefon nie jest certyfikowanym przyrządem.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Misurello: poziomica, kątomierz nachylenia, linijka, kompas, decybelomierz, latarka, kątomierz i lupa w jednej darmowej aplikacji.
