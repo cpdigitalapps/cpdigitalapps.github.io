@@ -1,0 +1,42 @@
+TITLE:
+Codivo: QR & Barcode Scanner
+SHORT:
+Scan QR codes and barcodes offline, check links before opening, create QR codes
+FULL:
+Codivo is a fast QR code and barcode scanner that also protects you from suspicious links.
+
+Point the camera at a code, or pick a photo from your gallery: Codivo reads it in a moment and shows the right action. Before opening a link, it checks it for the most common tricks and tells you exactly where it goes.
+
+SCAN EVERYTHING
+• QR codes, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 and Aztec
+• Scan from the camera, from a photo, or share an image with Codivo
+• Torch for dark places
+• Works offline: no internet needed to read codes
+
+LINK CHECK BEFORE YOU OPEN
+QR codes on parking meters, flyers and fake messages are often used for scams. Codivo checks every link on your phone and warns you about:
+• fake sites that imitate famous brands
+• look-alike letters and hidden addresses
+• short links that hide the real destination
+• app and program downloads
+• connections that are not secure (http)
+You always see the real destination before opening it. No check is perfect: open only links you trust.
+
+SMART ACTIONS
+• Wi-Fi: see the network name and copy the password
+• Contacts: add them to your phone in one tap
+• Email, phone, SMS, map locations, text and web search
+
+CREATE QR CODES
+• Text, links, Wi-Fi networks and contact cards
+• Save them in your gallery or share them
+
+HISTORY ON YOUR PHONE ONLY
+• Search, filters and favorites
+• Turn history off whenever you want
+• No account, no cloud: your codes stay on your phone
+
+FAIR ADS
+The app is free with ads. Ads never cover the camera, and you can watch an ad to remove ads for 30 minutes.
+
+Privacy policy: https://cpdigitalapps.github.io/codivo/privacy.html

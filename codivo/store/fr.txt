@@ -1,0 +1,42 @@
+TITLE:
+Codivo: Scanner QR Code
+SHORT:
+Scannez QR codes et codes-barres hors ligne, vérifiez les liens, créez des QR
+FULL:
+Codivo est un scanner rapide de QR codes et de codes-barres qui vous protège aussi des liens suspects.
+
+Pointez la caméra vers un code, ou choisissez une photo dans votre galerie : Codivo le lit en un instant et propose l'action adaptée. Avant d'ouvrir un lien, il le vérifie à la recherche des pièges les plus courants et vous indique exactement où il mène.
+
+SCANNEZ TOUT
+• QR codes, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 et Aztec
+• Scannez avec la caméra, depuis une photo, ou partagez une image avec Codivo
+• Lampe torche pour les endroits sombres
+• Fonctionne hors ligne : pas besoin d'internet pour lire les codes
+
+VÉRIFICATION DES LIENS AVANT OUVERTURE
+Les QR codes sur les horodateurs, les prospectus et les faux messages servent souvent aux arnaques. Codivo vérifie chaque lien sur votre téléphone et vous avertit en cas de :
+• faux sites imitant des marques célèbres
+• lettres qui se ressemblent et adresses cachées
+• liens raccourcis qui masquent la vraie destination
+• téléchargements d'applications et de programmes
+• connexions non sécurisées (http)
+Vous voyez toujours la vraie destination avant de l'ouvrir. Aucune vérification n'est parfaite : n'ouvrez que des liens de confiance.
+
+ACTIONS INTELLIGENTES
+• Wi-Fi : voyez le nom du réseau et copiez le mot de passe
+• Contacts : ajoutez-les à votre téléphone en un geste
+• E-mail, téléphone, SMS, lieux sur la carte, texte et recherche web
+
+CRÉEZ DES QR CODES
+• Texte, liens, réseaux Wi-Fi et fiches de contact
+• Enregistrez-les dans votre galerie ou partagez-les
+
+HISTORIQUE UNIQUEMENT SUR VOTRE TÉLÉPHONE
+• Recherche, filtres et favoris
+• Désactivez l'historique quand vous voulez
+• Pas de compte, pas de cloud : vos codes restent sur votre téléphone
+
+PUBLICITÉ RESPECTUEUSE
+L'application est gratuite avec des publicités. Elles ne couvrent jamais la caméra, et vous pouvez regarder une publicité pour supprimer les pubs pendant 30 minutes.
+
+Politique de confidentialité : https://cpdigitalapps.github.io/codivo/privacy.html

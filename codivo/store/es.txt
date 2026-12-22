@@ -1,0 +1,42 @@
+TITLE:
+Codivo: Escáner QR y Barras
+SHORT:
+Escanea QR y códigos de barras sin internet, revisa enlaces y crea tus QR
+FULL:
+Codivo es un escáner rápido de códigos QR y códigos de barras que además te protege de enlaces sospechosos.
+
+Apunta la cámara a un código, o elige una foto de tu galería: Codivo lo lee al instante y te muestra la acción adecuada. Antes de abrir un enlace, lo analiza en busca de los trucos más comunes y te dice exactamente adónde lleva.
+
+ESCANEA TODO
+• Códigos QR, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 y Aztec
+• Escanea con la cámara, desde una foto o comparte una imagen con Codivo
+• Linterna para lugares oscuros
+• Funciona sin conexión: no necesitas internet para leer códigos
+
+REVISIÓN DE ENLACES ANTES DE ABRIR
+Los códigos QR en parquímetros, folletos y mensajes falsos se usan a menudo para estafas. Codivo revisa cada enlace en tu teléfono y te avisa de:
+• sitios falsos que imitan marcas famosas
+• letras parecidas y direcciones ocultas
+• enlaces acortados que esconden el destino real
+• descargas de aplicaciones y programas
+• conexiones no seguras (http)
+Siempre ves el destino real antes de abrirlo. Ninguna revisión es perfecta: abre solo enlaces de confianza.
+
+ACCIONES INTELIGENTES
+• Wi-Fi: mira el nombre de la red y copia la contraseña
+• Contactos: añádelos al teléfono con un toque
+• Correo, teléfono, SMS, ubicaciones en el mapa, texto y búsqueda web
+
+CREA CÓDIGOS QR
+• Texto, enlaces, redes Wi-Fi y tarjetas de contacto
+• Guárdalos en tu galería o compártelos
+
+HISTORIAL SOLO EN TU TELÉFONO
+• Búsqueda, filtros y favoritos
+• Desactiva el historial cuando quieras
+• Sin cuenta ni nube: tus códigos se quedan en tu teléfono
+
+PUBLICIDAD JUSTA
+La app es gratis con anuncios. Los anuncios nunca tapan la cámara, y puedes ver un anuncio para quitar la publicidad durante 30 minutos.
+
+Política de privacidad: https://cpdigitalapps.github.io/codivo/privacy.html

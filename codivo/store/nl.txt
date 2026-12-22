@@ -1,0 +1,42 @@
+TITLE:
+Codivo: QR-scanner & barcode
+SHORT:
+Scan QR-codes en barcodes offline, check links voor het openen, maak QR-codes
+FULL:
+Codivo is een snelle QR-scanner en barcodescanner die je ook beschermt tegen verdachte links.
+
+Richt de camera op een code of kies een foto uit je galerij: Codivo leest de code in een oogwenk en toont de juiste actie. Voordat een link opent, controleert Codivo hem op de meest voorkomende trucs en laat precies zien waar hij naartoe leidt.
+
+SCAN ALLES
+• QR-codes, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 en Aztec
+• Scan met de camera, vanuit een foto, of deel een afbeelding met Codivo
+• Zaklamp voor donkere plekken
+• Werkt offline: geen internet nodig om codes te lezen
+
+LINKCONTROLE VOOR JE OPENT
+QR-codes op parkeermeters, flyers en nepberichten worden vaak gebruikt voor oplichting. Codivo controleert elke link op je telefoon en waarschuwt je voor:
+• nepsites die bekende merken nabootsen
+• letters die erop lijken en verborgen adressen
+• korte links die de echte bestemming verbergen
+• downloads van apps en programma's
+• onveilige verbindingen (http)
+Je ziet altijd de echte bestemming voordat je opent. Geen enkele controle is perfect: open alleen links die je vertrouwt.
+
+SLIMME ACTIES
+• Wi-Fi: bekijk de netwerknaam en kopieer het wachtwoord
+• Contacten: voeg ze met één tik toe aan je telefoon
+• E-mail, telefoon, sms, kaartlocaties, tekst en zoeken op het web
+
+MAAK QR-CODES
+• Tekst, links, wifi-netwerken en visitekaartjes
+• Bewaar ze in je galerij of deel ze
+
+GESCHIEDENIS ALLEEN OP JE TELEFOON
+• Zoeken, filters en favorieten
+• Zet de geschiedenis uit wanneer je wilt
+• Geen account, geen cloud: je codes blijven op je telefoon
+
+EERLIJKE ADVERTENTIES
+De app is gratis met advertenties. Advertenties bedekken nooit de camera en je kunt een advertentie bekijken om 30 minuten zonder advertenties te scannen.
+
+Privacybeleid: https://cpdigitalapps.github.io/codivo/privacy.html

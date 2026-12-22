@@ -1,0 +1,42 @@
+TITLE:
+Codivo: Quét mã QR & vạch
+SHORT:
+Quét mã QR và mã vạch ngoại tuyến, kiểm tra liên kết trước khi mở, tạo mã QR
+FULL:
+Codivo là ứng dụng quét mã QR và mã vạch nhanh, đồng thời bảo vệ bạn khỏi các liên kết đáng ngờ.
+
+Hướng camera vào mã hoặc chọn ảnh từ thư viện: Codivo đọc ngay lập tức và hiển thị thao tác phù hợp. Trước khi mở liên kết, ứng dụng kiểm tra các thủ đoạn phổ biến nhất và cho bạn biết chính xác liên kết dẫn đến đâu.
+
+QUÉT MỌI LOẠI MÃ
+• Mã QR, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 và Aztec
+• Quét bằng camera, từ ảnh, hoặc chia sẻ hình ảnh tới Codivo
+• Đèn pin cho nơi tối
+• Hoạt động ngoại tuyến: không cần internet để đọc mã
+
+KIỂM TRA LIÊN KẾT TRƯỚC KHI MỞ
+Mã QR trên máy thu phí đỗ xe, tờ rơi và tin nhắn giả thường bị dùng để lừa đảo. Codivo kiểm tra mọi liên kết ngay trên điện thoại và cảnh báo bạn về:
+• trang web giả mạo các thương hiệu nổi tiếng
+• chữ cái giống nhau và địa chỉ bị ẩn
+• liên kết rút gọn che giấu đích đến thật
+• tải xuống ứng dụng và chương trình
+• kết nối không an toàn (http)
+Bạn luôn thấy đích đến thật trước khi mở. Không có cách kiểm tra nào hoàn hảo: chỉ mở những liên kết bạn tin tưởng.
+
+THAO TÁC THÔNG MINH
+• Wi-Fi: xem tên mạng và sao chép mật khẩu
+• Danh bạ: thêm vào điện thoại chỉ với một lần chạm
+• Email, điện thoại, SMS, vị trí bản đồ, văn bản và tìm kiếm web
+
+TẠO MÃ QR
+• Văn bản, liên kết, mạng Wi-Fi và danh thiếp
+• Lưu vào thư viện hoặc chia sẻ
+
+LỊCH SỬ CHỈ NẰM TRONG ĐIỆN THOẠI
+• Tìm kiếm, bộ lọc và mục yêu thích
+• Tắt lịch sử bất cứ lúc nào
+• Không cần tài khoản, không có đám mây: mã của bạn ở lại trên điện thoại
+
+QUẢNG CÁO CÔNG BẰNG
+Ứng dụng miễn phí có quảng cáo. Quảng cáo không bao giờ che camera, và bạn có thể xem một quảng cáo để tắt quảng cáo trong 30 phút.
+
+Chính sách quyền riêng tư: https://cpdigitalapps.github.io/codivo/privacy.html

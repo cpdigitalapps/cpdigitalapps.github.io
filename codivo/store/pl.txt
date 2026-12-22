@@ -1,0 +1,42 @@
+TITLE:
+Codivo: Skaner QR i Kodów
+SHORT:
+Skanuj kody QR i kreskowe offline, sprawdzaj linki, twórz własne kody QR
+FULL:
+Codivo to szybki skaner kodów QR i kodów kreskowych, który dodatkowo chroni przed podejrzanymi linkami.
+
+Skieruj aparat na kod albo wybierz zdjęcie z galerii: Codivo odczyta go w chwili i pokaże odpowiednią akcję. Przed otwarciem linku sprawdzi go pod kątem najczęstszych sztuczek i powie dokładnie, dokąd prowadzi.
+
+SKANUJ WSZYSTKO
+• Kody QR, EAN, UPC, Code 128, Code 39, Code 93, ITF, Codabar, Data Matrix, PDF417 i Aztec
+• Skanuj aparatem, ze zdjęcia lub udostępnij obraz aplikacji Codivo
+• Latarka do ciemnych miejsc
+• Działa offline: do odczytu kodów nie potrzeba internetu
+
+SPRAWDZANIE LINKÓW PRZED OTWARCIEM
+Kody QR na parkomatach, ulotkach i w fałszywych wiadomościach często służą do oszustw. Codivo sprawdza każdy link na telefonie i ostrzega przed:
+• fałszywymi stronami udającymi znane marki
+• podobnie wyglądającymi literami i ukrytymi adresami
+• skróconymi linkami, które ukrywają prawdziwy cel
+• pobieraniem aplikacji i programów
+• niezabezpieczonymi połączeniami (http)
+Zawsze widzisz prawdziwy adres docelowy przed otwarciem. Żadne sprawdzanie nie jest idealne: otwieraj tylko linki, którym ufasz.
+
+INTELIGENTNE AKCJE
+• Wi-Fi: zobacz nazwę sieci i skopiuj hasło
+• Kontakty: dodaj je do telefonu jednym dotknięciem
+• E-mail, telefon, SMS, lokalizacje na mapie, tekst i wyszukiwanie w sieci
+
+TWÓRZ KODY QR
+• Tekst, linki, sieci Wi-Fi i wizytówki kontaktów
+• Zapisz w galerii lub udostępnij
+
+HISTORIA TYLKO NA TWOIM TELEFONIE
+• Wyszukiwanie, filtry i ulubione
+• Wyłącz historię, kiedy chcesz
+• Bez konta i chmury: Twoje kody zostają na telefonie
+
+UCZCIWE REKLAMY
+Aplikacja jest darmowa z reklamami. Reklamy nigdy nie zasłaniają aparatu, a po obejrzeniu reklamy możesz wyłączyć reklamy na 30 minut.
+
+Polityka prywatności: https://cpdigitalapps.github.io/codivo/privacy.html
