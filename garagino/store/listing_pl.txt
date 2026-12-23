@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Serwis Auta i Moto
+
+SHORT DESCRIPTION (max 80)
+Przypomnienia o serwisie wg daty lub km, z kosztami pojazdu, bez internetu
+
+FULL DESCRIPTION (max 4000)
+Garagino to prosty dziennik serwisowy dla Twoich samochodów i motocykli. Przypomina, kiedy przypada przegląd okresowy, wymiana oleju, opon, badanie techniczne, podatek lub ubezpieczenie (OC/AC), i zbiera wszystkie wydatki na pojazdy w jednym miejscu. Bez konta i rejestracji: wszystko zostaje w Twoim telefonie.
+
+WSZYSTKIE TWOJE POJAZDY
+Dodaj dowolną liczbę samochodów i motocykli, każdy z własną nazwą, numerem rejestracyjnym, przebiegiem i przypomnieniami. Przełączaj się między nimi jednym dotknięciem.
+
+PRZYPOMNIENIA WG DATY LUB PRZEBIEGU
+Twórz przypomnienia o serwisie, wymianie oleju, oponach, badaniu technicznym, podatku, ubezpieczeniu, hamulcach, akumulatorze i pasku rozrządu. Każde przypomnienie może mieć datę, przebieg lub oba warunki: liczy się ten, który nastąpi pierwszy. Jedno dotknięcie „Podstawowe przypomnienia” doda te najczęstsze.
+
+SZACOWANA DATA NA PODSTAWIE TWOICH KILOMETRÓW
+Wpisz stan licznika przy zapisie wydatku, a Garagino nauczy się, ile kilometrów dziennie jeździsz. Następnie oszacuje, kiedy osiągniesz przebieg z przypomnienia, żebyś mógł zaplanować wizytę w warsztacie. Pomarańczowy oznacza termin w ciągu 30 dni lub 1000 km, czerwony oznacza przeterminowane.
+
+GOTOWE: JEDNO DOTKNIĘCIE I WSZYSTKO SIĘ AKTUALIZUJE
+Gdy praca jest wykonana, dotknij „Gotowe”. Garagino zapisze wydatek i samo ustawi następny termin zgodnie z wybranym odstępem.
+
+DZIENNIK WYDATKÓW
+Zapisuj paliwo (z litrami), naprawy, mycie, parkowanie i opłaty drogowe oraz wszystko inne. Dodaj notatkę, na przykład nazwę warsztatu lub wymienione części. Filtruj według pojazdu i roku.
+
+KOSZTY W JEDNYM MIEJSCU
+• Suma wydatków według kategorii i roku
+• Koszt na kilometr lub milę
+• Średnie spalanie na 100 km
+• Liczba wpisów
+
+POWIADOMIENIA
+Codzienne powiadomienie w telefonie zaczyna się 14 dni przed terminem, dzięki czemu nie zapomnisz o badaniu technicznym ani o odnowieniu ubezpieczenia.
+
+JEDNOSTKI I WALUTA
+Wybierz kilometry lub mile oraz własną walutę.
+
+PRYWATNIE I BEZ INTERNETU
+Bez konta i bez chmury: Twoje dane zostają w telefonie. Zapisz plik kopii zapasowej i przywróć go na nowym telefonie, kiedy zechcesz.
+
+16 JĘZYKÓW
+Polski, angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, holenderski, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński.
+
+Garagino jest bezpłatne i pokazuje mały baner reklamowy. Jeśli wolisz, możesz obejrzeć opcjonalną reklamę i przez godzinę nie widzieć reklam pełnoekranowych.
+
+Dbaj o swój samochód i motocykl: dodaj pojazd już dziś, a Garagino zapamięta terminy za Ciebie.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Garagino: wiele samochodów i motocykli, przypomnienia wg daty lub przebiegu, szacowana data z Twoich kilometrów, „Gotowe” ustawia następny termin, dziennik wydatków, koszty wg kategorii i roku, spalanie, codzienne powiadomienia, kopia zapasowa, 16 języków.

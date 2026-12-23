@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Araç Bakım Takibi
+
+SHORT DESCRIPTION (max 80)
+Tarihe veya km'ye göre bakım hatırlatıcı, masraf takibi, internetsiz ve ücretsiz
+
+FULL DESCRIPTION (max 4000)
+Garagino, arabalarınız ve motosikletleriniz için basit bir bakım defteridir. Periyodik bakım, yağ değişimi, lastikler, muayene, MTV veya sigorta zamanı geldiğinde sizi uyarır ve araçlarınızla ilgili tüm masrafları tek yerde tutar. Hesap yok, kayıt yok: her şey telefonunuzda kalır.
+
+TÜM ARAÇLARINIZ
+İstediğiniz kadar araba ve motosiklet ekleyin; her birinin kendi adı, plakası, kilometre sayacı ve hatırlatıcıları olur. Aralarında tek dokunuşla geçiş yapın.
+
+TARİHE VEYA KİLOMETREYE GÖRE HATIRLATICILAR
+Periyodik bakım, yağ değişimi, lastik, muayene, MTV, sigorta, fren, akü ve triger kayışı için hatırlatıcı oluşturun. Her hatırlatıcının bir tarihi, bir kilometresi ya da ikisi birden olabilir: hangisi önce gelirse o geçerlidir. "Temel hatırlatıcılar" düğmesine dokunmak yaygın olanları sizin için ekler.
+
+KİLOMETRENİZE GÖRE TAHMİNİ TARİH
+Bir masraf kaydederken kilometre sayacını yazın; Garagino günde kaç kilometre yaptığınızı öğrenir. Sonra hatırlatıcının kilometresine hangi tarihte ulaşacağınızı tahmin eder, böylece önceden plan yapabilirsiniz. Turuncu, 30 gün veya 1000 km içinde zamanı geleceği; kırmızı ise geçtiği anlamına gelir.
+
+TAMAMLANDI: TEK DOKUNUŞ, HER ŞEY GÜNCELLENİR
+İş bittiğinde "Tamamlandı"ya dokunun. Garagino masrafı kaydeder ve seçtiğiniz aralığa göre bir sonraki tarihi kendisi belirler.
+
+MASRAF DEFTERİ
+Yakıtı (litreyle), onarımları, yıkamayı, otopark ve geçiş ücretlerini ve diğer her şeyi kaydedin. Servis adı veya değişen parçalar gibi bir not ekleyin. Araca ve yıla göre filtreleyin.
+
+MASRAFLAR TEK BAKIŞTA
+• Kategoriye ve yıla göre toplam harcama
+• Kilometre veya mil başına maliyet
+• 100 km'de ortalama yakıt tüketimi
+• Kayıt sayısı
+
+BİLDİRİMLER
+Süre dolmadan 14 gün önce başlayarak telefonunuza her gün bildirim gelir; muayeneyi ya da sigorta yenilemeyi bir daha unutmazsınız.
+
+BİRİMLER VE PARA BİRİMİ
+Kilometre veya mil ile kendi para biriminizi seçin.
+
+ÖZEL VE İNTERNETSİZ
+Hesap yok, bulut yok: verileriniz telefonunuzda kalır. Bir yedek dosyası kaydedin ve istediğiniz zaman yeni bir telefonda geri yükleyin.
+
+16 DİL
+Türkçe, İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince.
+
+Garagino ücretsizdir ve küçük bir reklam bannerı gösterir. İsterseniz isteğe bağlı bir reklam izleyerek bir saat boyunca tam ekran reklam görmeyebilirsiniz.
+
+Arabanızı ve motosikletinizi formda tutun: aracınızı bugün ekleyin, tarihleri Garagino hatırlasın.
+
+RELEASE NOTES (max 500)
+Garagino'nun ilk sürümü: birden fazla araba ve motosiklet, tarihe veya kilometreye göre hatırlatıcılar, kilometrenize göre tahmini tarih, "Tamamlandı" sonraki tarihi belirler, masraf defteri, kategori ve yıla göre maliyetler, yakıt tüketimi, günlük bildirimler, yedek dosyası, 16 dil.

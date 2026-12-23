@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Entretien Auto Moto
+
+SHORT DESCRIPTION (max 80)
+Rappels d'entretien par date ou km, avec dépenses et coûts, hors ligne
+
+FULL DESCRIPTION (max 4000)
+Garagino est un carnet d'entretien simple pour vos voitures et vos motos. Il vous rappelle quand la révision, la vidange, les pneus, le contrôle technique, la taxe ou l'assurance arrivent à échéance, et il réunit toutes les dépenses de vos véhicules au même endroit. Pas de compte, pas d'inscription : tout reste sur votre téléphone.
+
+TOUS VOS VÉHICULES
+Ajoutez autant de voitures et de motos que vous voulez, chacune avec son nom, sa plaque, son compteur et ses rappels. Passez de l'une à l'autre d'un simple toucher.
+
+RAPPELS PAR DATE OU PAR KILOMÉTRAGE
+Créez des rappels pour la révision, la vidange, les pneus, le contrôle technique, la taxe, l'assurance, les freins, la batterie et la courroie de distribution. Chaque rappel peut avoir une date, un kilométrage ou les deux : le premier atteint compte. Un toucher sur « Rappels de base » ajoute les plus courants.
+
+DATE ESTIMÉE SELON VOS KILOMÈTRES
+Indiquez le compteur quand vous enregistrez une dépense et Garagino apprend combien de kilomètres vous faites par jour. Il estime ensuite la date à laquelle vous atteindrez le kilométrage du rappel, pour que vous puissiez vous organiser. Orange : échéance sous 30 jours ou 1000 km ; rouge : en retard.
+
+TERMINÉ : UN TOUCHER ET TOUT SE MET À JOUR
+Quand le travail est fait, touchez « Terminé ». Garagino enregistre la dépense et fixe automatiquement la prochaine échéance selon l'intervalle choisi.
+
+JOURNAL DES DÉPENSES
+Notez le carburant (avec les litres), les réparations, les lavages, le stationnement et les péages, et tout le reste. Ajoutez une note, par exemple le garage ou les pièces changées. Filtrez par véhicule et par année.
+
+LES COÛTS EN UN COUP D'ŒIL
+• Total dépensé par catégorie et par année
+• Coût par kilomètre ou par mile
+• Consommation moyenne de carburant aux 100 km
+• Nombre d'entrées
+
+NOTIFICATIONS
+Recevez une notification quotidienne sur votre téléphone à partir de 14 jours avant l'échéance, pour ne plus oublier un contrôle technique ou le renouvellement de l'assurance.
+
+UNITÉS ET DEVISE
+Choisissez kilomètres ou miles et votre devise.
+
+PRIVÉ ET HORS LIGNE
+Pas de compte et pas de cloud : vos données restent sur votre téléphone. Enregistrez un fichier de sauvegarde et restaurez-le sur un nouveau téléphone quand vous voulez.
+
+16 LANGUES
+Français, anglais, italien, espagnol, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois.
+
+Garagino est gratuite et affiche une petite bannière publicitaire. Si vous préférez, vous pouvez regarder une publicité facultative pour profiter d'une heure sans publicité plein écran.
+
+Prenez soin de votre voiture et de votre moto : ajoutez votre véhicule dès aujourd'hui et laissez Garagino retenir les dates pour vous.
+
+RELEASE NOTES (max 500)
+Première version de Garagino : plusieurs voitures et motos, rappels par date ou kilométrage, date estimée selon vos kilomètres, « Terminé » fixe la prochaine échéance, journal des dépenses, coûts par catégorie et par année, consommation, notifications quotidiennes, sauvegarde, 16 langues.

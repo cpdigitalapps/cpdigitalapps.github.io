@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Servis Mobil Motor
+
+SHORT DESCRIPTION (max 80)
+Pengingat servis berdasarkan tanggal atau km, dengan biaya kendaraan, offline
+
+FULL DESCRIPTION (max 4000)
+Garagino adalah buku catatan perawatan yang sederhana untuk mobil dan sepeda motor Anda. Aplikasi ini mengingatkan kapan servis berkala, ganti oli, ban, uji kir atau perpanjangan STNK dan pajak, serta asuransi jatuh tempo, dan menyimpan semua pengeluaran kendaraan di satu tempat. Tanpa akun dan tanpa pendaftaran: semua data tetap di ponsel Anda.
+
+SEMUA KENDARAAN ANDA
+Tambahkan mobil dan motor sebanyak yang Anda mau, masing-masing dengan nama, pelat nomor, odometer, dan pengingat sendiri. Pindah dari satu kendaraan ke yang lain hanya dengan satu ketukan.
+
+PENGINGAT BERDASARKAN TANGGAL ATAU KILOMETER
+Buat pengingat untuk servis, ganti oli, ban, pajak, asuransi, rem, aki, dan timing belt. Setiap pengingat bisa memakai tanggal, jarak tempuh, atau keduanya: yang tercapai lebih dulu yang dipakai. Satu ketukan pada "Pengingat dasar" akan menambahkan yang paling umum.
+
+PERKIRAAN TANGGAL DARI KILOMETER ANDA
+Tulis angka odometer saat mencatat pengeluaran, dan Garagino mempelajari berapa kilometer yang Anda tempuh per hari. Setelah itu aplikasi memperkirakan kapan jarak tempuh pengingat akan tercapai, sehingga Anda bisa merencanakannya. Oranye berarti jatuh tempo dalam 30 hari atau 1000 km, merah berarti sudah lewat.
+
+SELESAI: SATU KETUKAN, SEMUA TERUPDATE
+Setelah pekerjaan selesai, ketuk "Selesai". Garagino menyimpan pengeluaran dan mengatur sendiri jadwal berikutnya sesuai interval yang Anda pilih.
+
+CATATAN PENGELUARAN
+Catat bahan bakar (beserta liter), perbaikan, cuci kendaraan, parkir dan tol, serta pengeluaran lain. Tambahkan catatan, misalnya nama bengkel atau suku cadang yang diganti. Saring menurut kendaraan dan tahun.
+
+BIAYA SEKILAS
+• Total pengeluaran per kategori dan per tahun
+• Biaya per kilometer atau per mil
+• Rata-rata konsumsi bahan bakar per 100 km
+• Jumlah catatan
+
+NOTIFIKASI
+Dapatkan notifikasi harian di ponsel mulai 14 hari sebelum jatuh tempo, sehingga Anda tidak lupa perpanjangan pajak atau asuransi.
+
+SATUAN DAN MATA UANG
+Pilih kilometer atau mil dan mata uang Anda sendiri.
+
+PRIBADI DAN OFFLINE
+Tanpa akun dan tanpa cloud: data Anda tetap di ponsel. Simpan file cadangan dan pulihkan di ponsel baru kapan saja.
+
+16 BAHASA
+Indonesia, Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Vietnam, Jepang, Korea, dan Tionghoa.
+
+Garagino gratis dan menampilkan banner iklan kecil. Jika mau, Anda bisa menonton iklan opsional untuk mendapat satu jam tanpa iklan layar penuh.
+
+Rawat mobil dan motor Anda: tambahkan kendaraan hari ini dan biarkan Garagino mengingat tanggalnya untuk Anda.
+
+RELEASE NOTES (max 500)
+Versi pertama Garagino: banyak mobil dan motor, pengingat berdasarkan tanggal atau kilometer, perkiraan tanggal dari kilometer Anda, "Selesai" mengatur jadwal berikutnya, catatan pengeluaran, biaya per kategori dan tahun, konsumsi bahan bakar, notifikasi harian, file cadangan, 16 bahasa.

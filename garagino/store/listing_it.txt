@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Tagliandi Auto Moto
+
+SHORT DESCRIPTION (max 80)
+Promemoria tagliando e scadenze per data o km, con spese e costi, offline
+
+FULL DESCRIPTION (max 4000)
+Garagino è un libretto di manutenzione semplice per le tue auto e le tue moto. Ti ricorda quando scadono tagliando, cambio olio, gomme, revisione, bollo e assicurazione, e tiene tutte le spese del veicolo in un solo posto. Niente account, niente registrazione: tutto resta sul telefono.
+
+TUTTI I TUOI VEICOLI
+Aggiungi quante auto e moto vuoi, ognuna con nome, targa, contachilometri e promemoria propri. Passi dall'una all'altra con un tocco.
+
+PROMEMORIA PER DATA O PER CHILOMETRI
+Crea promemoria per tagliando, cambio olio, gomme, revisione, bollo, assicurazione, freni, batteria e cinghia di distribuzione. Ogni promemoria può avere una data, un chilometraggio o tutti e due: vale quello che arriva per primo. Con un tocco su "Promemoria di base" aggiungi quelli più comuni.
+
+DATA STIMATA DAI TUOI CHILOMETRI
+Scrivi il contachilometri quando registri una spesa e Garagino capisce quanti chilometri fai al giorno. Poi stima la data in cui arriverai al chilometraggio del promemoria, così puoi organizzarti. Arancione = scade entro 30 giorni o 1000 km, rosso = scaduto.
+
+FATTO: UN TOCCO E TUTTO SI AGGIORNA
+Quando il lavoro è finito tocca "Fatto". Garagino salva la spesa e imposta da solo la prossima scadenza, in base all'intervallo scelto.
+
+REGISTRO DELLE SPESE
+Registra carburante (con i litri), riparazioni, lavaggi, parcheggi e pedaggi e tutto il resto. Aggiungi una nota, per esempio l'officina o i pezzi sostituiti. Filtra per veicolo e per anno.
+
+I COSTI A COLPO D'OCCHIO
+• Totale speso per categoria e per anno
+• Costo per chilometro o per miglio
+• Consumo medio di carburante ogni 100 km
+• Numero di voci registrate
+
+NOTIFICHE
+Ricevi ogni giorno una notifica sul telefono a partire da 14 giorni prima della scadenza, così non dimentichi più una revisione o il rinnovo dell'assicurazione.
+
+UNITÀ E VALUTA
+Scegli chilometri o miglia e la tua valuta.
+
+PRIVATO E OFFLINE
+Niente account e niente cloud: i tuoi dati restano sul telefono. Salva un file di copia e ripristinalo su un telefono nuovo quando vuoi.
+
+16 LINGUE
+Italiano, inglese, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese.
+
+Garagino è gratuita e mostra un piccolo banner pubblicitario. Se preferisci, puoi guardare una pubblicità facoltativa per avere un'ora senza pubblicità a schermo intero.
+
+Tieni in forma la tua auto e la tua moto: aggiungi oggi il veicolo e lascia che sia Garagino a ricordare le scadenze.
+
+RELEASE NOTES (max 500)
+Prima versione di Garagino: più auto e moto, promemoria per data o chilometri, data stimata dai tuoi chilometri, "Fatto" imposta la prossima scadenza, registro spese, costi per categoria e anno, consumo carburante, notifiche giornaliere, file di copia, 16 lingue.

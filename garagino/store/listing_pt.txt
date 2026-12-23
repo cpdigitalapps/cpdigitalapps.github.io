@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Manutenção do Carro
+
+SHORT DESCRIPTION (max 80)
+Lembretes de revisão por data ou km, com gastos e custos do carro e da moto
+
+FULL DESCRIPTION (max 4000)
+O Garagino é um caderno de manutenção simples para os seus carros e motos. Ele avisa quando vencem a revisão, a troca de óleo, os pneus, a inspeção, o imposto (IPVA ou IUC) ou o seguro, e guarda todas as despesas dos veículos num só lugar. Sem conta e sem cadastro: tudo fica no seu telefone.
+
+TODOS OS SEUS VEÍCULOS
+Adicione quantos carros e motos quiser, cada um com nome, placa, odômetro e lembretes próprios. Troque de um para outro com um toque.
+
+LEMBRETES POR DATA OU POR QUILOMETRAGEM
+Crie lembretes para revisão, troca de óleo, pneus, inspeção, imposto, seguro, freios, bateria e correia dentada. Cada lembrete pode ter uma data, uma quilometragem ou as duas: vale a que chegar primeiro. Com um toque em "Lembretes básicos" você adiciona os mais comuns.
+
+DATA ESTIMADA PELOS SEUS QUILÔMETROS
+Escreva o odômetro ao registrar uma despesa e o Garagino aprende quantos quilômetros você roda por dia. Depois estima a data em que a quilometragem do lembrete será atingida, para você se organizar. Laranja significa vencimento em até 30 dias ou 1000 km; vermelho, vencido.
+
+CONCLUÍDO: UM TOQUE E TUDO SE ATUALIZA
+Quando o serviço terminar, toque em "Concluído". O Garagino salva a despesa e define sozinho o próximo vencimento, conforme o intervalo escolhido.
+
+REGISTRO DE DESPESAS
+Registre combustível (com os litros), reparos, lavagens, estacionamento e pedágios, e tudo o mais. Adicione uma nota, como a oficina ou as peças trocadas. Filtre por veículo e por ano.
+
+CUSTOS DE RELANCE
+• Total gasto por categoria e por ano
+• Custo por quilômetro ou por milha
+• Consumo médio de combustível por 100 km
+• Número de registros
+
+NOTIFICAÇÕES
+Receba uma notificação diária no telefone a partir de 14 dias antes do vencimento, para nunca esquecer a inspeção ou a renovação do seguro.
+
+UNIDADES E MOEDA
+Escolha quilômetros ou milhas e a sua moeda.
+
+PRIVADO E SEM INTERNET
+Sem conta e sem nuvem: seus dados ficam no telefone. Salve um arquivo de cópia e restaure num telefone novo quando quiser.
+
+16 IDIOMAS
+Português, inglês, italiano, espanhol, francês, alemão, russo, turco, polonês, holandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês.
+
+O Garagino é gratuito e mostra um pequeno banner de anúncio. Se preferir, você pode assistir a um anúncio opcional para ficar uma hora sem anúncios em tela cheia.
+
+Cuide do seu carro e da sua moto: adicione hoje o seu veículo e deixe o Garagino lembrar as datas por você.
+
+RELEASE NOTES (max 500)
+Primeira versão do Garagino: vários carros e motos, lembretes por data ou quilometragem, data estimada pelos seus quilômetros, "Concluído" define o próximo vencimento, registro de despesas, custos por categoria e ano, consumo, notificações diárias, cópia de segurança, 16 idiomas.

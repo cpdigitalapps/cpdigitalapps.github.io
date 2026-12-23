@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Auto Wartung Heft
+
+SHORT DESCRIPTION (max 80)
+Service und HU Erinnerungen nach Datum oder km, mit Kosten, offline und gratis
+
+FULL DESCRIPTION (max 4000)
+Garagino ist ein einfaches Wartungsheft für Ihre Autos und Motorräder. Die App erinnert Sie, wenn Inspektion, Ölwechsel, Reifen, HU (TÜV), Kfz-Steuer oder Versicherung fällig sind, und sammelt alle Fahrzeugausgaben an einem Ort. Kein Konto, keine Anmeldung: Alles bleibt auf Ihrem Handy.
+
+ALLE IHRE FAHRZEUGE
+Fügen Sie beliebig viele Autos und Motorräder hinzu, jedes mit eigenem Namen, Kennzeichen, Kilometerstand und eigenen Erinnerungen. Mit einem Tipp wechseln Sie zwischen den Fahrzeugen.
+
+ERINNERUNGEN NACH DATUM ODER KILOMETERSTAND
+Legen Sie Erinnerungen für Inspektion, Ölwechsel, Reifen, HU, Steuer, Versicherung, Bremsen, Batterie und Zahnriemen an. Jede Erinnerung kann ein Datum, einen Kilometerstand oder beides haben: Was zuerst eintritt, zählt. Mit einem Tipp auf „Basis-Erinnerungen“ werden die üblichen automatisch angelegt.
+
+GESCHÄTZTES DATUM AUS IHREN KILOMETERN
+Tragen Sie beim Erfassen einer Ausgabe den Kilometerstand ein, und Garagino lernt, wie viele Kilometer Sie pro Tag fahren. Daraus schätzt die App, wann der Kilometerstand einer Erinnerung erreicht wird, damit Sie rechtzeitig planen können. Orange bedeutet fällig in 30 Tagen oder 1000 km, Rot bedeutet überfällig.
+
+ERLEDIGT: EIN TIPP, ALLES AKTUALISIERT
+Ist die Arbeit gemacht, tippen Sie auf „Erledigt“. Garagino speichert die Ausgabe und setzt den nächsten Termin automatisch nach dem gewählten Intervall.
+
+AUSGABENLISTE
+Erfassen Sie Kraftstoff (mit Litern), Reparaturen, Autowäsche, Parken und Maut sowie alles andere. Fügen Sie eine Notiz hinzu, zum Beispiel die Werkstatt oder die getauschten Teile. Filtern Sie nach Fahrzeug und Jahr.
+
+KOSTEN AUF EINEN BLICK
+• Gesamtausgaben nach Kategorie und Jahr
+• Kosten pro Kilometer oder pro Meile
+• Durchschnittsverbrauch pro 100 km
+• Anzahl der Einträge
+
+BENACHRICHTIGUNGEN
+Erhalten Sie ab 14 Tagen vor der Fälligkeit täglich eine Benachrichtigung auf dem Handy, damit Sie keine HU und keine Versicherungsverlängerung mehr vergessen.
+
+EINHEITEN UND WÄHRUNG
+Wählen Sie Kilometer oder Meilen und Ihre eigene Währung.
+
+PRIVAT UND OFFLINE
+Kein Konto und keine Cloud: Ihre Daten bleiben auf dem Handy. Speichern Sie eine Sicherungsdatei und stellen Sie sie jederzeit auf einem neuen Handy wieder her.
+
+16 SPRACHEN
+Deutsch, Englisch, Italienisch, Spanisch, Französisch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch.
+
+Garagino ist kostenlos und zeigt ein kleines Werbebanner. Wenn Sie möchten, können Sie eine freiwillige Werbung ansehen und erhalten eine Stunde lang keine Vollbildwerbung.
+
+Halten Sie Ihr Auto und Ihr Motorrad in Schuss: Fügen Sie heute Ihr Fahrzeug hinzu und lassen Sie Garagino die Termine für Sie merken.
+
+RELEASE NOTES (max 500)
+Erste Version von Garagino: mehrere Autos und Motorräder, Erinnerungen nach Datum oder Kilometerstand, geschätztes Datum aus Ihren Kilometern, „Erledigt“ setzt den nächsten Termin, Ausgabenliste, Kosten nach Kategorie und Jahr, Verbrauch, tägliche Benachrichtigungen, Sicherungsdatei, 16 Sprachen.

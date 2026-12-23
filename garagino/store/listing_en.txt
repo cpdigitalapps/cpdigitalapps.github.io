@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Car Maintenance Log
+
+SHORT DESCRIPTION (max 80)
+Car and bike service reminders by date or km, with expenses and costs, offline
+
+FULL DESCRIPTION (max 4000)
+Garagino is a simple maintenance logbook for your cars and motorbikes. It reminds you when service, oil change, tyres, inspection, road tax or insurance are due, and it keeps all your vehicle expenses in one place. No account, no sign-up: everything stays on your phone.
+
+ALL YOUR VEHICLES
+Add as many cars and motorbikes as you like, each with its own name, plate, odometer and reminders. Switch between them with one tap.
+
+REMINDERS BY DATE OR BY MILEAGE
+Create reminders for service, oil change, tyres, inspection (MOT), road tax, insurance, brakes, battery and timing belt. Each reminder can have a date, a mileage, or both: whichever comes first counts. One tap on "Basic reminders" adds the usual ones for you.
+
+ESTIMATED DATE FROM YOUR KILOMETRES
+Write the odometer when you record an expense and Garagino learns how many kilometres you drive per day. It then estimates the date when a mileage-based reminder will be reached, so you can plan ahead. Orange means due within 30 days or 1000 km, red means overdue.
+
+DONE: ONE TAP, EVERYTHING UPDATED
+When a job is finished, tap "Done". Garagino saves the expense and sets the next due date automatically, based on the interval you chose.
+
+EXPENSE LOG
+Record fuel (with liters), repairs, car washes, parking and tolls, and anything else. Add a note such as the garage or the parts changed. Filter by vehicle and by year.
+
+COSTS AT A GLANCE
+• Total spent by category and by year
+• Cost per kilometre or per mile
+• Average fuel consumption per 100 km
+• Number of entries
+
+NOTIFICATIONS
+Get a daily phone notification starting 14 days before a reminder is due, so you never forget an inspection or an insurance renewal.
+
+UNITS AND CURRENCY
+Choose kilometres or miles and your own currency.
+
+PRIVATE AND OFFLINE
+No account and no cloud: your data stays on your phone. Save a backup file and restore it on a new phone whenever you want.
+
+16 LANGUAGES
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese.
+
+Garagino is free and shows a small banner ad. If you prefer, you can watch an optional ad to get one hour without full-screen ads.
+
+Keep your car and your bike in good shape: add your vehicle today and let Garagino remember the dates for you.
+
+RELEASE NOTES (max 500)
+First version of Garagino: multiple cars and motorbikes, reminders by date or mileage, estimated date from your kilometres, "Done" sets the next date, expense log, costs per category and year, fuel consumption, daily notifications, backup file, 16 languages.

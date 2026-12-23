@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Auto Onderhoud Log
+
+SHORT DESCRIPTION (max 80)
+Onderhoud en APK herinneringen op datum of km, met kosten, offline en gratis
+
+FULL DESCRIPTION (max 4000)
+Garagino is een eenvoudig onderhoudslogboek voor je auto's en motoren. De app herinnert je eraan wanneer onderhoudsbeurt, olieverversing, banden, APK, wegenbelasting of verzekering aan de beurt zijn, en bewaart alle kosten van je voertuigen op één plek. Geen account, geen registratie: alles blijft op je telefoon.
+
+AL JE VOERTUIGEN
+Voeg zoveel auto's en motoren toe als je wilt, elk met eigen naam, kenteken, kilometerstand en herinneringen. Schakel met één tik tussen voertuigen.
+
+HERINNERINGEN OP DATUM OF KILOMETERSTAND
+Maak herinneringen voor onderhoudsbeurt, olieverversing, banden, APK, wegenbelasting, verzekering, remmen, accu en distributieriem. Elke herinnering kan een datum, een kilometerstand of allebei hebben: wat het eerst komt, telt. Met één tik op "Basisherinneringen" voeg je de gebruikelijke toe.
+
+GESCHATTE DATUM OP BASIS VAN JE KILOMETERS
+Vul de kilometerstand in als je een uitgave registreert en Garagino leert hoeveel kilometer je per dag rijdt. Daarna schat de app wanneer de kilometerstand van een herinnering wordt bereikt, zodat je vooruit kunt plannen. Oranje betekent binnen 30 dagen of 1000 km aan de beurt, rood betekent te laat.
+
+KLAAR: ÉÉN TIK EN ALLES WORDT BIJGEWERKT
+Is het werk gedaan, tik dan op "Klaar". Garagino bewaart de uitgave en stelt zelf de volgende datum in volgens het gekozen interval.
+
+UITGAVENLOGBOEK
+Registreer brandstof (met liters), reparaties, wasbeurten, parkeren en tol, en alles wat verder nodig is. Voeg een notitie toe, zoals de garage of de vervangen onderdelen. Filter op voertuig en op jaar.
+
+KOSTEN IN ÉÉN OOGOPSLAG
+• Totaal uitgegeven per categorie en per jaar
+• Kosten per kilometer of per mijl
+• Gemiddeld brandstofverbruik per 100 km
+• Aantal registraties
+
+MELDINGEN
+Ontvang elke dag een melding op je telefoon vanaf 14 dagen voor de vervaldatum, zodat je nooit meer een APK of een verlenging van je verzekering vergeet.
+
+EENHEDEN EN VALUTA
+Kies kilometers of mijlen en je eigen valuta.
+
+PRIVÉ EN OFFLINE
+Geen account en geen cloud: je gegevens blijven op je telefoon. Bewaar een back-upbestand en zet het terug op een nieuwe telefoon wanneer je wilt.
+
+16 TALEN
+Nederlands, Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees.
+
+Garagino is gratis en toont een kleine advertentiebanner. Als je wilt, kun je een optionele advertentie bekijken en een uur lang geen advertenties op volledig scherm zien.
+
+Houd je auto en je motor in goede conditie: voeg vandaag je voertuig toe en laat Garagino de data voor je onthouden.
+
+RELEASE NOTES (max 500)
+Eerste versie van Garagino: meerdere auto's en motoren, herinneringen op datum of kilometerstand, geschatte datum op basis van je kilometers, "Klaar" stelt de volgende datum in, uitgavenlogboek, kosten per categorie en jaar, verbruik, dagelijkse meldingen, back-upbestand, 16 talen.

@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Mantenimiento Coche
+
+SHORT DESCRIPTION (max 80)
+Avisos de revisión por fecha o km, con gastos y costes del coche y la moto
+
+FULL DESCRIPTION (max 4000)
+Garagino es un libro de mantenimiento sencillo para tus coches y motos. Te avisa cuando toca la revisión, el cambio de aceite, los neumáticos, la ITV, el impuesto de circulación o el seguro, y guarda todos los gastos de tus vehículos en un solo sitio. Sin cuenta ni registro: todo se queda en tu teléfono.
+
+TODOS TUS VEHÍCULOS
+Añade todos los coches y motos que quieras, cada uno con su nombre, matrícula, cuentakilómetros y avisos. Cambia de uno a otro con un toque.
+
+AVISOS POR FECHA O POR KILÓMETROS
+Crea avisos para revisión, cambio de aceite, neumáticos, ITV, impuesto, seguro, frenos, batería y correa de distribución. Cada aviso puede tener una fecha, un kilometraje o ambos: cuenta el que llegue primero. Con un toque en "Avisos básicos" se añaden los habituales.
+
+FECHA ESTIMADA SEGÚN TUS KILÓMETROS
+Escribe el cuentakilómetros al registrar un gasto y Garagino calcula cuántos kilómetros haces al día. Después estima la fecha en que llegarás al kilometraje del aviso para que puedas planificar. Naranja significa que vence en menos de 30 días o 1000 km; rojo, que ya ha vencido.
+
+HECHO: UN TOQUE Y TODO SE ACTUALIZA
+Cuando termines el trabajo, toca "Hecho". Garagino guarda el gasto y fija solo la próxima fecha según el intervalo que elegiste.
+
+REGISTRO DE GASTOS
+Anota combustible (con los litros), reparaciones, lavados, aparcamiento y peajes, y cualquier otro gasto. Añade una nota, como el taller o las piezas cambiadas. Filtra por vehículo y por año.
+
+COSTES DE UN VISTAZO
+• Total gastado por categoría y por año
+• Coste por kilómetro o por milla
+• Consumo medio de combustible cada 100 km
+• Número de registros
+
+NOTIFICACIONES
+Recibe una notificación diaria en el teléfono desde 14 días antes del vencimiento, para no olvidarte nunca de la ITV ni de renovar el seguro.
+
+UNIDADES Y MONEDA
+Elige kilómetros o millas y tu propia moneda.
+
+PRIVADO Y SIN CONEXIÓN
+Sin cuenta y sin nube: tus datos se quedan en el teléfono. Guarda un archivo de copia y restáuralo en un teléfono nuevo cuando quieras.
+
+16 IDIOMAS
+Español, inglés, italiano, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, indonesio, vietnamita, japonés, coreano y chino.
+
+Garagino es gratuita y muestra un pequeño banner publicitario. Si lo prefieres, puedes ver un anuncio opcional para tener una hora sin anuncios a pantalla completa.
+
+Cuida tu coche y tu moto: añade hoy tu vehículo y deja que Garagino recuerde las fechas por ti.
+
+RELEASE NOTES (max 500)
+Primera versión de Garagino: varios coches y motos, avisos por fecha o kilómetros, fecha estimada según tus kilómetros, "Hecho" fija la próxima fecha, registro de gastos, costes por categoría y año, consumo, notificaciones diarias, copia de seguridad, 16 idiomas.

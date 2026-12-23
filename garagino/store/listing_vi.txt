@@ -1,0 +1,48 @@
+TITLE (max 30)
+Garagino: Bảo dưỡng xe
+
+SHORT DESCRIPTION (max 80)
+Nhắc bảo dưỡng theo ngày hoặc km, theo dõi chi phí ô tô và xe máy, offline
+
+FULL DESCRIPTION (max 4000)
+Garagino là sổ bảo dưỡng đơn giản cho ô tô và xe máy của bạn. Ứng dụng nhắc bạn khi đến hạn bảo dưỡng, thay nhớt, thay lốp, đăng kiểm, thuế hoặc bảo hiểm, và lưu mọi chi phí của xe ở một nơi. Không cần tài khoản, không cần đăng ký: mọi dữ liệu nằm ngay trên điện thoại của bạn.
+
+TẤT CẢ XE CỦA BẠN
+Thêm bao nhiêu ô tô và xe máy tùy ý, mỗi xe có tên, biển số, số km và lời nhắc riêng. Chuyển giữa các xe chỉ với một lần chạm.
+
+NHẮC THEO NGÀY HOẶC THEO SỐ KM
+Tạo lời nhắc cho bảo dưỡng, thay nhớt, lốp, đăng kiểm, thuế, bảo hiểm, phanh, ắc quy và dây curoa cam. Mỗi lời nhắc có thể có ngày, số km hoặc cả hai: điều kiện nào đến trước sẽ được tính. Chạm vào "Lời nhắc cơ bản" để thêm những mục thường dùng.
+
+NGÀY DỰ KIẾN TỪ SỐ KM CỦA BẠN
+Nhập số km trên đồng hồ khi ghi một khoản chi, Garagino sẽ biết bạn đi bao nhiêu km mỗi ngày. Sau đó ứng dụng ước tính ngày bạn sẽ đạt số km của lời nhắc để bạn chủ động sắp xếp. Màu cam nghĩa là đến hạn trong 30 ngày hoặc 1000 km, màu đỏ nghĩa là đã quá hạn.
+
+XONG: MỘT LẦN CHẠM, MỌI THỨ ĐƯỢC CẬP NHẬT
+Khi làm xong việc, chạm "Xong". Garagino lưu khoản chi và tự đặt hạn tiếp theo theo khoảng thời gian bạn đã chọn.
+
+SỔ CHI TIÊU
+Ghi nhiên liệu (kèm số lít), sửa chữa, rửa xe, gửi xe và phí cầu đường, cùng mọi khoản khác. Thêm ghi chú, ví dụ tên garage hoặc phụ tùng đã thay. Lọc theo xe và theo năm.
+
+CHI PHÍ TRONG MỘT CÁI NHÌN
+• Tổng chi theo danh mục và theo năm
+• Chi phí trên mỗi km hoặc mỗi dặm
+• Mức tiêu thụ nhiên liệu trung bình trên 100 km
+• Số lượng khoản ghi
+
+THÔNG BÁO
+Nhận thông báo mỗi ngày trên điện thoại bắt đầu từ 14 ngày trước hạn, để bạn không bao giờ quên đăng kiểm hay gia hạn bảo hiểm.
+
+ĐƠN VỊ VÀ TIỀN TỆ
+Chọn km hoặc dặm và loại tiền của bạn.
+
+RIÊNG TƯ VÀ NGOẠI TUYẾN
+Không tài khoản, không đám mây: dữ liệu của bạn ở lại trên điện thoại. Lưu một tệp sao lưu và khôi phục trên điện thoại mới bất cứ lúc nào.
+
+16 NGÔN NGỮ
+Tiếng Việt, tiếng Anh, tiếng Ý, tiếng Tây Ban Nha, tiếng Pháp, tiếng Đức, tiếng Bồ Đào Nha, tiếng Nga, tiếng Thổ Nhĩ Kỳ, tiếng Ba Lan, tiếng Hà Lan, tiếng Ukraina, tiếng Indonesia, tiếng Nhật, tiếng Hàn và tiếng Trung.
+
+Garagino miễn phí và hiển thị một biểu ngữ quảng cáo nhỏ. Nếu muốn, bạn có thể xem một quảng cáo tùy chọn để có một giờ không bị quảng cáo toàn màn hình.
+
+Giữ cho ô tô và xe máy luôn trong tình trạng tốt: thêm xe của bạn ngay hôm nay và để Garagino nhớ các mốc thời gian thay bạn.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Garagino: nhiều ô tô và xe máy, nhắc theo ngày hoặc số km, ngày dự kiến từ số km của bạn, "Xong" tự đặt hạn tiếp theo, sổ chi tiêu, chi phí theo danh mục và năm, mức tiêu thụ nhiên liệu, thông báo hằng ngày, tệp sao lưu, 16 ngôn ngữ.
