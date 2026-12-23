@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Step Counter
+
+SHORT DESCRIPTION (max 80)
+Free pedometer that counts your steps offline, light on battery, no GPS needed
+
+FULL DESCRIPTION (max 4000)
+Running Step is a simple, free step counter that works offline. It uses the step sensor already built into your phone, so it counts your steps by itself, even when the app is closed. No GPS, no internet, no account.
+
+WHAT YOU GET
+• Daily steps with a clear progress ring and your goal
+• Distance, calories and active minutes (estimates from your height and weight)
+• Steps by hour for today and the last 7 days at a glance
+• History by week, month and year, with totals, daily average and your best day
+• Streaks: how many days in a row you reached your goal
+• 17 badges to unlock: 10,000 steps in a day, 7-day streaks, 1 million steps and more
+• A notification when you reach your daily goal
+• Kilometers or miles, 16 languages
+• Backup file to move your history to a new phone
+
+LIGHT ON BATTERY
+Running Step does not keep a service running and does not use GPS. The step counting is done by the sensor chip of your phone, the app only reads it now and then.
+
+PRIVATE
+Your steps stay on your phone. We have no server and no account. The app shows ads to stay free; your step data is never shared.
+
+SAVE YOUR STREAK
+Missed your goal yesterday? Watch an optional ad to protect that day and keep your streak going. You can also watch an ad to remove ads for 30 minutes.
+
+HOW TO USE
+Install, allow "Physical activity", and keep the phone in your pocket or bag. That's it.
+
+Note: Running Step is not a medical device. Distance, calories and minutes are estimates. For health advice ask a doctor. The phone must have a step sensor (most Android phones do).
+
+RELEASE NOTES (max 500)
+First version of Running Step: offline step counter with daily goal, distance and calorie estimates, hourly and weekly charts, history, streaks, 17 badges and goal notifications. Available in 16 languages.

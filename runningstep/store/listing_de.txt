@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Schrittzähler
+
+SHORT DESCRIPTION (max 80)
+Gratis Schrittzähler, zählt offline ohne GPS und schont den Akku
+
+FULL DESCRIPTION (max 4000)
+Running Step ist ein einfacher, kostenloser Schrittzähler, der offline funktioniert. Er nutzt den Schrittsensor, der schon in deinem Handy steckt, und zählt deine Schritte ganz von allein, auch wenn die App geschlossen ist. Kein GPS, kein Internet, kein Konto.
+
+DAS BEKOMMST DU
+• Tägliche Schritte mit einem klaren Fortschrittsring und deinem Ziel
+• Strecke, Kalorien und aktive Minuten (Schätzungen aus Körpergröße und Gewicht)
+• Schritte pro Stunde für heute und die letzten 7 Tage auf einen Blick
+• Verlauf nach Woche, Monat und Jahr mit Summen, Tagesdurchschnitt und deinem besten Tag
+• Serien: an wie vielen Tagen in Folge du dein Ziel erreicht hast
+• 17 Abzeichen zum Freischalten: 10.000 Schritte an einem Tag, 7 Tage in Folge, 1 Million Schritte und mehr
+• Eine Benachrichtigung, wenn du dein Tagesziel erreichst
+• Kilometer oder Meilen, 16 Sprachen
+• Sicherungsdatei, um deinen Verlauf auf ein neues Handy zu übertragen
+
+SCHONT DEN AKKU
+Running Step lässt keinen Dienst im Hintergrund laufen und nutzt kein GPS. Das Zählen übernimmt der Sensorchip deines Handys, die App liest ihn nur hin und wieder aus.
+
+PRIVAT
+Deine Schritte bleiben auf deinem Handy. Wir haben weder Server noch Konto. Die App zeigt Werbung, damit sie kostenlos bleibt; deine Schrittdaten werden nie weitergegeben.
+
+RETTE DEINE SERIE
+Gestern das Ziel verpasst? Sieh dir eine freiwillige Werbung an, um diesen Tag zu schützen und deine Serie zu behalten. Du kannst auch eine Werbung ansehen, um die Werbung für 30 Minuten auszublenden.
+
+SO GEHT'S
+Installieren, "Körperliche Aktivität" erlauben und das Handy in Tasche oder Rucksack lassen. Das ist alles.
+
+Hinweis: Running Step ist kein Medizinprodukt. Strecke, Kalorien und Minuten sind Schätzwerte. Für Gesundheitsfragen frag einen Arzt. Das Handy braucht einen Schrittsensor (die meisten Android-Handys haben ihn).
+
+RELEASE NOTES (max 500)
+Erste Version von Running Step: Offline-Schrittzähler mit Tagesziel, Schätzung von Strecke und Kalorien, Stunden- und Wochendiagrammen, Verlauf, Serien, 17 Abzeichen und Zielbenachrichtigungen. In 16 Sprachen verfügbar.

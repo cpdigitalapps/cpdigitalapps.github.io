@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Krokomierz
+
+SHORT DESCRIPTION (max 80)
+Darmowy krokomierz liczy kroki offline, bez GPS, oszczędza baterię
+
+FULL DESCRIPTION (max 4000)
+Running Step to prosty, darmowy licznik kroków, który działa offline. Korzysta z czujnika kroków wbudowanego w telefon, więc liczy kroki samodzielnie, nawet gdy aplikacja jest zamknięta. Bez GPS, bez internetu, bez konta.
+
+CO ZYSKUJESZ
+• Dzienne kroki z czytelnym pierścieniem postępu i Twoim celem
+• Dystans, kalorie i aktywne minuty (szacunki na podstawie wzrostu i wagi)
+• Kroki godzina po godzinie z dzisiaj i z ostatnich 7 dni w jednym rzucie oka
+• Historia tygodniowa, miesięczna i roczna z sumami, średnią dzienną i najlepszym dniem
+• Serie: ile dni z rzędu osiągasz swój cel
+• 17 odznak do zdobycia: 10 000 kroków w jeden dzień, serie 7 dni, 1 milion kroków i więcej
+• Powiadomienie po osiągnięciu dziennego celu
+• Kilometry lub mile, 16 języków
+• Plik kopii zapasowej do przeniesienia historii na nowy telefon
+
+OSZCZĘDZA BATERIĘ
+Running Step nie utrzymuje żadnej usługi w tle i nie używa GPS. Kroki liczy chip czujnika w telefonie, a aplikacja tylko od czasu do czasu go odczytuje.
+
+PRYWATNIE
+Twoje kroki zostają w telefonie. Nie mamy serwera ani kont. Aplikacja pokazuje reklamy, by pozostać darmową; dane o krokach nigdy nie są udostępniane.
+
+URATUJ SWOJĄ SERIĘ
+Wczoraj nie udało się osiągnąć celu? Obejrzyj opcjonalną reklamę, aby ochronić ten dzień i zachować serię. Możesz też obejrzeć reklamę, aby wyłączyć reklamy na 30 minut.
+
+JAK UŻYWAĆ
+Zainstaluj, zezwól na „Aktywność fizyczną” i noś telefon w kieszeni lub torbie. To wszystko.
+
+Uwaga: Running Step nie jest wyrobem medycznym. Dystans, kalorie i minuty to szacunki. W sprawach zdrowia zapytaj lekarza. Telefon musi mieć czujnik kroków (ma go większość telefonów z Androidem).
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Running Step: licznik kroków offline z dziennym celem, szacunkiem dystansu i kalorii, wykresami godzinowymi i tygodniowymi, historią, seriami, 17 odznakami i powiadomieniami o celu. Dostępna w 16 językach.

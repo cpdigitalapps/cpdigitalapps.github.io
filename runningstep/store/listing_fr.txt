@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Podomètre
+
+SHORT DESCRIPTION (max 80)
+Podomètre gratuit qui compte vos pas hors ligne, sans GPS, ménage la batterie
+
+FULL DESCRIPTION (max 4000)
+Running Step est un compteur de pas simple et gratuit qui fonctionne hors ligne. Il utilise le capteur de pas déjà intégré à votre téléphone et compte donc vos pas tout seul, même quand l'appli est fermée. Pas de GPS, pas d'internet, pas de compte.
+
+CE QUE VOUS OBTENEZ
+• Pas du jour avec un anneau de progression clair et votre objectif
+• Distance, calories et minutes actives (estimations d'après votre taille et votre poids)
+• Pas par heure pour aujourd'hui et les 7 derniers jours en un coup d'œil
+• Historique par semaine, mois et année, avec totaux, moyenne quotidienne et meilleur jour
+• Séries : combien de jours d'affilée vous avez atteint votre objectif
+• 17 badges à débloquer : 10 000 pas en un jour, séries de 7 jours, 1 million de pas et plus
+• Une notification quand vous atteignez votre objectif du jour
+• Kilomètres ou miles, 16 langues
+• Fichier de sauvegarde pour transférer votre historique sur un nouveau téléphone
+
+LÉGER POUR LA BATTERIE
+Running Step ne garde aucun service actif et n'utilise pas le GPS. Le comptage est fait par la puce capteur de votre téléphone, l'appli ne fait que la lire de temps en temps.
+
+PRIVÉ
+Vos pas restent sur votre téléphone. Nous n'avons ni serveur ni compte. L'appli affiche des publicités pour rester gratuite ; vos données de pas ne sont jamais partagées.
+
+SAUVEZ VOTRE SÉRIE
+Objectif manqué hier ? Regardez une publicité facultative pour protéger ce jour et garder votre série. Vous pouvez aussi regarder une publicité pour supprimer les publicités pendant 30 minutes.
+
+COMMENT L'UTILISER
+Installez, autorisez « Activité physique » et gardez le téléphone dans la poche ou le sac. C'est tout.
+
+Remarque : Running Step n'est pas un dispositif médical. La distance, les calories et les minutes sont des estimations. Pour un avis de santé, consultez un médecin. Le téléphone doit avoir un capteur de pas (c'est le cas de la plupart des Android).
+
+RELEASE NOTES (max 500)
+Première version de Running Step : compteur de pas hors ligne avec objectif quotidien, estimations de distance et de calories, graphiques par heure et par semaine, historique, séries, 17 badges et notifications d'objectif. Disponible en 16 langues.

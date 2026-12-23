@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Contapassi
+
+SHORT DESCRIPTION (max 80)
+Contapassi gratis che conta i passi offline, leggero sulla batteria, senza GPS
+
+FULL DESCRIPTION (max 4000)
+Running Step è un contapassi semplice e gratuito che funziona offline. Usa il sensore dei passi già presente nel telefono, quindi conta da solo, anche con l'app chiusa. Niente GPS, niente internet, niente account.
+
+COSA TROVI
+• Passi del giorno con un anello chiaro e il tuo obiettivo
+• Distanza, calorie e minuti di cammino (stime fatte con altezza e peso)
+• Passi per ora di oggi e degli ultimi 7 giorni a colpo d'occhio
+• Storico per settimana, mese e anno, con totale, media al giorno e giorno migliore
+• Serie: quanti giorni di fila hai raggiunto l'obiettivo
+• 17 traguardi da sbloccare: 10.000 passi in un giorno, serie di 7 giorni, 1 milione di passi e altro
+• Un avviso quando raggiungi l'obiettivo del giorno
+• Chilometri o miglia, 16 lingue
+• File di backup per portare lo storico su un telefono nuovo
+
+LEGGERO SULLA BATTERIA
+Running Step non tiene acceso nessun servizio e non usa il GPS. I passi li conta il chip del sensore del telefono, l'app si limita a leggerli ogni tanto.
+
+PRIVATO
+I tuoi passi restano sul telefono. Non abbiamo server né account. L'app mostra pubblicità per restare gratuita; i dati dei passi non vengono mai condivisi.
+
+SALVA LA SERIE
+Ieri non hai raggiunto l'obiettivo? Guarda una pubblicità, se vuoi, per proteggere quel giorno e tenere la serie. Puoi anche guardare una pubblicità per togliere le pubblicità per 30 minuti.
+
+COME SI USA
+Installa, permetti "Attività fisica" e tieni il telefono in tasca o nella borsa. Fatto.
+
+Nota: Running Step non è un dispositivo medico. Distanza, calorie e minuti sono stime. Per consigli sulla salute chiedi a un medico. Il telefono deve avere il sensore dei passi (quasi tutti i telefoni Android lo hanno).
+
+RELEASE NOTES (max 500)
+Prima versione di Running Step: contapassi offline con obiettivo giornaliero, stima di distanza e calorie, grafici per ora e per settimana, storico, serie, 17 traguardi e avviso dell'obiettivo raggiunto. Disponibile in 16 lingue.

@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Adımsayar
+
+SHORT DESCRIPTION (max 80)
+Adımlarını çevrimdışı sayan ücretsiz adımsayar, GPS gerekmez, pili az harcar
+
+FULL DESCRIPTION (max 4000)
+Running Step, çevrimdışı çalışan basit ve ücretsiz bir adım sayacıdır. Telefonunda zaten bulunan adım sensörünü kullanır, bu yüzden uygulama kapalıyken bile adımlarını kendi kendine sayar. GPS yok, internet yok, hesap yok.
+
+NELER SUNAR
+• Net bir ilerleme halkası ve hedefinle günlük adımlar
+• Mesafe, kalori ve aktif dakikalar (boy ve kilona göre tahmin)
+• Bugünün ve son 7 günün saatlik adımları tek bakışta
+• Hafta, ay ve yıl geçmişi; toplamlar, günlük ortalama ve en iyi günün
+• Seriler: hedefine üst üste kaç gün ulaştığın
+• Açılacak 17 rozet: bir günde 10.000 adım, 7 günlük seri, 1 milyon adım ve daha fazlası
+• Günlük hedefine ulaşınca bildirim
+• Kilometre veya mil, 16 dil
+• Geçmişini yeni telefona taşımak için yedek dosyası
+
+PİL DOSTU
+Running Step arka planda sürekli çalışan bir servis tutmaz ve GPS kullanmaz. Sayımı telefonunun sensör çipi yapar, uygulama onu yalnızca ara sıra okur.
+
+GİZLİ
+Adımların telefonunda kalır. Sunucumuz da hesabımız da yok. Uygulama ücretsiz kalabilmek için reklam gösterir; adım verilerin asla paylaşılmaz.
+
+SERİNİ KORU
+Dün hedefini kaçırdın mı? İsteğe bağlı bir reklam izleyerek o günü koru ve serini sürdür. Reklamları 30 dakika kaldırmak için de bir reklam izleyebilirsin.
+
+NASIL KULLANILIR
+Yükle, "Fiziksel etkinlik" iznini ver ve telefonu cebinde veya çantanda tut. Hepsi bu.
+
+Not: Running Step tıbbi bir cihaz değildir. Mesafe, kalori ve dakikalar tahmindir. Sağlık tavsiyesi için bir doktora danış. Telefonda adım sensörü olmalıdır (çoğu Android telefonda vardır).
+
+RELEASE NOTES (max 500)
+Running Step'in ilk sürümü: günlük hedefli çevrimdışı adım sayacı, mesafe ve kalori tahmini, saatlik ve haftalık grafikler, geçmiş, seriler, 17 rozet ve hedef bildirimleri. 16 dilde sunulur.

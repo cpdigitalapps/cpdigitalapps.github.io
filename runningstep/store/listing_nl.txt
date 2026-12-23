@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Stappenteller
+
+SHORT DESCRIPTION (max 80)
+Gratis stappenteller die offline telt, zonder GPS en zuinig met de batterij
+
+FULL DESCRIPTION (max 4000)
+Running Step is een eenvoudige, gratis stappenteller die offline werkt. Hij gebruikt de stappensensor die al in je telefoon zit en telt je stappen dus vanzelf, ook als de app dicht is. Geen GPS, geen internet, geen account.
+
+WAT JE KRIJGT
+• Dagelijkse stappen met een duidelijke voortgangsring en je doel
+• Afstand, calorieën en actieve minuten (schattingen op basis van je lengte en gewicht)
+• Stappen per uur van vandaag en de afgelopen 7 dagen in één oogopslag
+• Geschiedenis per week, maand en jaar, met totalen, daggemiddelde en je beste dag
+• Reeksen: hoeveel dagen op rij je je doel haalde
+• 17 badges om te ontgrendelen: 10.000 stappen op één dag, reeksen van 7 dagen, 1 miljoen stappen en meer
+• Een melding wanneer je je dagdoel haalt
+• Kilometers of mijlen, 16 talen
+• Back-upbestand om je geschiedenis naar een nieuwe telefoon te verhuizen
+
+ZUINIG MET DE BATTERIJ
+Running Step houdt geen dienst actief en gebruikt geen GPS. Het tellen doet de sensorchip van je telefoon, de app leest hem alleen af en toe uit.
+
+PRIVÉ
+Je stappen blijven op je telefoon. We hebben geen server en geen account. De app toont advertenties om gratis te blijven; je stappengegevens worden nooit gedeeld.
+
+REDDEN JE REEKS
+Gisteren je doel gemist? Bekijk een optionele advertentie om die dag te beschermen en je reeks te behouden. Je kunt ook een advertentie bekijken om de advertenties 30 minuten uit te zetten.
+
+ZO GEBRUIK JE HET
+Installeer de app, sta "Fysieke activiteit" toe en houd je telefoon in je zak of tas. Dat is alles.
+
+Let op: Running Step is geen medisch hulpmiddel. Afstand, calorieën en minuten zijn schattingen. Vraag voor gezondheidsadvies een arts. De telefoon moet een stappensensor hebben (de meeste Android-telefoons hebben er een).
+
+RELEASE NOTES (max 500)
+Eerste versie van Running Step: offline stappenteller met dagdoel, schattingen van afstand en calorieën, grafieken per uur en per week, geschiedenis, reeksen, 17 badges en doelmeldingen. Beschikbaar in 16 talen.

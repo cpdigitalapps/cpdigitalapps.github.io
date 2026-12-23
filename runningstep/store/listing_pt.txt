@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Pedômetro
+
+SHORT DESCRIPTION (max 80)
+Pedômetro grátis que conta seus passos offline, sem GPS e com pouca bateria
+
+FULL DESCRIPTION (max 4000)
+O Running Step é um contador de passos simples e gratuito que funciona offline. Ele usa o sensor de passos que já vem no seu celular, então conta seus passos sozinho, mesmo com o app fechado. Sem GPS, sem internet, sem conta.
+
+O QUE VOCÊ TEM
+• Passos do dia com um anel de progresso claro e sua meta
+• Distância, calorias e minutos ativos (estimativas com base na sua altura e peso)
+• Passos por hora de hoje e dos últimos 7 dias de relance
+• Histórico por semana, mês e ano, com totais, média diária e seu melhor dia
+• Sequências: quantos dias seguidos você atingiu a meta
+• 17 medalhas para desbloquear: 10.000 passos em um dia, sequências de 7 dias, 1 milhão de passos e mais
+• Uma notificação quando você atinge a meta do dia
+• Quilômetros ou milhas, 16 idiomas
+• Arquivo de backup para levar seu histórico para um celular novo
+
+POUCA BATERIA
+O Running Step não mantém nenhum serviço ativo e não usa GPS. A contagem é feita pelo chip sensor do celular; o app apenas lê o valor de vez em quando.
+
+PRIVADO
+Seus passos ficam no seu celular. Não temos servidor nem conta. O app mostra anúncios para continuar gratuito; seus dados de passos nunca são compartilhados.
+
+SALVE SUA SEQUÊNCIA
+Não bateu a meta ontem? Assista a um anúncio opcional para proteger aquele dia e manter sua sequência. Você também pode assistir a um anúncio para remover os anúncios por 30 minutos.
+
+COMO USAR
+Instale, permita "Atividade física" e deixe o celular no bolso ou na bolsa. Só isso.
+
+Nota: o Running Step não é um dispositivo médico. Distância, calorias e minutos são estimativas. Para orientação de saúde, consulte um médico. O celular precisa ter sensor de passos (a maioria dos Android tem).
+
+RELEASE NOTES (max 500)
+Primeira versão do Running Step: contador de passos offline com meta diária, estimativas de distância e calorias, gráficos por hora e por semana, histórico, sequências, 17 medalhas e avisos de meta. Disponível em 16 idiomas.

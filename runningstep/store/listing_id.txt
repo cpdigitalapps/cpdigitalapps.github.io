@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Pedometer
+
+SHORT DESCRIPTION (max 80)
+Pedometer gratis, hitung langkah offline tanpa GPS dan hemat baterai
+
+FULL DESCRIPTION (max 4000)
+Running Step adalah penghitung langkah sederhana dan gratis yang bekerja offline. Aplikasi memakai sensor langkah yang sudah ada di ponselmu, jadi langkahmu terhitung sendiri, bahkan saat aplikasi ditutup. Tanpa GPS, tanpa internet, tanpa akun.
+
+YANG KAMU DAPATKAN
+• Langkah harian dengan cincin kemajuan yang jelas dan targetmu
+• Jarak, kalori, dan menit aktif (perkiraan dari tinggi dan berat badanmu)
+• Langkah per jam hari ini dan 7 hari terakhir sekilas pandang
+• Riwayat per minggu, bulan, dan tahun, dengan total, rata-rata harian, dan hari terbaikmu
+• Rentetan: berapa hari berturut-turut kamu mencapai target
+• 17 lencana untuk dibuka: 10.000 langkah dalam sehari, rentetan 7 hari, 1 juta langkah, dan lainnya
+• Notifikasi saat kamu mencapai target harian
+• Kilometer atau mil, 16 bahasa
+• File cadangan untuk memindahkan riwayatmu ke ponsel baru
+
+HEMAT BATERAI
+Running Step tidak menjalankan layanan terus-menerus dan tidak memakai GPS. Penghitungan dilakukan oleh chip sensor ponselmu, aplikasi hanya membacanya sesekali.
+
+PRIVAT
+Langkahmu tetap di ponselmu. Kami tidak punya server dan tidak ada akun. Aplikasi menampilkan iklan agar tetap gratis; data langkahmu tidak pernah dibagikan.
+
+SELAMATKAN RENTETANMU
+Kemarin tidak mencapai target? Tonton iklan opsional untuk melindungi hari itu dan menjaga rentetanmu. Kamu juga bisa menonton iklan untuk menghilangkan iklan selama 30 menit.
+
+CARA PAKAI
+Pasang, izinkan "Aktivitas fisik", dan simpan ponsel di saku atau tas. Selesai.
+
+Catatan: Running Step bukan perangkat medis. Jarak, kalori, dan menit hanyalah perkiraan. Untuk saran kesehatan, tanyakan kepada dokter. Ponsel harus memiliki sensor langkah (kebanyakan ponsel Android punya).
+
+RELEASE NOTES (max 500)
+Versi pertama Running Step: penghitung langkah offline dengan target harian, perkiraan jarak dan kalori, grafik per jam dan per minggu, riwayat, rentetan, 17 lencana, dan notifikasi target. Tersedia dalam 16 bahasa.

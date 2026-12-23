@@ -1,0 +1,36 @@
+TITLE (max 30)
+Running Step: Đếm bước chân
+
+SHORT DESCRIPTION (max 80)
+Đếm bước chân miễn phí, hoạt động ngoại tuyến, không cần GPS, ít tốn pin
+
+FULL DESCRIPTION (max 4000)
+Running Step là ứng dụng đếm bước chân đơn giản, miễn phí và hoạt động ngoại tuyến. Ứng dụng dùng cảm biến bước chân có sẵn trong điện thoại nên tự đếm bước của bạn, kể cả khi đã đóng ứng dụng. Không GPS, không internet, không tài khoản.
+
+BẠN NHẬN ĐƯỢC
+• Số bước mỗi ngày với vòng tiến độ rõ ràng và mục tiêu của bạn
+• Quãng đường, calo và số phút vận động (ước tính từ chiều cao và cân nặng)
+• Số bước theo giờ của hôm nay và 7 ngày gần nhất trong một cái nhìn
+• Lịch sử theo tuần, tháng và năm, kèm tổng, trung bình mỗi ngày và ngày tốt nhất
+• Chuỗi ngày: bạn đạt mục tiêu liên tiếp bao nhiêu ngày
+• 17 huy hiệu để mở khóa: 10.000 bước trong một ngày, chuỗi 7 ngày, 1 triệu bước và hơn thế nữa
+• Thông báo khi bạn đạt mục tiêu hằng ngày
+• Kilômét hoặc dặm, 16 ngôn ngữ
+• Tệp sao lưu để chuyển lịch sử sang điện thoại mới
+
+ÍT TỐN PIN
+Running Step không chạy dịch vụ nền liên tục và không dùng GPS. Việc đếm do chip cảm biến của điện thoại thực hiện, ứng dụng chỉ đọc dữ liệu thỉnh thoảng.
+
+RIÊNG TƯ
+Số bước của bạn nằm trên điện thoại. Chúng tôi không có máy chủ và không có tài khoản. Ứng dụng hiển thị quảng cáo để luôn miễn phí; dữ liệu bước chân của bạn không bao giờ được chia sẻ.
+
+GIỮ CHUỖI CỦA BẠN
+Hôm qua chưa đạt mục tiêu? Xem một quảng cáo tùy chọn để bảo vệ ngày đó và giữ chuỗi. Bạn cũng có thể xem một quảng cáo để tắt quảng cáo trong 30 phút.
+
+CÁCH DÙNG
+Cài đặt, cho phép "Hoạt động thể chất" và để điện thoại trong túi áo hoặc túi xách. Vậy là xong.
+
+Lưu ý: Running Step không phải thiết bị y tế. Quãng đường, calo và số phút chỉ là ước tính. Hãy hỏi bác sĩ để được tư vấn sức khỏe. Điện thoại cần có cảm biến bước chân (hầu hết điện thoại Android đều có).
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Running Step: đếm bước chân ngoại tuyến với mục tiêu hằng ngày, ước tính quãng đường và calo, biểu đồ theo giờ và theo tuần, lịch sử, chuỗi ngày, 17 huy hiệu và thông báo mục tiêu. Có 16 ngôn ngữ.
