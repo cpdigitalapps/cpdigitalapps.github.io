@@ -1,0 +1,33 @@
+TITLE:
+Lunadry: Catur Fantasi 3D
+SHORT:
+Catur fantasi 5x5 3D, cepat dan offline, lawan komputer atau teman
+FULL:
+Lunadry adalah catur versi mini: cepat dan penuh sihir. Matahari dan Bulan saling berhadapan di papan 5x5 yang melayang di langit: masing-masing sepuluh bidak, permainan hanya beberapa menit, dan banyak strategi di setiap langkah.
+
+BIDAK
+- Prajurit: maju satu langkah, menangkap secara diagonal.
+- Penyihir: bergerak secara diagonal.
+- Golem: bergerak lurus.
+- Kaisar: satu langkah ke segala arah. Tangkap Kaisar lawan untuk menang!
+Prajurit yang mencapai baris terakhir berubah menjadi Golem. Aturan dijelaskan di dalam game lengkap dengan gambar.
+
+BANYAK CARA BERMAIN
+- Lawan komputer dengan 6 level, dari pemula sampai master.
+- Kampanye melawan 6 rival, Turnamen, dan Menara Tanpa Akhir.
+- Tantangan harian, sama untuk semua orang setiap hari.
+- Permainan kilat dengan jam catur.
+- Dua pemain di satu ponsel, atau dua ponsel di Wi-Fi yang sama.
+- Varian: Klasik, Kekacauan (baris belakang diacak), dan Reruntuhan (batu di papan).
+
+KOLEKSI DAN KUSTOMISASI
+Menangkan permainan untuk mendapat poin dan membuka set bidak baru (kristal, peri, mayat hidup, mesin jam, roh, naga, es, dan pahlawan legendaris), warna, papan, serta dunia ajaib: aurora, gunung berapi, awan, hutan peri, dan lainnya. Kamu juga bisa melukis papanmu sendiri.
+
+DUNIA 3D YANG NYATA
+Putar kamera dengan jari, dekatkan ke bidak, dan nikmati musik orisinal serta suara yang menenangkan. Pilihan grafis dan tekstur membuat game berjalan lancar di semua ponsel.
+
+- Offline, tanpa akun.
+- 16 bahasa.
+- Gratis dengan iklan opsional: video bisa menggandakan poin kemenangan, hanya jika kamu mau.
+
+Mudah dipelajari, sulit dikuasai: coba satu permainan Lunadry!

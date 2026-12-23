@@ -1,0 +1,48 @@
+<en-US>
+First release of Lunadry: fast 5x5 fantasy chess in 3D. Play against the computer, campaign, tournament, daily challenge, with a friend on one phone or on the same Wi-Fi. Unlock new pieces, boards and worlds!
+</en-US>
+<it-IT>
+Prima versione di Lunadry: scacchi fantasy 5x5 veloci in 3D. Gioca contro il computer, campagna, torneo, sfida del giorno, con un amico sullo stesso telefono o sulla stessa Wi-Fi. Sblocca nuovi pezzi, scacchiere e mondi!
+</it-IT>
+<es-ES>
+Primera versión de Lunadry: ajedrez fantasy 5x5 rápido en 3D. Juega contra el ordenador, campaña, torneo, desafío diario, con un amigo en un móvil o en la misma Wi-Fi. ¡Desbloquea nuevas piezas, tableros y mundos!
+</es-ES>
+<fr-FR>
+Première version de Lunadry : échecs fantasy 5x5 rapides en 3D. Jouez contre l'ordinateur, campagne, tournoi, défi du jour, avec un ami sur un téléphone ou sur le même Wi-Fi. Débloquez de nouvelles pièces, échiquiers et mondes !
+</fr-FR>
+<de-DE>
+Erste Version von Lunadry: schnelles 5x5-Fantasy-Schach in 3D. Spiele gegen den Computer, Kampagne, Turnier, tägliche Herausforderung, mit einem Freund an einem Handy oder im selben WLAN. Schalte neue Figuren, Bretter und Welten frei!
+</de-DE>
+<pt-BR>
+Primeira versão do Lunadry: xadrez fantasia 5x5 rápido em 3D. Jogue contra o computador, campanha, torneio, desafio diário, com um amigo no mesmo celular ou na mesma rede Wi-Fi. Desbloqueie novas peças, tabuleiros e mundos!
+</pt-BR>
+<ru-RU>
+Первый выпуск Lunadry: быстрые фэнтези шахматы 5x5 в 3D. Играйте против компьютера, проходите кампанию, турнир, ежедневное испытание, с другом на одном телефоне или в одной сети Wi-Fi. Открывайте новые фигуры, доски и миры!
+</ru-RU>
+<tr-TR>
+Lunadry'nin ilk sürümü: 3D hızlı 5x5 fantezi satranç. Bilgisayara karşı oyna, kampanya, turnuva, günlük meydan okuma, bir arkadaşınla tek telefonda ya da aynı Wi-Fi'da. Yeni taşların, tahtaların ve dünyaların kilidini aç!
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Lunadry: szybkie szachy fantasy 5x5 w 3D. Graj z komputerem, w kampanii, turnieju, codziennym wyzwaniu, ze znajomym na jednym telefonie lub w tej samej sieci Wi-Fi. Odblokowuj nowe figury, plansze i światy!
+</pl-PL>
+<nl-NL>
+Eerste versie van Lunadry: snel 5x5 fantasy schaken in 3D. Speel tegen de computer, campagne, toernooi, dagelijkse uitdaging, met een vriend op één telefoon of op hetzelfde wifi-netwerk. Speel nieuwe stukken, borden en werelden vrij!
+</nl-NL>
+<uk>
+Перший випуск Lunadry: швидкі фентезі шахи 5x5 у 3D. Грайте проти комп'ютера, проходьте кампанію, турнір, щоденний виклик, з другом на одному телефоні або в одній мережі Wi-Fi. Відкривайте нові фігури, дошки та світи!
+</uk>
+<id>
+Rilis pertama Lunadry: catur fantasi 5x5 yang cepat dalam 3D. Main melawan komputer, kampanye, turnamen, tantangan harian, bersama teman di satu ponsel atau Wi-Fi yang sama. Buka bidak, papan, dan dunia baru!
+</id>
+<vi>
+Phiên bản đầu tiên của Lunadry: cờ vua fantasy 5x5 nhanh trong 3D. Chơi với máy, chiến dịch, giải đấu, thử thách hằng ngày, cùng bạn bè trên một điện thoại hoặc cùng Wi-Fi. Mở khóa quân cờ, bàn cờ và thế giới mới!
+</vi>
+<ja-JP>
+Lunadry の最初のバージョンです。5x5の3Dファンタジーチェスが手軽に楽しめます。コンピューター対戦、キャンペーン、トーナメント、毎日の挑戦、1台のスマホまたは同じWi-Fiで友だちと対戦。新しい駒、盤、世界を解放しよう！
+</ja-JP>
+<ko-KR>
+Lunadry 첫 번째 버전입니다. 빠른 5x5 3D 판타지 체스를 즐겨 보세요. 컴퓨터 대전, 캠페인, 토너먼트, 매일 도전, 한 휴대폰이나 같은 Wi-Fi에서 친구와 대결. 새로운 말, 판, 세계를 열어 보세요!
+</ko-KR>
+<zh-CN>
+Lunadry 首个版本：快速的5x5 3D奇幻国际象棋。可对战电脑，体验战役、锦标赛、每日挑战，也可与好友共用一部手机或连接同一Wi-Fi对战。解锁新的棋子、棋盘和世界！
+</zh-CN>

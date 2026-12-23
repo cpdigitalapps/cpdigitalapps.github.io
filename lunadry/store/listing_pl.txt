@@ -1,0 +1,33 @@
+TITLE:
+Lunadry: Szachy Fantasy 3D
+SHORT:
+Szachy fantasy 5x5 w 3D, szybkie i offline, z komputerem lub ze znajomym
+FULL:
+Lunadry to szachy w małej skali: szybkie i magiczne. Słońce i Księżyc mierzą się na planszy 5x5 zawieszonej na niebie: po dziesięć figur, partie na kilka minut i mnóstwo strategii w każdym ruchu.
+
+FIGURY
+- Żołnierz: krok do przodu, bije po przekątnej.
+- Mag: porusza się po przekątnej.
+- Golem: porusza się po prostej.
+- Cesarz: jedno pole w dowolnym kierunku. Zbij wrogiego Cesarza, aby wygrać!
+Żołnierz, który dojdzie do ostatniego rzędu, zamienia się w Golema. Zasady są wyjaśnione w grze za pomocą obrazków.
+
+WIELE SPOSOBÓW GRY
+- Przeciwko komputerowi, 6 poziomów: od początkującego do mistrza.
+- Kampania przeciw 6 rywalom, Turniej i nieskończona Wspinaczka po wieży.
+- Codzienne wyzwanie, takie samo dla wszystkich każdego dnia.
+- Gry błyskawiczne z zegarem.
+- Dwie osoby na jednym telefonie lub dwa telefony w tej samej sieci Wi-Fi.
+- Warianty: Klasyczny, Chaos (przetasowany tylny rząd) i Ruiny (kamienie na planszy).
+
+ZBIERAJ I DOSTOSOWUJ
+Wygrywaj partie, zdobywaj punkty i odblokowuj nowe zestawy figur (kryształ, elfy, nieumarli, mechaniczne, duchy, smoki, lód i legendarni bohaterowie), kolory, plansze i magiczne światy: zorzę polarną, wulkan, chmury, elfi las i inne. Możesz też namalować własną planszę.
+
+PRAWDZIWY ŚWIAT 3D
+Obracaj kamerę palcem, przybliżaj figury i ciesz się oryginalną muzyką oraz relaksującymi dźwiękami. Opcje grafiki i tekstur sprawiają, że gra działa dobrze na każdym telefonie.
+
+- Offline, bez konta.
+- 16 języków.
+- Za darmo z opcjonalnymi reklamami: film może podwoić punkty za zwycięstwo, tylko jeśli chcesz.
+
+Łatwe do nauczenia, trudne do opanowania: zagraj partię w Lunadry!

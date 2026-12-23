@@ -1,0 +1,33 @@
+TITLE:
+Lunadry: Fantasy-Schach 3D
+SHORT:
+Fantasy-Schach 5x5 in 3D, schnell und offline gegen den Computer oder Freunde
+FULL:
+Lunadry ist Schach im Kleinformat: schnell und magisch. Sonne und Mond treten auf einem 5x5-Brett an, das im Himmel schwebt: je zehn Figuren, Partien von wenigen Minuten und viel Strategie in jedem Zug.
+
+DIE FIGUREN
+- Soldat: ein Schritt vorwärts, schlägt diagonal.
+- Magier: zieht diagonal.
+- Golem: zieht geradlinig.
+- Kaiser: ein Schritt in jede Richtung. Schlage den gegnerischen Kaiser, um zu gewinnen!
+Ein Soldat, der die letzte Reihe erreicht, wird zum Golem. Die Regeln werden im Spiel mit Bildern erklärt.
+
+VIELE SPIELMODI
+- Gegen den Computer mit 6 Stufen, vom Anfänger bis zum Meister.
+- Kampagne gegen 6 Rivalen, Turnier und endloser Turmaufstieg.
+- Tägliche Herausforderung, jeden Tag für alle gleich.
+- Blitzpartien mit Uhr.
+- Zu zweit an einem Handy oder zwei Handys im selben WLAN.
+- Varianten: Klassisch, Chaos (gemischte Grundreihe) und Ruinen (Steine auf dem Brett).
+
+SAMMELN UND ANPASSEN
+Gewinne Partien, um Punkte zu verdienen und neue Figurensätze (Kristall, Elfen, Untote, Uhrwerk, Geister, Drachen, Eis und legendäre Helden), Farben, Bretter und magische Welten freizuschalten: Polarlicht, Vulkan, Wolken, Elfenwald und mehr. Du kannst auch dein eigenes Brett gestalten.
+
+EINE ECHTE 3D-WELT
+Drehe die Kamera mit dem Finger, zoome an die Figuren heran und genieße originale Musik und entspannende Klänge. Grafik- und Texturoptionen sorgen dafür, dass das Spiel auf jedem Handy gut läuft.
+
+- Offline, ohne Konto.
+- 16 Sprachen.
+- Kostenlos mit optionaler Werbung: Ein Video kann die Punkte eines Sieges verdoppeln, nur wenn du willst.
+
+Leicht zu lernen, schwer zu meistern: Probiere eine Partie Lunadry!

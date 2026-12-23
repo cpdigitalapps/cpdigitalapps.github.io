@@ -1,0 +1,33 @@
+TITLE:
+Lunadry: Ajedrez Fantasy 3D
+SHORT:
+Ajedrez fantasy 5x5 en 3D, rápido y sin conexión contra la IA o un amigo
+FULL:
+Lunadry es el ajedrez en pequeño: rápido y mágico. El Sol y la Luna se enfrentan en un tablero 5x5 suspendido en el cielo: diez piezas cada uno, partidas de pocos minutos y mucha estrategia en cada movimiento.
+
+LAS PIEZAS
+- Soldado: avanza una casilla y captura en diagonal.
+- Mago: se mueve en diagonal.
+- Golem: se mueve en línea recta.
+- Emperador: una casilla en cualquier dirección. ¡Captura al Emperador enemigo para ganar!
+Un Soldado que llega a la última fila se convierte en Golem. Las reglas se explican dentro del juego con imágenes.
+
+MUCHAS FORMAS DE JUGAR
+- Contra el ordenador con 6 niveles, de principiante a maestro.
+- Campaña contra 6 rivales, Torneo y Ascenso de la torre sin fin.
+- Desafío diario, igual para todos cada día.
+- Partidas relámpago con reloj.
+- Dos jugadores en un mismo móvil, o dos móviles en la misma Wi-Fi.
+- Variantes: Clásica, Caos (fila trasera mezclada) y Ruinas (piedras en el tablero).
+
+COLECCIONA Y PERSONALIZA
+Gana partidas para conseguir puntos y desbloquear nuevos juegos de piezas (cristal, elfos, no muertos, mecanismos, espíritus, dragones, hielo y héroes legendarios), colores, tableros y mundos mágicos: aurora, volcán, nubes, bosque élfico y más. También puedes pintar tu propio tablero.
+
+UN VERDADERO MUNDO 3D
+Gira la cámara con el dedo, acércate a las piezas y disfruta de música original y sonidos relajantes. Las opciones de gráficos y texturas permiten que el juego funcione bien en cualquier móvil.
+
+- Sin conexión y sin cuenta.
+- 16 idiomas.
+- Gratis con anuncios opcionales: un vídeo puede duplicar los puntos de una victoria, solo si tú quieres.
+
+Fácil de aprender, difícil de dominar: ¡prueba una partida de Lunadry!

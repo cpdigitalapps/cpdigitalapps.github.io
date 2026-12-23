@@ -1,0 +1,33 @@
+TITLE:
+Lunadry: Fantasy Mini Chess 3D
+SHORT:
+Fast 5x5 fantasy chess in 3D, offline vs the computer or with a friend
+FULL:
+Lunadry is chess made small, fast and magical. The Sun and the Moon face each other on a 5x5 board floating in the sky: ten pieces each, games that last a few minutes and a lot of strategy in every move.
+
+THE PIECES
+- Soldier: one step forward, captures diagonally.
+- Mage: moves diagonally.
+- Golem: moves in straight lines.
+- Emperor: one step in any direction. Capture the enemy Emperor to win!
+A Soldier that reaches the last row becomes a Golem. The rules are explained inside the game with pictures.
+
+MANY WAYS TO PLAY
+- Against the computer with 6 levels, from beginner to master.
+- Campaign against 6 rivals, Tournament, Tower Climb without end.
+- Daily challenge, the same for everyone every day.
+- Blitz games with a clock.
+- Two players on one phone, or two phones on the same Wi-Fi.
+- Variants: Classic, Chaos (shuffled back row) and Ruins (stones on the board).
+
+COLLECT AND CUSTOMIZE
+Win games to earn points and unlock new piece sets (crystal, elven, undead, clockwork, spirits, dragons, ice and legendary heroes), colors, boards and magical worlds: aurora, volcano, clouds, elven forest and more. You can also paint your own board.
+
+A REAL 3D WORLD
+Turn the camera with your finger, zoom in on the pieces, enjoy original music and relaxing sounds. Graphics and texture options let the game run well on every phone.
+
+- Offline, no account needed.
+- 16 languages.
+- Free with optional ads: a video can double the points of a win, only if you want.
+
+Easy to learn, hard to master: try a game of Lunadry!

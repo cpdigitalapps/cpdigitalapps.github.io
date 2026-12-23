@@ -1,0 +1,33 @@
+TITLE:
+Lunadry: Échecs Fantasy 3D
+SHORT:
+Échecs fantasy 5x5 en 3D, rapides et hors ligne contre l'IA ou un ami
+FULL:
+Lunadry, ce sont les échecs en petit : rapides et magiques. Le Soleil et la Lune s'affrontent sur un échiquier 5x5 suspendu dans le ciel : dix pièces chacun, des parties de quelques minutes et beaucoup de stratégie à chaque coup.
+
+LES PIÈCES
+- Soldat : avance d'une case, capture en diagonale.
+- Mage : se déplace en diagonale.
+- Golem : se déplace en ligne droite.
+- Empereur : une case dans toutes les directions. Capturez l'Empereur adverse pour gagner !
+Un Soldat qui atteint la dernière rangée devient un Golem. Les règles sont expliquées dans le jeu avec des images.
+
+PLEIN DE FAÇONS DE JOUER
+- Contre l'ordinateur, 6 niveaux, du débutant au maître.
+- Campagne contre 6 rivaux, Tournoi, Ascension de la tour sans fin.
+- Défi du jour, le même pour tous chaque jour.
+- Parties blitz avec pendule.
+- À deux sur un seul téléphone, ou deux téléphones sur le même Wi-Fi.
+- Variantes : Classique, Chaos (rangée arrière mélangée) et Ruines (pierres sur l'échiquier).
+
+COLLECTIONNEZ ET PERSONNALISEZ
+Gagnez des parties pour obtenir des points et débloquer de nouveaux jeux de pièces (cristal, elfes, morts-vivants, mécaniques, esprits, dragons, glace et héros légendaires), des couleurs, des échiquiers et des mondes magiques : aurore, volcan, nuages, forêt elfique et bien d'autres. Vous pouvez aussi peindre votre propre échiquier.
+
+UN VRAI MONDE 3D
+Tournez la caméra avec le doigt, zoomez sur les pièces, profitez d'une musique originale et de sons apaisants. Les options de graphismes et de textures font tourner le jeu sur tous les téléphones.
+
+- Hors ligne, sans compte.
+- 16 langues.
+- Gratuit avec des publicités facultatives : une vidéo peut doubler les points d'une victoire, uniquement si vous le souhaitez.
+
+Facile à apprendre, difficile à maîtriser : essayez une partie de Lunadry !
