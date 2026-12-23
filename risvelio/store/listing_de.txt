@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Wecker mit Aufgaben
+
+SHORT DESCRIPTION (max 80)
+Wecker mit Rechen-, Merk- und Schüttelaufgaben, der dich wirklich wach macht
+
+FULL DESCRIPTION (max 4000)
+Kommst du morgens schwer aus dem Bett? Risvelio ist ein Wecker, der erst aufhört, wenn du wirklich wach bist: Zum Ausschalten musst du eine kleine Aufgabe lösen.
+
+WÄHLE, WIE DU IHN AUSSCHALTEST
+• Rechnen: löse ein paar Rechenaufgaben, von leicht bis richtig schwer
+• Gedächtnis: merke dir die aufleuchtenden Felder und tippe sie an
+• Schütteln: schüttle das Handy, bis der Balken voll ist
+• Code scannen: klebe einen Barcode oder QR-Code weit weg vom Bett an (Zahnpasta, Kaffeedose) und steh zum Scannen auf
+• Code abtippen: schreibe einen zufälligen Code Buchstabe für Buchstabe ab
+• Oder einfach ein Knopf, für faule Sonntage
+
+ER KLINGELT. IMMER.
+Risvelio nutzt die Weckerfunktion von Android, die das System nie verzögert, auch bei geschlossener App, gesperrtem Handy oder im Energiesparmodus. Er klingelt in Alarmlautstärke, du hörst ihn also auch im Lautlosmodus, und öffnet sich über dem Sperrbildschirm. Eine Zuverlässigkeitsprüfung in den Einstellungen zeigt dir, ob dein Handy die App einschränkt, und führt dich zur richtigen Einstellung.
+
+ALLES KOSTENLOS
+• Wiederholung an den Tagen deiner Wahl oder nur einmal
+• Schlummern mit Limit, damit du nicht ewig weiterschläfst
+• Den nächsten Wecker einmal überspringen (Urlaub!)
+• Langsam lauter werdende Lautstärke und Vibration
+• 9 originale Klingeltöne: Sonnenaufgang, Vögel, Marimba, Harfe, ruhige Wellen und mehr
+• Knopf „Testen“: höre deinen Wecker in 10 Sekunden
+• Guten-Morgen-Bildschirm mit deiner Serie aufeinanderfolgender Morgen
+• Code verloren? Du kannst ihn immer mit 10 Rechenaufgaben ausschalten
+
+PRIVAT
+Kein Konto, keine Anmeldung. Deine Wecker bleiben auf deinem Handy.
+
+16 SPRACHEN
+Englisch, Italienisch, Spanisch, Französisch, Deutsch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch.
+
+Risvelio ist kostenlos und zeigt Werbung, niemals während der Wecker klingelt.
+
+RELEASE NOTES (max 500)
+Erste Version von Risvelio: Wecker mit Aufwach-Aufgaben (Rechnen, Gedächtnis, Schütteln, Code scannen, Code abtippen), exakte Wecker, die bei geschlossener App und über dem Sperrbildschirm klingeln, Schlummern mit Limit, einmal überspringen, 9 Klingeltöne, Zuverlässigkeitsprüfung, 16 Sprachen.

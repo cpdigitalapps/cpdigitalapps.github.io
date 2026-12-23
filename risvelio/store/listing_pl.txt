@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Budzik z zadaniami
+
+SHORT DESCRIPTION (max 80)
+Budzik z zadaniami z liczenia, pamięci i potrząsania, który naprawdę budzi
+
+FULL DESCRIPTION (max 4000)
+Trudno ci wstać z łóżka? Risvelio to budzik, który milknie dopiero, gdy naprawdę się obudzisz: żeby go wyłączyć, musisz wykonać małe zadanie.
+
+WYBIERZ, JAK GO WYŁĄCZYĆ
+• Matematyka: rozwiąż kilka działań, od łatwych do bardzo trudnych
+• Pamięć: zapamiętaj podświetlone kwadraty i dotknij ich
+• Potrząsanie: potrząsaj telefonem, aż pasek się zapełni
+• Skanowanie kodu: przyklej kod kreskowy lub QR daleko od łóżka (pasta do zębów, puszka kawy) i wstań, żeby go zeskanować
+• Przepisywanie kodu: przepisz losowy kod litera po literze
+• Albo zwykły przycisk, na leniwe niedziele
+
+DZWONI. ZAWSZE.
+Risvelio korzysta z funkcji budzika Androida, której system nigdy nie opóźnia, nawet gdy aplikacja jest zamknięta, telefon zablokowany albo włączone jest oszczędzanie energii. Dzwoni z głośnością budzika, więc słyszysz go także przy wyciszonym telefonie, i otwiera się nad ekranem blokady. Test niezawodności w ustawieniach pokaże, czy telefon ogranicza aplikację, i zaprowadzi cię do właściwego ustawienia.
+
+WSZYSTKO ZA DARMO
+• Powtarzanie w wybrane dni albo jeden raz
+• Drzemka z limitem, żebyś nie odkładał w nieskończoność
+• Pominięcie następnego budzika jeden raz (urlop!)
+• Powoli rosnąca głośność i wibracje
+• 9 oryginalnych dzwonków: wschód słońca, ptaki, marimba, harfa, spokojne fale i inne
+• Przycisk „Testuj”: usłyszysz swój budzik za 10 sekund
+• Ekran dzień dobry z serią poranków z rzędu
+• Zgubiłeś kod? Zawsze możesz wyłączyć budzik, rozwiązując 10 działań
+
+PRYWATNIE
+Bez konta, bez rejestracji. Twoje budziki zostają w telefonie.
+
+16 JĘZYKÓW
+Angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, polski, niderlandzki, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński.
+
+Risvelio jest darmowe i pokazuje reklamy, nigdy podczas dzwonienia budzika.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Risvelio: budziki z zadaniami na przebudzenie (matematyka, pamięć, potrząsanie, skanowanie kodu, przepisywanie kodu), dokładne budziki dzwoniące przy zamkniętej aplikacji i nad ekranem blokady, drzemka z limitem, pominięcie jeden raz, 9 dzwonków, test niezawodności, 16 języków.

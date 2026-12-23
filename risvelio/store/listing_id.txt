@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Alarm tantangan
+
+SHORT DESCRIPTION (max 80)
+Alarm dengan tantangan hitung, ingatan, dan goyang yang benar-benar membangunkan
+
+FULL DESCRIPTION (max 4000)
+Susah bangun dari tempat tidur? Risvelio adalah alarm yang baru berhenti saat kamu benar-benar bangun: untuk mematikannya, kamu harus menyelesaikan tantangan kecil.
+
+PILIH CARA MEMATIKANNYA
+• Hitung: selesaikan beberapa soal penjumlahan, dari mudah sampai sangat sulit
+• Ingatan: ingat kotak yang menyala lalu ketuk
+• Goyang: goyangkan ponsel sampai bilah penuh
+• Pindai kode: tempel barcode atau kode QR jauh dari tempat tidur (pasta gigi, toples kopi) dan bangun untuk memindainya
+• Ketik kode: salin kode acak huruf demi huruf
+• Atau cukup tombol biasa, untuk hari Minggu yang malas
+
+BERBUNYI. SELALU.
+Risvelio memakai fungsi jam alarm Android, jenis yang tidak pernah ditunda sistem, meski aplikasi ditutup, ponsel terkunci, atau dalam mode hemat daya. Alarm berbunyi dengan volume alarm, jadi tetap terdengar walau ponsel disenyapkan, dan terbuka di atas layar kunci. Pemeriksaan keandalan di pengaturan memberi tahu apakah ponselmu membatasi aplikasi dan membawamu ke pengaturan yang tepat.
+
+SEMUANYA GRATIS
+• Ulangi di hari yang kamu mau, atau berbunyi sekali saja
+• Tunda dengan batas, jadi tidak bisa menunda selamanya
+• Lewati alarm berikutnya satu kali (liburan!)
+• Volume naik perlahan dan getar
+• 9 nada dering orisinal: matahari terbit, burung, marimba, harpa, ombak tenang, dan lainnya
+• Tombol "Uji": dengar alarmmu dalam 10 detik
+• Layar selamat pagi dengan rentetan pagimu berturut-turut
+• Kode hilang? Kamu selalu bisa mematikannya dengan 10 soal hitung
+
+PRIVAT
+Tanpa akun, tanpa pendaftaran. Alarmmu tetap di ponselmu.
+
+16 BAHASA
+Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Indonesia, Vietnam, Jepang, Korea, dan Mandarin.
+
+Risvelio gratis dan menampilkan iklan, tidak pernah saat alarm berbunyi.
+
+RELEASE NOTES (max 500)
+Versi pertama Risvelio: alarm dengan tantangan bangun (hitung, ingatan, goyang, pindai kode, ketik kode), alarm tepat waktu yang berbunyi saat aplikasi ditutup dan di atas layar kunci, tunda dengan batas, lewati satu kali, 9 nada dering, pemeriksaan keandalan, 16 bahasa.

@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Wekker met puzzels
+
+SHORT DESCRIPTION (max 80)
+Wekker met reken-, geheugen- en schudopdrachten die je echt wakker maakt
+
+FULL DESCRIPTION (max 4000)
+Kom je moeilijk je bed uit? Risvelio is een wekker die pas stopt als je echt wakker bent: om hem uit te zetten moet je een kleine opdracht doen.
+
+KIES HOE JE HEM UITZET
+• Rekenen: los een paar sommen op, van makkelijk tot heel moeilijk
+• Geheugen: onthoud de oplichtende vakjes en tik ze aan
+• Schudden: schud je telefoon tot de balk vol is
+• Code scannen: plak een streepjescode of QR-code ver van je bed (tandpasta, koffiepot) en sta op om te scannen
+• Code overtypen: kopieer een willekeurige code letter voor letter
+• Of gewoon een knop, voor luie zondagen
+
+HIJ GAAT AF. ALTIJD.
+Risvelio gebruikt de wekkerfunctie van Android, die het systeem nooit uitstelt, ook niet met de app gesloten, de telefoon vergrendeld of in batterijbesparing. Hij gaat af op wekkervolume, dus je hoort hem ook als je telefoon op stil staat, en opent boven het vergrendelscherm. Een betrouwbaarheidscheck in de instellingen laat zien of je telefoon de app beperkt en brengt je naar de juiste instelling.
+
+ALLES GRATIS
+• Herhaal op de dagen die jij wilt, of laat hem één keer afgaan
+• Sluimeren met een limiet, zodat je niet eindeloos kunt uitstellen
+• Sla de volgende wekker één keer over (vakantie!)
+• Langzaam oplopend volume en trillen
+• 9 originele beltonen: zonsopgang, vogels, marimba, harp, rustige golven en meer
+• Knop "Test": hoor je wekker binnen 10 seconden
+• Goedemorgenscherm met je reeks ochtenden op rij
+• Code kwijt? Je kunt hem altijd uitzetten met 10 sommen
+
+PRIVÉ
+Geen account, geen aanmelding. Je wekkers blijven op je telefoon.
+
+16 TALEN
+Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Nederlands, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees.
+
+Risvelio is gratis en toont advertenties, nooit terwijl de wekker afgaat.
+
+RELEASE NOTES (max 500)
+Eerste versie van Risvelio: wekkers met wakker-opdrachten (rekenen, geheugen, schudden, code scannen, code overtypen), exacte wekkers die afgaan met de app gesloten en boven het vergrendelscherm, sluimeren met limiet, één keer overslaan, 9 beltonen, betrouwbaarheidscheck, 16 talen.

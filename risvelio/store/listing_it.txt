@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: sveglia con sfide
+
+SHORT DESCRIPTION (max 80)
+Sveglia con calcoli, memoria e scuoti il telefono che ti sveglia davvero
+
+FULL DESCRIPTION (max 4000)
+Non riesci ad alzarti? Risvelio è una sveglia che si ferma solo quando sei sveglio davvero: per spegnerla devi superare una piccola sfida.
+
+SCEGLI COME SPEGNERLA
+• Calcoli: risolvi qualche somma, da facile a durissima
+• Memoria: ricorda i quadrati accesi e toccali
+• Scuoti: scuoti il telefono finché la barra è piena
+• Scansiona un codice: scegli un codice a barre o un QR lontano dal letto (dentifricio, barattolo del caffè) e alzati per scansionarlo
+• Scrivi il codice: ricopia un codice a caso lettera per lettera
+• Oppure un semplice pulsante, per le domeniche pigre
+
+SUONA. SEMPRE.
+Risvelio usa la funzione sveglia di Android, quella esatta che il sistema non ritarda mai, anche con l'app chiusa, il telefono bloccato o il risparmio energetico. Suona con il volume della sveglia, quindi la senti anche col telefono in silenzioso, e si apre sopra la schermata di blocco. Un controllo dell'affidabilità nelle impostazioni ti dice se il telefono sta limitando l'app e ti porta all'impostazione giusta.
+
+TUTTO GRATIS
+• Ripeti nei giorni che vuoi, oppure una volta sola
+• Posticipa con un limite, così non posticipi all'infinito
+• Salta la prossima sveglia una volta (vacanze!)
+• Volume che sale piano e vibrazione
+• 9 suonerie originali: alba, uccellini, marimba, arpa, onde calme e altre
+• Pulsante "Prova": senti la sveglia tra 10 secondi
+• Schermata del buongiorno con le mattine di fila
+• Codice perso? La puoi sempre spegnere con 10 somme
+
+PRIVATA
+Nessun account, nessuna registrazione. Le tue sveglie restano sul telefono.
+
+16 LINGUE
+Inglese, italiano, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese.
+
+Risvelio è gratis e mostra pubblicità, mai mentre la sveglia suona.
+
+RELEASE NOTES (max 500)
+Prima versione di Risvelio: sveglie con sfide per svegliarsi (calcoli, memoria, scuoti, scansiona un codice, scrivi il codice), sveglie esatte che suonano con l'app chiusa e sopra il blocco, posticipo con limite, salta una volta, 9 suonerie, controllo dell'affidabilità, 16 lingue.

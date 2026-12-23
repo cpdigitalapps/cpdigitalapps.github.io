@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Challenge Alarm
+
+SHORT DESCRIPTION (max 80)
+Alarm clock with math, memory and shake challenges that really wakes you up
+
+FULL DESCRIPTION (max 4000)
+Can't get out of bed? Risvelio is an alarm clock that only stops when you are really awake: to turn it off you have to complete a small challenge.
+
+CHOOSE HOW TO TURN IT OFF
+• Math: solve a few sums, from easy to very hard
+• Memory: remember the lit squares and tap them
+• Shake: shake the phone until the bar is full
+• Scan a code: stick a barcode or QR far from the bed (toothpaste, coffee jar) and get up to scan it
+• Type the code: copy a random code letter by letter
+• Or just a simple button, for lazy Sundays
+
+IT RINGS. ALWAYS.
+Risvelio uses Android's alarm clock function, the exact kind that the system never delays, also with the app closed, the phone locked or in power saving mode. It rings on the alarm volume, so you hear it even with the phone on silent, and it opens over the lock screen. A reliability check in the settings tells you if your phone is limiting the app and takes you to the right setting.
+
+EVERYTHING FREE
+• Repeat on the days you want, or ring once
+• Snooze with a limit, so you can't snooze forever
+• Skip the next alarm once (holidays!)
+• Volume that rises slowly and vibration
+• 9 original ringtones: sunrise, birds, marimba, harp, calm waves and more
+• "Test" button: hear your alarm in 10 seconds
+• Good morning screen with your streak of mornings in a row
+• Lost your code? You can always turn it off with 10 sums
+
+PRIVATE
+No account, no sign-up. Your alarms stay on your phone.
+
+16 LANGUAGES
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese.
+
+Risvelio is free and shows ads, never while the alarm is ringing.
+
+RELEASE NOTES (max 500)
+First version of Risvelio: alarms with wake-up challenges (math, memory, shake, scan a code, type a code), exact alarms that ring with the app closed and over the lock screen, snooze with a limit, skip once, 9 ringtones, reliability check, 16 languages.

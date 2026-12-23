@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Alarma con retos
+
+SHORT DESCRIPTION (max 80)
+Despertador con retos de mates, memoria y agitar que te despierta de verdad
+
+FULL DESCRIPTION (max 4000)
+¿Te cuesta salir de la cama? Risvelio es un despertador que solo se apaga cuando estás despierto de verdad: para silenciarlo tienes que superar un pequeño reto.
+
+ELIGE CÓMO APAGARLO
+• Mates: resuelve unas sumas, de fáciles a dificilísimas
+• Memoria: recuerda los cuadros que se iluminan y púlsalos
+• Agitar: sacude el móvil hasta llenar la barra
+• Escanear un código: pega un código de barras o QR lejos de la cama (pasta de dientes, bote de café) y levántate a escanearlo
+• Escribir el código: copia un código aleatorio letra por letra
+• O un simple botón, para los domingos perezosos
+
+SUENA. SIEMPRE.
+Risvelio usa la función de despertador de Android, la que el sistema nunca retrasa, incluso con la app cerrada, el móvil bloqueado o en ahorro de energía. Suena con el volumen de alarma, así que lo oyes aunque el móvil esté en silencio, y se abre sobre la pantalla de bloqueo. Un control de fiabilidad en los ajustes te dice si tu móvil limita la app y te lleva al ajuste correcto.
+
+TODO GRATIS
+• Repite en los días que quieras, o suena una sola vez
+• Posponer con límite, para que no puedas posponer eternamente
+• Salta la próxima alarma una vez (¡vacaciones!)
+• Volumen que sube poco a poco y vibración
+• 9 tonos originales: amanecer, pájaros, marimba, arpa, olas tranquilas y más
+• Botón "Probar": escucha tu alarma en 10 segundos
+• Pantalla de buenos días con tu racha de mañanas seguidas
+• ¿Has perdido el código? Siempre puedes apagarla con 10 sumas
+
+PRIVADA
+Sin cuenta, sin registro. Tus alarmas se quedan en tu móvil.
+
+16 IDIOMAS
+Inglés, italiano, español, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, indonesio, vietnamita, japonés, coreano y chino.
+
+Risvelio es gratis y muestra anuncios, nunca mientras suena la alarma.
+
+RELEASE NOTES (max 500)
+Primera versión de Risvelio: alarmas con retos para despertar (mates, memoria, agitar, escanear un código, escribir un código), alarmas exactas que suenan con la app cerrada y sobre la pantalla de bloqueo, posponer con límite, saltar una vez, 9 tonos, control de fiabilidad, 16 idiomas.

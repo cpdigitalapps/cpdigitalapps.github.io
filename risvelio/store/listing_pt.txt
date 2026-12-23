@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Alarme com desafios
+
+SHORT DESCRIPTION (max 80)
+Despertador com desafios de conta, memória e chacoalhar que acorda de verdade
+
+FULL DESCRIPTION (max 4000)
+Difícil sair da cama? O Risvelio é um despertador que só para quando você está realmente acordado: para desligar, você precisa cumprir um pequeno desafio.
+
+ESCOLHA COMO DESLIGAR
+• Contas: resolva algumas somas, de fáceis a dificílimas
+• Memória: lembre dos quadrados que acendem e toque neles
+• Chacoalhar: balance o celular até encher a barra
+• Escanear um código: cole um código de barras ou QR longe da cama (pasta de dente, pote de café) e levante para escanear
+• Digitar o código: copie um código aleatório letra por letra
+• Ou só um botão simples, para domingos preguiçosos
+
+TOCA. SEMPRE.
+O Risvelio usa a função de despertador do Android, a que o sistema nunca atrasa, mesmo com o app fechado, o celular bloqueado ou em economia de bateria. Toca no volume do alarme, então você ouve mesmo com o celular no silencioso, e abre sobre a tela de bloqueio. Uma verificação de confiabilidade nas configurações mostra se o seu celular está limitando o app e leva você à configuração certa.
+
+TUDO GRÁTIS
+• Repita nos dias que quiser, ou toque uma vez só
+• Soneca com limite, para você não adiar para sempre
+• Pule o próximo alarme uma vez (férias!)
+• Volume que sobe devagar e vibração
+• 9 toques originais: nascer do sol, pássaros, marimba, harpa, ondas calmas e mais
+• Botão "Testar": ouça seu alarme em 10 segundos
+• Tela de bom dia com sua sequência de manhãs seguidas
+• Perdeu o código? Você sempre pode desligar com 10 contas
+
+PRIVADO
+Sem conta, sem cadastro. Seus alarmes ficam no seu celular.
+
+16 IDIOMAS
+Inglês, italiano, espanhol, francês, alemão, português, russo, turco, polonês, holandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês.
+
+O Risvelio é grátis e mostra anúncios, nunca enquanto o alarme toca.
+
+RELEASE NOTES (max 500)
+Primeira versão do Risvelio: alarmes com desafios para acordar (contas, memória, chacoalhar, escanear um código, digitar um código), alarmes exatos que tocam com o app fechado e sobre a tela de bloqueio, soneca com limite, pular uma vez, 9 toques, verificação de confiabilidade, 16 idiomas.

@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Báo thức thử thách
+
+SHORT DESCRIPTION (max 80)
+Báo thức có thử thách toán, trí nhớ và lắc điện thoại, đánh thức bạn thật sự
+
+FULL DESCRIPTION (max 4000)
+Khó rời khỏi giường? Risvelio là báo thức chỉ tắt khi bạn thực sự tỉnh: muốn tắt, bạn phải hoàn thành một thử thách nhỏ.
+
+CHỌN CÁCH TẮT
+• Toán: giải vài phép cộng, từ dễ đến rất khó
+• Trí nhớ: nhớ các ô sáng lên rồi chạm vào
+• Lắc: lắc điện thoại cho đến khi thanh đầy
+• Quét mã: dán mã vạch hoặc mã QR xa giường (tuýp kem đánh răng, hũ cà phê) và đứng dậy để quét
+• Gõ mã: chép một mã ngẫu nhiên từng chữ một
+• Hoặc chỉ một nút đơn giản, cho những ngày Chủ nhật lười
+
+LUÔN LUÔN REO.
+Risvelio dùng chức năng đồng hồ báo thức của Android, loại mà hệ thống không bao giờ trì hoãn, kể cả khi ứng dụng đã đóng, điện thoại khóa hoặc ở chế độ tiết kiệm pin. Báo thức reo bằng âm lượng báo thức nên bạn vẫn nghe được khi điện thoại ở chế độ im lặng, và mở lên trên màn hình khóa. Mục kiểm tra độ tin cậy trong cài đặt cho bạn biết điện thoại có đang hạn chế ứng dụng không và đưa bạn đến đúng phần cài đặt.
+
+TẤT CẢ ĐỀU MIỄN PHÍ
+• Lặp lại vào những ngày bạn muốn, hoặc chỉ reo một lần
+• Báo lại có giới hạn, để bạn không thể báo lại mãi
+• Bỏ qua báo thức kế tiếp một lần (đi nghỉ!)
+• Âm lượng tăng dần và rung
+• 9 nhạc chuông gốc: bình minh, tiếng chim, marimba, đàn hạc, sóng biển êm và nhiều hơn nữa
+• Nút "Thử": nghe báo thức của bạn sau 10 giây
+• Màn hình chào buổi sáng với chuỗi những buổi sáng liên tiếp
+• Mất mã? Bạn luôn có thể tắt bằng 10 phép cộng
+
+RIÊNG TƯ
+Không cần tài khoản, không cần đăng ký. Báo thức của bạn nằm trong điện thoại.
+
+16 NGÔN NGỮ
+Tiếng Anh, tiếng Ý, tiếng Tây Ban Nha, tiếng Pháp, tiếng Đức, tiếng Bồ Đào Nha, tiếng Nga, tiếng Thổ Nhĩ Kỳ, tiếng Ba Lan, tiếng Hà Lan, tiếng Ukraina, tiếng Indonesia, tiếng Việt, tiếng Nhật, tiếng Hàn và tiếng Trung.
+
+Risvelio miễn phí và có quảng cáo, không bao giờ hiện khi báo thức đang reo.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Risvelio: báo thức có thử thách thức dậy (toán, trí nhớ, lắc, quét mã, gõ mã), báo thức chính xác reo cả khi ứng dụng đóng và trên màn hình khóa, báo lại có giới hạn, bỏ qua một lần, 9 nhạc chuông, kiểm tra độ tin cậy, 16 ngôn ngữ.

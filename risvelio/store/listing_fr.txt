@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Réveil avec défis
+
+SHORT DESCRIPTION (max 80)
+Réveil avec défis de calcul, mémoire et secousses qui vous réveille vraiment
+
+FULL DESCRIPTION (max 4000)
+Du mal à sortir du lit ? Risvelio est un réveil qui ne s'arrête que lorsque vous êtes vraiment réveillé : pour l'éteindre, il faut relever un petit défi.
+
+CHOISISSEZ COMMENT L'ÉTEINDRE
+• Calcul : résolvez quelques additions, de faciles à très difficiles
+• Mémoire : retenez les cases qui s'allument et touchez-les
+• Secousses : secouez le téléphone jusqu'à remplir la barre
+• Scanner un code : collez un code-barres ou un QR loin du lit (dentifrice, boîte de café) et levez-vous pour le scanner
+• Recopier le code : copiez un code aléatoire lettre par lettre
+• Ou un simple bouton, pour les dimanches paresseux
+
+IL SONNE. TOUJOURS.
+Risvelio utilise la fonction réveil d'Android, celle que le système ne retarde jamais, même application fermée, téléphone verrouillé ou en économie d'énergie. Il sonne au volume de l'alarme, donc vous l'entendez même en mode silencieux, et s'ouvre par-dessus l'écran de verrouillage. Un contrôle de fiabilité dans les réglages vous indique si votre téléphone limite l'application et vous mène au bon réglage.
+
+TOUT EST GRATUIT
+• Répétition les jours de votre choix, ou une seule sonnerie
+• Report avec limite, pour ne pas repousser éternellement
+• Ignorez la prochaine alarme une fois (vacances !)
+• Volume qui monte doucement et vibration
+• 9 sonneries originales : lever de soleil, oiseaux, marimba, harpe, vagues calmes et plus
+• Bouton « Tester » : écoutez votre alarme en 10 secondes
+• Écran de bonjour avec votre série de matins d'affilée
+• Code perdu ? Vous pouvez toujours l'éteindre avec 10 additions
+
+PRIVÉ
+Pas de compte, pas d'inscription. Vos alarmes restent sur votre téléphone.
+
+16 LANGUES
+Anglais, italien, espagnol, français, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois.
+
+Risvelio est gratuit et affiche des publicités, jamais pendant que l'alarme sonne.
+
+RELEASE NOTES (max 500)
+Première version de Risvelio : alarmes avec défis de réveil (calcul, mémoire, secousses, scan d'un code, saisie d'un code), alarmes exactes qui sonnent application fermée et sur l'écran de verrouillage, report avec limite, ignorer une fois, 9 sonneries, contrôle de fiabilité, 16 langues.

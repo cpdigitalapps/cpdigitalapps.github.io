@@ -1,0 +1,40 @@
+TITLE (max 30)
+Risvelio: Görevli alarm saati
+
+SHORT DESCRIPTION (max 80)
+Matematik, hafıza ve sallama görevleriyle gerçekten uyandıran alarm saati
+
+FULL DESCRIPTION (max 4000)
+Yataktan çıkmakta zorlanıyor musun? Risvelio, ancak gerçekten uyandığında susan bir alarm saatidir: kapatmak için küçük bir görevi tamamlaman gerekir.
+
+NASIL KAPATACAĞINI SEÇ
+• Matematik: kolaydan çok zora birkaç toplama çöz
+• Hafıza: yanan kareleri aklında tut ve dokun
+• Sallama: çubuk dolana kadar telefonu salla
+• Kod tarama: yataktan uzağa bir barkod ya da QR kodu yapıştır (diş macunu, kahve kutusu) ve taramak için kalk
+• Kodu yazma: rastgele bir kodu harf harf kopyala
+• Ya da tembel pazarlar için basit bir düğme
+
+ÇALAR. HER ZAMAN.
+Risvelio, Android'in alarm saati işlevini kullanır; sistem bunu asla geciktirmez. Uygulama kapalıyken, telefon kilitliyken ya da güç tasarrufu modundayken bile çalışır. Alarm ses seviyesinden çalar, yani telefon sessizdeyken de duyarsın ve kilit ekranının üzerinde açılır. Ayarlardaki güvenilirlik kontrolü, telefonunun uygulamayı kısıtlayıp kısıtlamadığını söyler ve seni doğru ayara götürür.
+
+HER ŞEY ÜCRETSİZ
+• İstediğin günlerde tekrarla ya da bir kez çal
+• Sınırlı erteleme, sonsuza kadar ertelemeyesin diye
+• Sonraki alarmı bir kez atla (tatil!)
+• Yavaşça yükselen ses ve titreşim
+• 9 özgün zil sesi: gün doğumu, kuşlar, marimba, arp, sakin dalgalar ve daha fazlası
+• "Dene" düğmesi: alarmını 10 saniyede dinle
+• Üst üste sabah serinle günaydın ekranı
+• Kodu mu kaybettin? Her zaman 10 toplamayla kapatabilirsin
+
+ÖZEL
+Hesap yok, kayıt yok. Alarmların telefonunda kalır.
+
+16 DİL
+İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Türkçe, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince.
+
+Risvelio ücretsizdir ve reklam gösterir, ama alarm çalarken asla.
+
+RELEASE NOTES (max 500)
+Risvelio'nun ilk sürümü: uyandırma görevli alarmlar (matematik, hafıza, sallama, kod tarama, kod yazma), uygulama kapalıyken ve kilit ekranında çalan kesin alarmlar, sınırlı erteleme, bir kez atlama, 9 zil sesi, güvenilirlik kontrolü, 16 dil.
