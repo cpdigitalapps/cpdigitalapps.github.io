@@ -1,0 +1,48 @@
+<en-US>
+First version of Garagino: maintenance logbook for cars and motorbikes. Reminders for service, MOT, tax, insurance and tyres by date or mileage, expense log with fuel, costs per year and per km, phone notifications, backup file, 16 languages.
+</en-US>
+<it-IT>
+Prima versione di Garagino: libretto di manutenzione per auto e moto. Promemoria di tagliando, revisione, bollo, assicurazione e gomme per data o chilometri, registro delle spese con rifornimenti, costi per anno e al km, notifiche, file di backup, 16 lingue.
+</it-IT>
+<es-ES>
+Primera versión de Garagino: libro de mantenimiento para coches y motos. Recordatorios de revisión, ITV, impuesto, seguro y neumáticos por fecha o kilómetros, registro de gastos con combustible, costes por año y por km, notificaciones, copia de seguridad, 16 idiomas.
+</es-ES>
+<fr-FR>
+Première version de Garagino : carnet d'entretien pour voitures et motos. Rappels d'entretien, contrôle technique, taxe, assurance et pneus par date ou kilométrage, journal des dépenses avec carburant, coûts par an et au km, notifications, sauvegarde, 16 langues.
+</fr-FR>
+<de-DE>
+Erste Version von Garagino: Wartungsheft für Autos und Motorräder. Erinnerungen an Inspektion, TÜV, Kfz-Steuer, Versicherung und Reifen nach Datum oder Kilometerstand, Kostenbuch mit Tanken, Kosten pro Jahr und pro km, Benachrichtigungen, Sicherung, 16 Sprachen.
+</de-DE>
+<pt-PT>
+Primeira versão do Garagino: caderneta de manutenção para carros e motos. Lembretes de revisão, inspeção, imposto, seguro e pneus por data ou quilómetros, registo de despesas com combustível, custos por ano e por km, notificações, cópia de segurança, 16 idiomas.
+</pt-PT>
+<ru-RU>
+Первая версия Garagino: сервисная книжка для автомобилей и мотоциклов. Напоминания о ТО, техосмотре, налоге, страховке и шинах по дате или пробегу, учёт расходов и заправок, затраты за год и на км, уведомления, резервная копия, 16 языков.
+</ru-RU>
+<tr-TR>
+Garagino'nun ilk sürümü: otomobil ve motosiklet bakım defteri. Tarihe veya kilometreye göre bakım, muayene, vergi, sigorta ve lastik hatırlatıcıları, yakıt dahil gider kaydı, yıllık ve km başına maliyet, bildirimler, yedek dosyası, 16 dil.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Garagino: książka serwisowa dla samochodów i motocykli. Przypomnienia o serwisie, przeglądzie, podatku, ubezpieczeniu i oponach według daty lub przebiegu, rejestr wydatków z tankowaniem, koszty roczne i na km, powiadomienia, kopia zapasowa, 16 języków.
+</pl-PL>
+<nl-NL>
+Eerste versie van Garagino: onderhoudsboekje voor auto's en motoren. Herinneringen voor onderhoud, APK, belasting, verzekering en banden op datum of kilometerstand, kostenlogboek met tanken, kosten per jaar en per km, meldingen, back-upbestand, 16 talen.
+</nl-NL>
+<uk>
+Перша версія Garagino: сервісна книжка для авто та мотоциклів. Нагадування про ТО, техогляд, податок, страховку та шини за датою або пробігом, облік витрат і заправок, витрати за рік і на км, сповіщення, резервна копія, 16 мов.
+</uk>
+<id>
+Versi pertama Garagino: buku perawatan mobil dan motor. Pengingat servis, uji kendaraan, pajak, asuransi dan ban berdasarkan tanggal atau kilometer, catatan biaya termasuk bahan bakar, biaya per tahun dan per km, notifikasi, file cadangan, 16 bahasa.
+</id>
+<vi>
+Phiên bản đầu tiên của Garagino: sổ bảo dưỡng ô tô và xe máy. Nhắc bảo dưỡng, đăng kiểm, thuế, bảo hiểm và lốp theo ngày hoặc số km, nhật ký chi phí kèm nhiên liệu, chi phí theo năm và mỗi km, thông báo, tệp sao lưu, 16 ngôn ngữ.
+</vi>
+<ja-JP>
+Garagino の最初のバージョン：車とバイクの整備手帳。日付または走行距離で点検、車検、税金、保険、タイヤをお知らせ。給油を含む費用記録、年間・1kmあたりの費用、通知、バックアップ、16言語に対応。
+</ja-JP>
+<ko-KR>
+Garagino 첫 버전: 자동차와 오토바이 정비 수첩. 날짜 또는 주행거리로 정비, 검사, 세금, 보험, 타이어 알림, 주유를 포함한 비용 기록, 연간 및 km당 비용, 알림, 백업 파일, 16개 언어.
+</ko-KR>
+<zh-CN>
+Garagino 首个版本：汽车和摩托车保养手册。按日期或里程提醒保养、年检、税费、保险和轮胎，记录包括加油在内的费用，按年和每公里统计成本，通知提醒，备份文件，支持 16 种语言。
+</zh-CN>
