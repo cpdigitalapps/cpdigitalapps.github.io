@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Cartões de estudo
+
+SHORT DESCRIPTION (max 80)
+Crie cartões e aprenda com repetição espaçada inteligente, grátis e offline
+
+FULL DESCRIPTION (max 4000)
+O Flashivo ajuda você a lembrar o que estuda. Crie seus próprios baralhos de cartões, importe listas de palavras em segundos e revise cada cartão pouco antes de esquecê-lo. Vocabulário, provas, medicina, direito, história, programação: se você pode escrever em um cartão, pode aprender.
+
+REPETIÇÃO ESPAÇADA INTELIGENTE
+Depois de cada cartão, avalie-se: De novo, Difícil, Bom ou Fácil. O Flashivo agenda a próxima revisão para você, de minutos a meses. Os cartões que você sabe voltam raramente, os que você erra voltam logo. Poucos minutos por dia bastam para aprender mais e esquecer menos.
+
+CRIE BARALHOS EM SEGUNDOS
+• Adicione cartões um a um com frente e verso
+• Cole uma lista inteira: um cartão por linha, separado por tabulação, ; , = ou -
+• Importe arquivos CSV e TXT do seu celular
+• Adicione cartões invertidos automaticamente para aprender nos dois sentidos
+• Escolha uma cor e um ícone para cada baralho
+
+DUAS FORMAS DE ESTUDAR
+• Vire o cartão e avalie-se
+• Digite a resposta: o Flashivo confere ignorando maiúsculas e acentos
+• "Praticar mesmo assim" quando não há mais nada para revisar
+
+ESTATÍSTICAS QUE MOTIVAM
+• Sequência de dias e cartões estudados hoje
+• Porcentagem de acertos nos últimos 30 dias
+• Cartões aprendidos por baralho
+• Revisões dos próximos 7 dias
+• Calendário de estudo de 12 semanas
+
+LEMBRETE DIÁRIO
+Escolha um horário e o Flashivo avisa apenas se você tiver cartões para revisar e ainda não tiver estudado.
+
+PRIVADO E OFFLINE
+Sem conta e sem nuvem: seus cartões ficam no seu celular. Exporte um baralho como texto ou salve um backup completo quando quiser.
+
+16 IDIOMAS
+Inglês, italiano, espanhol, francês, alemão, português, russo, turco, polonês, holandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês.
+
+O Flashivo é gratuito e exibe anúncios. Você pode assistir a um vídeo opcional para liberar 20 cartões novos extras no dia ou uma hora sem anúncios.
+
+RELEASE NOTES (max 500)
+Primeira versão do Flashivo: seus próprios baralhos de cartões, importação de texto e CSV, repetição espaçada inteligente com quatro botões, virar ou digitar a resposta, sequência e estatísticas, lembrete diário, backup, 16 idiomas.

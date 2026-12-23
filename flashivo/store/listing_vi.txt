@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Thẻ ghi nhớ
+
+SHORT DESCRIPTION (max 80)
+Tạo thẻ ghi nhớ, học bằng lặp lại ngắt quãng thông minh, miễn phí và ngoại tuyến
+
+FULL DESCRIPTION (max 4000)
+Flashivo giúp bạn nhớ những gì đang học. Tạo bộ thẻ riêng, nhập danh sách từ trong vài giây và ôn từng thẻ ngay trước khi bạn quên. Từ vựng, kỳ thi, y khoa, luật, lịch sử, lập trình: điều gì viết được lên thẻ thì học được.
+
+LẶP LẠI NGẮT QUÃNG THÔNG MINH
+Sau mỗi thẻ, hãy tự đánh giá: Lại, Khó, Tốt hoặc Dễ. Flashivo lên lịch lần ôn tiếp theo cho bạn, từ vài phút đến vài tháng. Thẻ bạn thuộc sẽ ít xuất hiện, thẻ bạn sai sẽ quay lại sớm. Chỉ vài phút mỗi ngày là đủ để học nhiều hơn và quên ít hơn.
+
+TẠO BỘ THẺ TRONG VÀI GIÂY
+• Thêm từng thẻ với mặt trước và mặt sau
+• Dán cả danh sách: mỗi dòng một thẻ, ngăn cách bằng tab, ; , = hoặc -
+• Nhập tệp CSV và TXT từ điện thoại
+• Tự động thêm thẻ đảo ngược để học cả hai chiều
+• Chọn màu và biểu tượng cho từng bộ thẻ
+
+HAI CÁCH HỌC
+• Lật thẻ và tự đánh giá
+• Gõ câu trả lời: Flashivo kiểm tra mà không phân biệt chữ hoa và dấu
+• "Vẫn luyện tập" khi không còn thẻ nào cần ôn
+
+THỐNG KÊ TẠO ĐỘNG LỰC
+• Chuỗi ngày và số thẻ đã học hôm nay
+• Tỷ lệ trả lời đúng trong 30 ngày qua
+• Số thẻ đã thuộc theo từng bộ
+• Lượt ôn của 7 ngày tới
+• Lịch học 12 tuần
+
+NHẮC NHỞ HÀNG NGÀY
+Chọn một giờ và Flashivo chỉ nhắc khi bạn có thẻ cần ôn và chưa học hôm nay.
+
+RIÊNG TƯ VÀ NGOẠI TUYẾN
+Không tài khoản, không đám mây: thẻ của bạn ở lại trên điện thoại. Xuất bộ thẻ dưới dạng văn bản hoặc lưu tệp sao lưu đầy đủ bất cứ lúc nào.
+
+16 NGÔN NGỮ
+Tiếng Anh, Ý, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha, Nga, Thổ Nhĩ Kỳ, Ba Lan, Hà Lan, Ukraina, Indonesia, Việt, Nhật, Hàn và Trung.
+
+Flashivo miễn phí và có hiển thị quảng cáo. Bạn có thể xem video tùy chọn để mở khóa thêm 20 thẻ mới trong ngày hoặc một giờ không quảng cáo.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Flashivo: bộ thẻ riêng của bạn, nhập từ văn bản và CSV, lặp lại ngắt quãng thông minh với bốn nút, lật thẻ hoặc gõ câu trả lời, chuỗi ngày và thống kê, nhắc nhở hàng ngày, sao lưu, 16 ngôn ngữ.

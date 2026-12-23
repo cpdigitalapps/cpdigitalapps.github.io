@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Kartu Belajar
+
+SHORT DESCRIPTION (max 80)
+Buat kartu belajar dan hafal dengan pengulangan cerdas, gratis dan offline
+
+FULL DESCRIPTION (max 4000)
+Flashivo membantu kamu mengingat apa yang kamu pelajari. Buat dek kartu sendiri, impor daftar kata dalam hitungan detik, dan ulangi setiap kartu tepat sebelum kamu melupakannya. Kosakata, ujian, kedokteran, hukum, sejarah, pemrograman: jika bisa ditulis di kartu, bisa dipelajari.
+
+PENGULANGAN BERJARAK CERDAS
+Setelah setiap kartu, nilai dirimu: Lagi, Sulit, Bagus, atau Mudah. Flashivo menjadwalkan ulasan berikutnya untukmu, dari hitungan menit sampai bulan. Kartu yang kamu kuasai jarang muncul, kartu yang salah segera muncul lagi. Beberapa menit sehari cukup untuk belajar lebih banyak dan lebih sedikit lupa.
+
+BUAT DEK DALAM HITUNGAN DETIK
+• Tambahkan kartu satu per satu dengan sisi depan dan belakang
+• Tempel seluruh daftar: satu kartu per baris, dipisahkan tab, ; , = atau -
+• Impor file CSV dan TXT dari ponsel
+• Tambahkan kartu terbalik otomatis untuk belajar dua arah
+• Pilih warna dan ikon untuk setiap dek
+
+DUA CARA BELAJAR
+• Balik kartu lalu nilai dirimu
+• Ketik jawaban: Flashivo memeriksanya tanpa memedulikan huruf kapital dan aksen
+• "Tetap berlatih" saat tidak ada lagi yang perlu diulang
+
+STATISTIK YANG MEMOTIVASI
+• Rentetan hari dan kartu yang dipelajari hari ini
+• Persentase jawaban benar dalam 30 hari terakhir
+• Kartu yang sudah dipelajari per dek
+• Ulasan untuk 7 hari ke depan
+• Kalender belajar 12 minggu
+
+PENGINGAT HARIAN
+Pilih waktu dan Flashivo hanya mengingatkan jika ada kartu untuk diulang dan kamu belum belajar.
+
+PRIVAT DAN OFFLINE
+Tanpa akun dan tanpa cloud: kartumu tetap di ponsel. Ekspor dek sebagai teks atau simpan file cadangan lengkap kapan saja.
+
+16 BAHASA
+Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Indonesia, Vietnam, Jepang, Korea, dan Mandarin.
+
+Flashivo gratis dan menampilkan iklan. Kamu bisa menonton video opsional untuk membuka 20 kartu baru tambahan hari itu atau satu jam tanpa iklan.
+
+RELEASE NOTES (max 500)
+Versi pertama Flashivo: dek kartu sendiri, impor dari teks dan CSV, pengulangan berjarak cerdas dengan empat tombol, balik kartu atau ketik jawaban, rentetan dan statistik, pengingat harian, cadangan, 16 bahasa.

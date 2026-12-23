@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Flashcards maken
+
+SHORT DESCRIPTION (max 80)
+Maak flashcards en leer met slimme spaced repetition, gratis en offline
+
+FULL DESCRIPTION (max 4000)
+Flashivo helpt je te onthouden wat je studeert. Maak je eigen flashcardsets, importeer woordenlijsten in seconden en herhaal elke kaart vlak voordat je hem zou vergeten. Woordenschat, examens, geneeskunde, recht, geschiedenis, programmeren: als je het op een kaart kunt schrijven, kun je het leren.
+
+SLIMME SPACED REPETITION
+Beoordeel jezelf na elke kaart: Opnieuw, Moeilijk, Goed of Makkelijk. Flashivo plant de volgende herhaling voor je, van minuten tot maanden. Kaarten die je kent komen zelden terug, kaarten die je mist snel. Een paar minuten per dag is genoeg om meer te leren en minder te vergeten.
+
+SETS MAKEN IN SECONDEN
+• Voeg kaarten één voor één toe met voor- en achterkant
+• Plak een hele lijst: één kaart per regel, gescheiden door een tab, ; , = of -
+• Importeer CSV- en TXT-bestanden vanaf je telefoon
+• Voeg automatisch omgekeerde kaarten toe om in beide richtingen te leren
+• Kies een kleur en een pictogram voor elke set
+
+TWEE MANIEREN OM TE STUDEREN
+• Draai de kaart om en beoordeel jezelf
+• Typ het antwoord: Flashivo controleert het zonder op hoofdletters en accenten te letten
+• "Toch oefenen" als er niets meer te herhalen is
+
+STATISTIEKEN DIE MOTIVEREN
+• Dagenreeks en vandaag geleerde kaarten
+• Percentage goede antwoorden van de afgelopen 30 dagen
+• Geleerde kaarten per set
+• Herhalingen van de komende 7 dagen
+• Studiekalender van 12 weken
+
+DAGELIJKSE HERINNERING
+Kies een tijd en Flashivo herinnert je er alleen aan als je kaarten te herhalen hebt en nog niet hebt gestudeerd.
+
+PRIVÉ EN OFFLINE
+Geen account en geen cloud: je kaarten blijven op je telefoon. Exporteer een set als tekst of sla wanneer je wilt een volledige back-up op.
+
+16 TALEN
+Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Nederlands, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees.
+
+Flashivo is gratis en toont advertenties. Je kunt een optionele video bekijken om 20 extra nieuwe kaarten voor de dag of een uur zonder advertenties te ontgrendelen.
+
+RELEASE NOTES (max 500)
+Eerste versie van Flashivo: je eigen flashcardsets, import uit tekst en CSV, slimme spaced repetition met vier knoppen, kaart omdraaien of antwoord typen, reeks en statistieken, dagelijkse herinnering, back-up, 16 talen.

@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Fiszki do nauki
+
+SHORT DESCRIPTION (max 80)
+Twórz fiszki i ucz się z inteligentnymi powtórkami, za darmo i offline
+
+FULL DESCRIPTION (max 4000)
+Flashivo pomaga zapamiętać to, czego się uczysz. Twórz własne talie fiszek, importuj listy słówek w kilka sekund i powtarzaj każdą fiszkę tuż przed tym, zanim ją zapomnisz. Słownictwo, egzaminy, medycyna, prawo, historia, programowanie: jeśli możesz to zapisać na fiszce, możesz się tego nauczyć.
+
+INTELIGENTNE POWTÓRKI W ODSTĘPACH
+Po każdej fiszce oceń się: Jeszcze raz, Trudne, Dobrze lub Łatwe. Flashivo zaplanuje następną powtórkę za ciebie, od kilku minut do kilku miesięcy. Fiszki, które znasz, wracają rzadko, a te, które pomyliłeś, wkrótce. Kilka minut dziennie wystarczy, by uczyć się więcej i mniej zapominać.
+
+TALIE W KILKA SEKUND
+• Dodawaj fiszki pojedynczo z przodem i tyłem
+• Wklej całą listę: jedna fiszka w wierszu, rozdzielona tabulatorem, ; , = lub -
+• Importuj pliki CSV i TXT z telefonu
+• Automatycznie dodawaj odwrócone fiszki, by uczyć się w obie strony
+• Wybierz kolor i ikonę dla każdej talii
+
+DWA SPOSOBY NAUKI
+• Odwróć fiszkę i oceń się
+• Wpisz odpowiedź: Flashivo sprawdzi ją, ignorując wielkie litery i akcenty
+• „Ćwicz mimo to”, gdy nic nie zostało do powtórki
+
+STATYSTYKI, KTÓRE MOTYWUJĄ
+• Seria dni i fiszki przerobione dzisiaj
+• Odsetek poprawnych odpowiedzi z ostatnich 30 dni
+• Poznane fiszki w każdej talii
+• Powtórki na najbliższe 7 dni
+• 12-tygodniowy kalendarz nauki
+
+CODZIENNE PRZYPOMNIENIE
+Wybierz godzinę, a Flashivo przypomni ci tylko wtedy, gdy masz fiszki do powtórki i jeszcze się nie uczyłeś.
+
+PRYWATNIE I OFFLINE
+Bez konta i chmury: twoje fiszki zostają na telefonie. Wyeksportuj talię jako tekst lub zapisz pełną kopię zapasową, kiedy chcesz.
+
+16 JĘZYKÓW
+Angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, polski, niderlandzki, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński.
+
+Flashivo jest darmowe i wyświetla reklamy. Możesz obejrzeć opcjonalny film, aby odblokować 20 dodatkowych nowych fiszek na dany dzień lub godzinę bez reklam.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Flashivo: własne talie fiszek, import z tekstu i CSV, inteligentne powtórki w odstępach z czterema przyciskami, odwracanie fiszki lub wpisywanie odpowiedzi, seria i statystyki, codzienne przypomnienie, kopia zapasowa, 16 języków.

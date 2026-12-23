@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Lernkarten
+
+SHORT DESCRIPTION (max 80)
+Lernkarten erstellen und mit smarter Wiederholung lernen, kostenlos und offline
+
+FULL DESCRIPTION (max 4000)
+Flashivo hilft dir, dir zu merken, was du lernst. Erstelle eigene Kartenstapel, importiere Wortlisten in Sekunden und wiederhole jede Karte kurz bevor du sie vergessen würdest. Vokabeln, Prüfungen, Medizin, Jura, Geschichte, Programmieren: Was du auf eine Karte schreiben kannst, kannst du auch lernen.
+
+SMARTE INTERVALLWIEDERHOLUNG
+Bewerte dich nach jeder Karte: Nochmal, Schwer, Gut oder Leicht. Flashivo plant die nächste Wiederholung für dich, von Minuten bis Monaten. Karten, die du kannst, kommen selten wieder, verpasste Karten bald. Wenige Minuten am Tag genügen, um mehr zu lernen und weniger zu vergessen.
+
+STAPEL IN SEKUNDEN ERSTELLEN
+• Karten einzeln mit Vorder- und Rückseite hinzufügen
+• Eine ganze Liste einfügen: eine Karte pro Zeile, getrennt durch Tab, ; , = oder -
+• CSV- und TXT-Dateien vom Handy importieren
+• Umgekehrte Karten automatisch hinzufügen, um in beide Richtungen zu lernen
+• Für jeden Stapel Farbe und Symbol wählen
+
+ZWEI WEGE ZUM LERNEN
+• Karte umdrehen und sich selbst bewerten
+• Antwort eintippen: Flashivo prüft sie ohne Rücksicht auf Groß- und Kleinschreibung und Akzente
+• „Trotzdem üben“, wenn nichts mehr zu wiederholen ist
+
+STATISTIKEN, DIE MOTIVIEREN
+• Tagesserie und heute gelernte Karten
+• Anteil richtiger Antworten der letzten 30 Tage
+• Gelernte Karten pro Stapel
+• Wiederholungen der nächsten 7 Tage
+• Lernkalender über 12 Wochen
+
+TÄGLICHE ERINNERUNG
+Wähle eine Uhrzeit, und Flashivo erinnert dich nur, wenn Karten zur Wiederholung bereitstehen und du noch nicht gelernt hast.
+
+PRIVAT UND OFFLINE
+Kein Konto, keine Cloud: Deine Karten bleiben auf deinem Handy. Exportiere einen Stapel als Text oder speichere jederzeit eine vollständige Sicherung.
+
+16 SPRACHEN
+Englisch, Italienisch, Spanisch, Französisch, Deutsch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch.
+
+Flashivo ist kostenlos und zeigt Werbung. Du kannst ein optionales Video ansehen, um 20 zusätzliche neue Karten für den Tag oder eine Stunde ohne Werbung freizuschalten.
+
+RELEASE NOTES (max 500)
+Erste Version von Flashivo: eigene Kartenstapel, Import aus Text und CSV, smarte Intervallwiederholung mit vier Schaltflächen, Karte umdrehen oder Antwort eintippen, Serie und Statistiken, tägliche Erinnerung, Sicherung, 16 Sprachen.

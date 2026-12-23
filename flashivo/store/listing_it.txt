@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Flashcard e Ripasso
+
+SHORT DESCRIPTION (max 80)
+Crea flashcard e impara tutto con il ripasso intelligente, gratis e offline
+
+FULL DESCRIPTION (max 4000)
+Flashivo ti aiuta a ricordare quello che studi. Crea i tuoi mazzi di flashcard, importa elenchi di parole in pochi secondi e ripassa ogni carta poco prima di dimenticarla. Vocaboli, esami, medicina, diritto, storia, programmazione: se puoi scriverlo su una carta, puoi impararlo.
+
+RIPASSO INTELLIGENTE
+Dopo ogni carta valutati: Di nuovo, Difficile, Bene o Facile. Flashivo decide da solo quando riproporla, da pochi minuti a qualche mese. Le carte che sai tornano di rado, quelle che sbagli tornano presto. Bastano pochi minuti al giorno per imparare di più e dimenticare di meno.
+
+MAZZI IN POCHI SECONDI
+• Aggiungi le carte una alla volta con fronte e retro
+• Incolla un elenco intero: una carta per riga, separata da tabulazione, ; , = oppure -
+• Importa file CSV e TXT dal telefono
+• Aggiungi in automatico le carte al contrario per imparare nei due sensi
+• Scegli un colore e un'icona per ogni mazzo
+
+DUE MODI DI STUDIARE
+• Gira la carta e valutati
+• Scrivi la risposta: Flashivo la controlla ignorando maiuscole e accenti
+• "Esercitati lo stesso" quando non c'è più niente da ripassare
+
+STATISTICHE CHE MOTIVANO
+• Giorni di fila e carte studiate oggi
+• Percentuale di risposte giuste negli ultimi 30 giorni
+• Carte imparate per ogni mazzo
+• Ripassi in arrivo nei prossimi 7 giorni
+• Calendario dello studio di 12 settimane
+
+PROMEMORIA GIORNALIERO
+Scegli un orario e Flashivo ti avvisa solo se hai carte da ripassare e non hai ancora studiato.
+
+PRIVATA E OFFLINE
+Niente account e niente cloud: le tue carte restano sul telefono. Esporta un mazzo come testo o salva una copia completa quando vuoi.
+
+16 LINGUE
+Italiano, inglese, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese.
+
+Flashivo è gratuita e mostra pubblicità. Puoi guardare un video facoltativo per avere 20 carte nuove in più per oggi o un'ora senza pubblicità.
+
+RELEASE NOTES (max 500)
+Prima versione di Flashivo: i tuoi mazzi di flashcard, importa da testo e CSV, ripasso intelligente con quattro pulsanti, gira la carta o scrivi la risposta, giorni di fila e statistiche, promemoria giornaliero, copia di sicurezza, 16 lingue.

@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Cartes mémoire
+
+SHORT DESCRIPTION (max 80)
+Créez des cartes et apprenez avec la répétition espacée, gratuit et hors ligne
+
+FULL DESCRIPTION (max 4000)
+Flashivo vous aide à retenir ce que vous étudiez. Créez vos propres paquets de cartes, importez des listes de mots en quelques secondes et révisez chaque carte juste avant de l'oublier. Vocabulaire, examens, médecine, droit, histoire, programmation : si vous pouvez l'écrire sur une carte, vous pouvez l'apprendre.
+
+RÉPÉTITION ESPACÉE INTELLIGENTE
+Après chaque carte, évaluez-vous : À revoir, Difficile, Bien ou Facile. Flashivo planifie la prochaine révision pour vous, de quelques minutes à plusieurs mois. Les cartes que vous maîtrisez reviennent rarement, celles que vous ratez reviennent vite. Quelques minutes par jour suffisent pour apprendre plus et oublier moins.
+
+CRÉEZ DES PAQUETS EN QUELQUES SECONDES
+• Ajoutez les cartes une par une avec recto et verso
+• Collez toute une liste : une carte par ligne, séparée par une tabulation, ; , = ou -
+• Importez des fichiers CSV et TXT depuis votre téléphone
+• Ajoutez automatiquement les cartes inversées pour apprendre dans les deux sens
+• Choisissez une couleur et une icône pour chaque paquet
+
+DEUX FAÇONS D'ÉTUDIER
+• Retournez la carte et évaluez-vous
+• Saisissez la réponse : Flashivo la vérifie sans tenir compte des majuscules ni des accents
+• « S'entraîner quand même » quand il ne reste plus rien à réviser
+
+DES STATISTIQUES MOTIVANTES
+• Série de jours et cartes étudiées aujourd'hui
+• Pourcentage de bonnes réponses sur les 30 derniers jours
+• Cartes apprises par paquet
+• Révisions à venir dans les 7 prochains jours
+• Calendrier d'étude sur 12 semaines
+
+RAPPEL QUOTIDIEN
+Choisissez une heure et Flashivo vous prévient uniquement si vous avez des cartes à réviser et n'avez pas encore étudié.
+
+PRIVÉ ET HORS LIGNE
+Aucun compte, aucun cloud : vos cartes restent sur votre téléphone. Exportez un paquet en texte ou enregistrez une sauvegarde complète quand vous voulez.
+
+16 LANGUES
+Anglais, italien, espagnol, français, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois.
+
+Flashivo est gratuit et affiche des publicités. Vous pouvez regarder une vidéo facultative pour débloquer 20 nouvelles cartes supplémentaires pour la journée ou une heure sans publicité.
+
+RELEASE NOTES (max 500)
+Première version de Flashivo : vos propres paquets de cartes, import depuis du texte et du CSV, répétition espacée intelligente avec quatre boutons, retourner ou saisir la réponse, série et statistiques, rappel quotidien, sauvegarde, 16 langues.

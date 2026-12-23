@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Flashcards Maker
+
+SHORT DESCRIPTION (max 80)
+Make flashcards and learn anything with spaced repetition, free and offline
+
+FULL DESCRIPTION (max 4000)
+Flashivo helps you remember what you study. Create your own flashcard decks, import word lists in seconds and review each card just before you would forget it. Vocabulary, exams, medicine, law, history, coding: if you can write it on a card, you can learn it.
+
+SMART SPACED REPETITION
+After each card rate yourself: Again, Hard, Good or Easy. Flashivo schedules the next review for you, from minutes to months. Cards you know come back rarely, cards you miss come back soon. A few minutes a day is enough to learn more and forget less.
+
+CREATE DECKS IN SECONDS
+• Add cards one by one with front and back
+• Paste a whole list: one card per line, separated by a tab, ; , = or -
+• Import CSV and TXT files from your phone
+• Add reversed cards automatically to learn both ways
+• Choose a color and an icon for every deck
+
+TWO WAYS TO STUDY
+• Flip the card and rate yourself
+• Type the answer: Flashivo checks it, ignoring capitals and accents
+• "Practice anyway" when there is nothing left to review
+
+STATS THAT MOTIVATE
+• Day streak and cards studied today
+• Percentage of correct answers in the last 30 days
+• Learned cards per deck
+• Reviews coming in the next 7 days
+• 12-week study calendar
+
+DAILY REMINDER
+Pick a time and Flashivo reminds you only if you have cards to review and have not studied yet.
+
+PRIVATE AND OFFLINE
+No account and no cloud: your cards stay on your phone. Export a deck as text or save a full backup file whenever you want.
+
+16 LANGUAGES
+English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese.
+
+Flashivo is free and shows ads. You can watch an optional video to unlock 20 extra new cards for the day or one hour without ads.
+
+RELEASE NOTES (max 500)
+First version of Flashivo: your own flashcard decks, import from text and CSV, smart spaced repetition with four buttons, flip or type the answer, streak and statistics, daily reminder, backup, 16 languages.

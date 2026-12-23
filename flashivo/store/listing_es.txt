@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Tarjetas de estudio
+
+SHORT DESCRIPTION (max 80)
+Crea tarjetas y aprende con repetición espaciada, gratis y sin conexión
+
+FULL DESCRIPTION (max 4000)
+Flashivo te ayuda a recordar lo que estudias. Crea tus propios mazos de tarjetas, importa listas de palabras en segundos y repasa cada tarjeta justo antes de olvidarla. Vocabulario, exámenes, medicina, derecho, historia, programación: si puedes escribirlo en una tarjeta, puedes aprenderlo.
+
+REPETICIÓN ESPACIADA INTELIGENTE
+Después de cada tarjeta valórate: Otra vez, Difícil, Bien o Fácil. Flashivo programa el próximo repaso por ti, de minutos a meses. Las tarjetas que sabes vuelven poco, las que fallas vuelven pronto. Unos minutos al día bastan para aprender más y olvidar menos.
+
+CREA MAZOS EN SEGUNDOS
+• Añade tarjetas una a una con anverso y reverso
+• Pega una lista entera: una tarjeta por línea, separada por tabulador, ; , = o -
+• Importa archivos CSV y TXT desde tu teléfono
+• Añade tarjetas inversas automáticamente para aprender en ambos sentidos
+• Elige un color y un icono para cada mazo
+
+DOS FORMAS DE ESTUDIAR
+• Da la vuelta a la tarjeta y valórate
+• Escribe la respuesta: Flashivo la comprueba sin tener en cuenta mayúsculas ni acentos
+• "Practicar de todos modos" cuando no queda nada por repasar
+
+ESTADÍSTICAS QUE MOTIVAN
+• Racha de días y tarjetas estudiadas hoy
+• Porcentaje de aciertos en los últimos 30 días
+• Tarjetas aprendidas por mazo
+• Repasos de los próximos 7 días
+• Calendario de estudio de 12 semanas
+
+RECORDATORIO DIARIO
+Elige una hora y Flashivo te avisa solo si tienes tarjetas por repasar y aún no has estudiado.
+
+PRIVADO Y SIN CONEXIÓN
+Sin cuenta y sin nube: tus tarjetas se quedan en tu teléfono. Exporta un mazo como texto o guarda una copia de seguridad completa cuando quieras.
+
+16 IDIOMAS
+Inglés, italiano, español, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, indonesio, vietnamita, japonés, coreano y chino.
+
+Flashivo es gratis y muestra anuncios. Puedes ver un vídeo opcional para desbloquear 20 tarjetas nuevas extra para el día o una hora sin anuncios.
+
+RELEASE NOTES (max 500)
+Primera versión de Flashivo: tus propios mazos de tarjetas, importación desde texto y CSV, repetición espaciada inteligente con cuatro botones, girar o escribir la respuesta, racha y estadísticas, recordatorio diario, copia de seguridad, 16 idiomas.

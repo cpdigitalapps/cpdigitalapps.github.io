@@ -1,0 +1,44 @@
+TITLE (max 30)
+Flashivo: Bilgi Kartları
+
+SHORT DESCRIPTION (max 80)
+Kart oluştur, akıllı aralıklı tekrarla öğren, ücretsiz ve çevrimdışı
+
+FULL DESCRIPTION (max 4000)
+Flashivo, çalıştığın şeyleri hatırlamana yardım eder. Kendi kart destelerini oluştur, kelime listelerini saniyeler içinde içe aktar ve her kartı unutmadan hemen önce tekrar et. Kelime bilgisi, sınavlar, tıp, hukuk, tarih, kodlama: karta yazabiliyorsan öğrenebilirsin.
+
+AKILLI ARALIKLI TEKRAR
+Her karttan sonra kendini değerlendir: Tekrar, Zor, İyi veya Kolay. Flashivo bir sonraki tekrarı dakikalardan aylara kadar senin için planlar. Bildiğin kartlar seyrek, kaçırdıkların yakında geri gelir. Günde birkaç dakika, daha çok öğrenmek ve daha az unutmak için yeter.
+
+SANİYELER İÇİNDE DESTE OLUŞTUR
+• Kartları ön ve arka yüzle tek tek ekle
+• Tüm listeyi yapıştır: her satırda bir kart, sekme, ; , = veya - ile ayrılmış
+• Telefonundan CSV ve TXT dosyaları içe aktar
+• Her iki yönde öğrenmek için ters kartları otomatik ekle
+• Her deste için bir renk ve simge seç
+
+İKİ ÇALIŞMA YOLU
+• Kartı çevir ve kendini değerlendir
+• Cevabı yaz: Flashivo büyük harf ve aksanlara bakmadan kontrol eder
+• Tekrar edecek kart kalmadığında "Yine de çalış"
+
+MOTİVE EDEN İSTATİSTİKLER
+• Gün serisi ve bugün çalışılan kartlar
+• Son 30 günde doğru cevap yüzdesi
+• Deste başına öğrenilen kartlar
+• Önümüzdeki 7 günün tekrarları
+• 12 haftalık çalışma takvimi
+
+GÜNLÜK HATIRLATMA
+Bir saat seç; Flashivo yalnızca tekrar edilecek kartın varsa ve henüz çalışmadıysan hatırlatır.
+
+ÖZEL VE ÇEVRİMDIŞI
+Hesap yok, bulut yok: kartların telefonunda kalır. İstediğin zaman bir desteyi metin olarak dışa aktar veya tam yedek dosyası kaydet.
+
+16 DİL
+İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Türkçe, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince.
+
+Flashivo ücretsizdir ve reklam gösterir. İsteğe bağlı bir video izleyerek gün için 20 ek yeni kartın kilidini açabilir veya bir saat reklamsız kullanabilirsin.
+
+RELEASE NOTES (max 500)
+Flashivo'nun ilk sürümü: kendi kart destelerin, metin ve CSV'den içe aktarma, dört düğmeli akıllı aralıklı tekrar, kartı çevir veya cevabı yaz, seri ve istatistikler, günlük hatırlatma, yedekleme, 16 dil.
