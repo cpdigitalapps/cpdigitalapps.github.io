@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Kreditrechner
+
+SHORT DESCRIPTION (max 80)
+Kreditrechner für Baufinanzierung und Darlehen: Rate, Effektivzins, Tilgungsplan
+
+FULL DESCRIPTION (max 4000)
+Ratello ist ein einfacher und genauer Rechner für Baufinanzierung und Darlehen. Gib Betrag, Zinssatz und Laufzeit ein: Du siehst sofort die monatliche Rate, die Gesamtzinsen, die Gesamtkosten und den Effektivzins. Kein Konto, keine Anmeldung, alles bleibt auf deinem Handy.
+
+DIE RATE IN EINER SEKUNDE
+• Annuitätendarlehen (der Klassiker) oder Ratentilgung mit sinkenden Raten
+• Gesamtzinsen, Gesamtsumme und Zeit bis zur vollständigen Tilgung
+• Füge Nebenkosten und monatliche Kosten wie die Versicherung hinzu, um den echten Effektivzins zu sehen
+
+TILGUNGSPLAN
+• Jahr für Jahr oder Monat für Monat: Zinsen, Tilgung und Restschuld
+• Eine übersichtliche Grafik von Zinsen und Tilgung für jedes Jahr
+• Exportiere den vollständigen Plan als CSV-Datei für Excel oder Google Tabellen
+
+SONDERTILGUNG UND VORZEITIGE RÜCKZAHLUNG
+• Simuliere eine Einmalzahlung in einem beliebigen Jahr
+• Wähle: kürzere Laufzeit oder niedrigere Rate
+• Füge jeden Monat einen Zusatzbetrag hinzu
+• Sieh, wie viele Zinsen du sparst und wie viel früher du fertig bist
+
+SIMULATION BEI VARIABLEM ZINS
+Probiere aus, was passiert, wenn sich der Zins nach einigen Jahren ändert: Ratello berechnet die neue Rate. Es ist nur eine Simulation, denn niemand kann künftige Zinsen vorhersagen.
+
+ANGEBOTE VERGLEICHEN
+Stelle bis zu 4 Angebote mit Zins, Laufzeit, Gebühren und monatlichen Kosten nebeneinander. Ratello zeigt Rate, Effektivzins und Gesamtkosten und markiert das günstigste Angebot.
+
+WIE VIEL KANN ICH LEIHEN?
+Gib die monatliche Rate ein, die du dir leisten kannst, und sieh die Darlehenssumme, die du erreichen könntest.
+
+MEHR
+• Speichere deine Simulationen und öffne sie später wieder
+• Wähle deine Währung
+• Funktioniert offline
+• 16 Sprachen: Englisch, Italienisch, Spanisch, Französisch, Deutsch, Portugiesisch, Russisch, Türkisch, Polnisch, Niederländisch, Ukrainisch, Indonesisch, Vietnamesisch, Japanisch, Koreanisch und Chinesisch
+
+NUR BERECHNUNGEN
+Ratello rechnet nur. Es ist keine Finanzberatung und kein Kreditangebot. Echte Darlehen können andere Regeln, Gebühren und Rundungen haben: Prüfe immer die offiziellen Unterlagen deiner Bank oder deines Kreditgebers.
+
+Ratello ist kostenlos und zeigt Werbung. Du kannst ein Video ansehen, um die App 30 Minuten ohne Werbung zu nutzen.
+
+RELEASE NOTES (max 500)
+Erste Version von Ratello: monatliche Rate, Annuität oder Ratentilgung, Effektivzins mit Gebühren, Tilgungsplan mit Grafik und CSV-Export, Sondertilgung und vorzeitige Rückzahlung, Simulation bei variablem Zins, Vergleich von bis zu 4 Angeboten, wie viel kann ich leihen, gespeicherte Simulationen, 16 Sprachen.

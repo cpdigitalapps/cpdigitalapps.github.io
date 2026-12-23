@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Tính khoản vay
+
+SHORT DESCRIPTION (max 80)
+Tính khoản vay mua nhà và vay tiêu dùng: tiền trả hàng tháng, lịch trả nợ, lãi
+
+FULL DESCRIPTION (max 4000)
+Ratello là công cụ tính khoản vay mua nhà và vay tiêu dùng đơn giản và chính xác. Nhập số tiền, lãi suất và kỳ hạn: bạn thấy ngay số tiền trả hàng tháng, tổng tiền lãi, tổng chi phí và lãi suất thực tế. Không cần tài khoản, không cần đăng ký, mọi thứ nằm trên điện thoại của bạn.
+
+TIỀN TRẢ HÀNG THÁNG TRONG MỘT GIÂY
+• Trả đều hàng tháng (khoản vay kinh điển) hoặc gốc đều với số tiền trả giảm dần
+• Tổng tiền lãi, tổng số tiền đã trả và thời gian tất toán
+• Thêm phí ban đầu và chi phí hàng tháng như bảo hiểm để thấy lãi suất thực tế
+
+LỊCH TRẢ NỢ
+• Theo từng năm hoặc từng tháng: tiền lãi, tiền gốc và dư nợ còn lại
+• Biểu đồ rõ ràng về tiền lãi và tiền gốc cho mỗi năm
+• Xuất toàn bộ lịch trả nợ thành tệp CSV cho Excel hoặc Google Sheets
+
+TRẢ THÊM VÀ TẤT TOÁN SỚM
+• Mô phỏng một khoản trả một lần vào bất kỳ năm nào
+• Chọn: rút ngắn kỳ hạn hoặc giảm số tiền trả hàng tháng
+• Thêm một khoản trả thêm mỗi tháng
+• Xem bạn tiết kiệm được bao nhiêu tiền lãi và hoàn tất sớm hơn bao lâu
+
+MÔ PHỎNG LÃI SUẤT THẢ NỔI
+Thử xem điều gì xảy ra nếu lãi suất thay đổi sau vài năm: Ratello tính lại số tiền trả mới. Đây chỉ là mô phỏng, vì không ai có thể dự đoán lãi suất tương lai.
+
+SO SÁNH CÁC KHOẢN VAY
+Đặt tối đa 4 đề nghị cạnh nhau với lãi suất, kỳ hạn, phí và chi phí hàng tháng. Ratello hiển thị số tiền trả hàng tháng, lãi suất thực tế và tổng chi phí, đồng thời đánh dấu khoản rẻ nhất.
+
+TÔI CÓ THỂ VAY BAO NHIÊU?
+Nhập số tiền trả hàng tháng bạn có thể chi trả và xem số tiền vay bạn có thể đạt được.
+
+THÊM
+• Lưu các mô phỏng và mở lại sau
+• Chọn đơn vị tiền tệ của bạn
+• Hoạt động ngoại tuyến
+• 16 ngôn ngữ: tiếng Anh, Ý, Tây Ban Nha, Pháp, Đức, Bồ Đào Nha, Nga, Thổ Nhĩ Kỳ, Ba Lan, Hà Lan, Ukraina, Indonesia, Việt Nam, Nhật, Hàn và Trung
+
+CHỈ LÀ TÍNH TOÁN
+Ratello chỉ thực hiện phép tính. Đây không phải là tư vấn tài chính và không phải là đề nghị cho vay. Khoản vay thực tế có thể có quy định, phí và cách làm tròn khác: hãy luôn kiểm tra tài liệu chính thức của ngân hàng hoặc bên cho vay.
+
+Ratello miễn phí và có quảng cáo. Bạn có thể xem một video để dùng ứng dụng 30 phút không có quảng cáo.
+
+RELEASE NOTES (max 500)
+Phiên bản đầu tiên của Ratello: tiền trả hàng tháng, trả đều hoặc gốc đều, lãi suất thực tế kèm phí, lịch trả nợ có biểu đồ và xuất CSV, trả thêm và tất toán sớm, mô phỏng lãi suất thả nổi, so sánh tối đa 4 đề nghị, tôi có thể vay bao nhiêu, mô phỏng đã lưu, 16 ngôn ngữ.

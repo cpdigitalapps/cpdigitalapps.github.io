@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Simulador de Crédito
+
+SHORT DESCRIPTION (max 80)
+Simulador de financiamento e empréstimo: prestação, CET, amortização e comparar
+
+FULL DESCRIPTION (max 4000)
+O Ratello é uma calculadora de financiamento imobiliário e empréstimo simples e precisa. Digite valor, taxa de juros e prazo: você vê na hora a prestação mensal, o total de juros, o custo total e o custo efetivo total (CET). Sem conta, sem cadastro, tudo fica no seu celular.
+
+A PRESTAÇÃO EM UM SEGUNDO
+• Prestações iguais (Tabela Price, o financiamento clássico) ou amortização constante com prestações decrescentes
+• Total de juros, total pago e tempo até a quitação
+• Adicione taxas iniciais e custos mensais como o seguro para ver o CET real
+
+TABELA DE AMORTIZAÇÃO
+• Ano a ano ou mês a mês: juros, amortização e saldo devedor
+• Um gráfico claro de juros e amortização para cada ano
+• Exporte a tabela completa em arquivo CSV para Excel ou Planilhas Google
+
+AMORTIZAÇÃO EXTRA E QUITAÇÃO ANTECIPADA
+• Simule um pagamento único em qualquer ano
+• Escolha: prazo menor ou prestação menor
+• Adicione um valor extra todo mês
+• Veja quanto você economiza em juros e quanto tempo antes termina de pagar
+
+SIMULAÇÃO DE TAXA VARIÁVEL
+Teste o que acontece se a taxa mudar depois de alguns anos: o Ratello recalcula a nova prestação. É apenas uma simulação, porque ninguém consegue prever as taxas futuras.
+
+COMPARE OFERTAS
+Coloque até 4 ofertas lado a lado com taxa, prazo, tarifas e custos mensais. O Ratello mostra prestação, CET e custo total e destaca a mais barata.
+
+QUANTO POSSO PEDIR?
+Digite a prestação mensal que você pode pagar e veja o valor do empréstimo que poderia conseguir.
+
+MAIS
+• Salve suas simulações e abra de novo mais tarde
+• Escolha a sua moeda
+• Funciona sem internet
+• 16 idiomas: inglês, italiano, espanhol, francês, alemão, português, russo, turco, polonês, holandês, ucraniano, indonésio, vietnamita, japonês, coreano e chinês
+
+SOMENTE CÁLCULOS
+O Ratello apenas faz cálculos. Não é consultoria financeira nem oferta de crédito. Empréstimos reais podem ter regras, tarifas e arredondamentos diferentes: confira sempre os documentos oficiais do seu banco ou financeira.
+
+O Ratello é gratuito e mostra anúncios. Você pode assistir a um vídeo para usá-lo por 30 minutos sem anúncios.
+
+RELEASE NOTES (max 500)
+Primeira versão do Ratello: prestação mensal, prestações iguais ou amortização constante, CET com tarifas, tabela de amortização com gráfico e exportação CSV, pagamentos extras e quitação antecipada, simulação de taxa variável, comparação de até 4 ofertas, quanto posso pedir, simulações salvas, 16 idiomas.

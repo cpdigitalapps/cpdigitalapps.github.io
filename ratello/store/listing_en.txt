@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Mortgage Calculator
+
+SHORT DESCRIPTION (max 80)
+Mortgage and loan calculator with schedule, APR, extra payments and compare
+
+FULL DESCRIPTION (max 4000)
+Ratello is a simple and accurate mortgage and loan calculator. Enter amount, interest rate and term: you instantly see the monthly payment, the total interest, the total cost and the APR. No account, no sign-up, everything stays on your phone.
+
+MONTHLY PAYMENT IN ONE SECOND
+• Equal payments (the classic mortgage) or equal principal with decreasing payments
+• Total interest, total paid and payoff time
+• Add upfront fees and monthly costs such as insurance to see the real APR
+
+AMORTIZATION SCHEDULE
+• Year by year or month by month: interest, principal and remaining balance
+• A clear chart of interest and principal for every year
+• Export the full schedule as a CSV file for Excel or Google Sheets
+
+EXTRA PAYMENTS AND EARLY PAYOFF
+• Simulate a one-off payment in any year
+• Choose: shorter term or lower payment
+• Add an extra amount every month
+• See how much interest you save and how much earlier you finish
+
+VARIABLE RATE SIMULATION
+Try what happens if the rate changes after some years: Ratello recalculates the new payment. It is only a simulation, because nobody can predict future rates.
+
+COMPARE OFFERS
+Put up to 4 offers side by side with rate, term, fees and monthly costs. Ratello shows payment, APR and total cost, and marks the cheapest one.
+
+HOW MUCH CAN I BORROW?
+Enter the monthly payment you can afford and see the loan amount you could reach.
+
+MORE
+• Save your simulations and open them again later
+• Choose your currency
+• Works offline
+• 16 languages: English, Italian, Spanish, French, German, Portuguese, Russian, Turkish, Polish, Dutch, Ukrainian, Indonesian, Vietnamese, Japanese, Korean and Chinese
+
+ONLY CALCULATIONS
+Ratello only does math. It is not financial advice and it is not a loan offer. Real loans can have different rules, fees and rounding: always check the official documents of your bank or lender.
+
+Ratello is free and shows ads. You can watch a video to use it 30 minutes without ads.
+
+RELEASE NOTES (max 500)
+First version of Ratello: monthly payment, equal payments or equal principal, APR with fees, amortization schedule with chart and CSV export, extra payments and early payoff, variable rate simulation, compare up to 4 offers, how much can I borrow, saved simulations, 16 languages.

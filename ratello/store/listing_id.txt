@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Kalkulator KPR
+
+SHORT DESCRIPTION (max 80)
+Kalkulator KPR dan pinjaman: cicilan, jadwal angsuran, pelunasan dipercepat
+
+FULL DESCRIPTION (max 4000)
+Ratello adalah kalkulator KPR dan pinjaman yang sederhana dan akurat. Masukkan jumlah pinjaman, suku bunga, dan jangka waktu: Anda langsung melihat cicilan bulanan, total bunga, total biaya, dan suku bunga efektif. Tanpa akun, tanpa pendaftaran, semuanya tersimpan di ponsel Anda.
+
+CICILAN DALAM SATU DETIK
+• Cicilan tetap (anuitas, KPR klasik) atau pokok tetap dengan cicilan menurun
+• Total bunga, total yang dibayar, dan lama waktu hingga lunas
+• Tambahkan biaya awal dan biaya bulanan seperti asuransi untuk melihat bunga efektif yang sebenarnya
+
+JADWAL ANGSURAN
+• Tahun demi tahun atau bulan demi bulan: bunga, pokok, dan sisa pinjaman
+• Grafik bunga dan pokok yang jelas untuk setiap tahun
+• Ekspor jadwal lengkap sebagai file CSV untuk Excel atau Google Sheets
+
+PEMBAYARAN EXTRA DAN PELUNASAN DIPERCEPAT
+• Simulasikan pembayaran sekali bayar di tahun mana pun
+• Pilih: jangka waktu lebih pendek atau cicilan lebih rendah
+• Tambahkan jumlah ekstra setiap bulan
+• Lihat berapa banyak bunga yang Anda hemat dan seberapa cepat Anda selesai
+
+SIMULASI BUNGA MENGAMBANG
+Coba lihat apa yang terjadi jika bunga berubah setelah beberapa tahun: Ratello menghitung ulang cicilan baru. Ini hanya simulasi, karena tidak ada yang bisa memprediksi suku bunga di masa depan.
+
+BANDINGKAN PENAWARAN
+Letakkan hingga 4 penawaran berdampingan dengan bunga, jangka waktu, biaya, dan biaya bulanan. Ratello menampilkan cicilan, bunga efektif, dan total biaya, lalu menandai yang paling murah.
+
+BERAPA YANG BISA SAYA PINJAM?
+Masukkan cicilan bulanan yang sanggup Anda bayar dan lihat jumlah pinjaman yang bisa Anda capai.
+
+LAINNYA
+• Simpan simulasi dan buka lagi nanti
+• Pilih mata uang Anda
+• Bekerja secara offline
+• 16 bahasa: Inggris, Italia, Spanyol, Prancis, Jerman, Portugis, Rusia, Turki, Polandia, Belanda, Ukraina, Indonesia, Vietnam, Jepang, Korea, dan Tionghoa
+
+HANYA PERHITUNGAN
+Ratello hanya melakukan perhitungan. Ini bukan nasihat keuangan dan bukan penawaran pinjaman. Pinjaman sungguhan bisa memiliki aturan, biaya, dan pembulatan yang berbeda: selalu periksa dokumen resmi bank atau pemberi pinjaman Anda.
+
+Ratello gratis dan menampilkan iklan. Anda bisa menonton video untuk memakainya 30 menit tanpa iklan.
+
+RELEASE NOTES (max 500)
+Versi pertama Ratello: cicilan bulanan, cicilan tetap atau pokok tetap, bunga efektif dengan biaya, jadwal angsuran dengan grafik dan ekspor CSV, pembayaran extra dan pelunasan dipercepat, simulasi bunga mengambang, bandingkan hingga 4 penawaran, berapa yang bisa saya pinjam, simulasi tersimpan, 16 bahasa.

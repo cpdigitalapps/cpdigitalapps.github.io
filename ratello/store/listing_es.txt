@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Calculadora Hipoteca
+
+SHORT DESCRIPTION (max 80)
+Calculadora de hipoteca y préstamo: cuota, TAE, amortización anticipada
+
+FULL DESCRIPTION (max 4000)
+Ratello es una calculadora de hipotecas y préstamos sencilla y precisa. Introduce importe, tipo de interés y plazo: verás al instante la cuota mensual, los intereses totales, el coste total y la TAE. Sin cuenta, sin registro, todo se queda en tu teléfono.
+
+LA CUOTA EN UN SEGUNDO
+• Cuotas iguales (la hipoteca clásica o sistema francés) o amortización de capital constante con cuotas decrecientes
+• Intereses totales, total pagado y tiempo hasta la cancelación
+• Añade gastos iniciales y costes mensuales como el seguro para ver la TAE real
+
+CUADRO DE AMORTIZACIÓN
+• Año a año o mes a mes: intereses, capital y saldo pendiente
+• Un gráfico claro de intereses y capital para cada año
+• Exporta el cuadro completo en un archivo CSV para Excel u Hojas de cálculo de Google
+
+AMORTIZACIÓN ANTICIPADA Y PAGOS EXTRA
+• Simula un pago único en cualquier año
+• Elige: reducir el plazo o reducir la cuota
+• Añade un importe extra cada mes
+• Descubre cuántos intereses ahorras y cuánto antes terminas de pagar
+
+SIMULACIÓN DE TIPO VARIABLE
+Prueba qué pasa si el tipo cambia después de unos años: Ratello recalcula la nueva cuota. Es solo una simulación, porque nadie puede predecir los tipos futuros.
+
+COMPARA OFERTAS
+Pon hasta 4 ofertas una al lado de otra con tipo, plazo, gastos y costes mensuales. Ratello muestra cuota, TAE y coste total, y marca la más barata.
+
+¿CUÁNTO PUEDO PEDIR?
+Introduce la cuota mensual que puedes pagar y mira el importe del préstamo que podrías conseguir.
+
+MÁS
+• Guarda tus simulaciones y ábrelas más tarde
+• Elige tu moneda
+• Funciona sin conexión
+• 16 idiomas: inglés, italiano, español, francés, alemán, portugués, ruso, turco, polaco, neerlandés, ucraniano, indonesio, vietnamita, japonés, coreano y chino
+
+SOLO CÁLCULOS
+Ratello solo hace cálculos. No es asesoramiento financiero ni una oferta de préstamo. Los préstamos reales pueden tener normas, gastos y redondeos distintos: revisa siempre los documentos oficiales de tu banco o prestamista.
+
+Ratello es gratuita y muestra anuncios. Puedes ver un vídeo para usarla 30 minutos sin anuncios.
+
+RELEASE NOTES (max 500)
+Primera versión de Ratello: cuota mensual, cuotas iguales o amortización de capital constante, TAE con gastos, cuadro de amortización con gráfico y exportación CSV, pagos extra y amortización anticipada, simulación de tipo variable, comparar hasta 4 ofertas, cuánto puedo pedir, simulaciones guardadas, 16 idiomas.

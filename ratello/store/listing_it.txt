@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Calcolo Rata Mutuo
+
+SHORT DESCRIPTION (max 80)
+Calcola rata di mutuo e prestito, TAEG, estinzione anticipata e confronto
+
+FULL DESCRIPTION (max 4000)
+Ratello è un calcolatore di mutuo e prestito semplice e preciso. Inserisci importo, tasso e durata: vedi subito la rata mensile, gli interessi totali, il costo totale e il TAEG. Nessun account, nessuna registrazione, tutto resta sul tuo telefono.
+
+LA RATA IN UN SECONDO
+• Rata costante (il classico mutuo alla francese) oppure quota capitale costante con rata decrescente
+• Interessi totali, totale pagato e durata
+• Aggiungi spese iniziali e costi mensili come l'assicurazione per vedere il TAEG reale
+
+PIANO DI AMMORTAMENTO
+• Anno per anno o mese per mese: interessi, capitale e debito residuo
+• Un grafico chiaro di interessi e capitale per ogni anno
+• Esporta il piano completo in un file CSV per Excel o Fogli Google
+
+ESTINZIONE ANTICIPATA E VERSAMENTI EXTRA
+• Simula un versamento una tantum in qualsiasi anno
+• Scegli: ridurre la durata o ridurre la rata
+• Aggiungi un importo extra ogni mese
+• Scopri quanti interessi risparmi e quanto prima finisci di pagare
+
+SIMULAZIONE DEL TASSO VARIABILE
+Prova cosa succede se il tasso cambia dopo alcuni anni: Ratello ricalcola la nuova rata. È solo una simulazione, perché nessuno può prevedere i tassi futuri.
+
+CONFRONTA LE OFFERTE
+Metti fino a 4 offerte una accanto all'altra con tasso, durata, spese e costi mensili. Ratello mostra rata, TAEG e costo totale e segnala la più conveniente.
+
+QUANTO POSSO CHIEDERE?
+Inserisci la rata mensile che puoi permetterti e vedi l'importo del prestito che potresti ottenere.
+
+ALTRO
+• Salva le simulazioni e riaprile più tardi
+• Scegli la tua valuta
+• Funziona offline
+• 16 lingue: inglese, italiano, spagnolo, francese, tedesco, portoghese, russo, turco, polacco, olandese, ucraino, indonesiano, vietnamita, giapponese, coreano e cinese
+
+SOLO CALCOLI
+Ratello fa solo calcoli. Non è una consulenza finanziaria e non è un'offerta di prestito. I finanziamenti reali possono avere regole, spese e arrotondamenti diversi: controlla sempre i documenti ufficiali della tua banca o del tuo finanziatore.
+
+Ratello è gratuita e mostra pubblicità. Puoi guardare un video per usarla 30 minuti senza pubblicità.
+
+RELEASE NOTES (max 500)
+Prima versione di Ratello: rata mensile, rata costante o quota capitale costante, TAEG con spese, piano di ammortamento con grafico ed esportazione CSV, versamenti extra ed estinzione anticipata, simulazione del tasso variabile, confronto fino a 4 offerte, quanto posso chiedere, simulazioni salvate, 16 lingue.

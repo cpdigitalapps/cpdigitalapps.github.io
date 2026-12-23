@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Simulateur de Prêt
+
+SHORT DESCRIPTION (max 80)
+Calculateur de prêt et crédit immobilier : mensualité, TAEG, anticipé
+
+FULL DESCRIPTION (max 4000)
+Ratello est un calculateur de prêt immobilier et de crédit simple et précis. Saisissez le montant, le taux et la durée : vous voyez aussitôt la mensualité, le total des intérêts, le coût total et le TAEG. Pas de compte, pas d'inscription, tout reste sur votre téléphone.
+
+LA MENSUALITÉ EN UNE SECONDE
+• Mensualités constantes (le prêt classique) ou amortissement constant avec mensualités dégressives
+• Total des intérêts, total payé et durée de remboursement
+• Ajoutez les frais initiaux et les coûts mensuels comme l'assurance pour voir le TAEG réel
+
+TABLEAU D'AMORTISSEMENT
+• Année par année ou mois par mois : intérêts, capital et capital restant dû
+• Un graphique clair des intérêts et du capital pour chaque année
+• Exportez le tableau complet en fichier CSV pour Excel ou Google Sheets
+
+REMBOURSEMENT ANTICIPÉ ET VERSEMENTS EXTRA
+• Simulez un versement exceptionnel lors de n'importe quelle année
+• Choisissez : durée plus courte ou mensualité plus basse
+• Ajoutez un montant supplémentaire chaque mois
+• Voyez combien d'intérêts vous économisez et combien de temps vous gagnez
+
+SIMULATION DE TAUX VARIABLE
+Essayez ce qui se passe si le taux change après quelques années : Ratello recalcule la nouvelle mensualité. Ce n'est qu'une simulation, car personne ne peut prédire les taux futurs.
+
+COMPAREZ LES OFFRES
+Placez jusqu'à 4 offres côte à côte avec taux, durée, frais et coûts mensuels. Ratello affiche mensualité, TAEG et coût total, et signale la moins chère.
+
+COMBIEN PUIS-JE EMPRUNTER ?
+Saisissez la mensualité que vous pouvez assumer et voyez le montant du prêt que vous pourriez obtenir.
+
+ET AUSSI
+• Enregistrez vos simulations et rouvrez-les plus tard
+• Choisissez votre devise
+• Fonctionne hors ligne
+• 16 langues : anglais, italien, espagnol, français, allemand, portugais, russe, turc, polonais, néerlandais, ukrainien, indonésien, vietnamien, japonais, coréen et chinois
+
+UNIQUEMENT DES CALCULS
+Ratello ne fait que des calculs. Ce n'est ni un conseil financier ni une offre de prêt. Les prêts réels peuvent avoir des règles, des frais et des arrondis différents : vérifiez toujours les documents officiels de votre banque ou de votre prêteur.
+
+Ratello est gratuite et affiche des publicités. Vous pouvez regarder une vidéo pour l'utiliser 30 minutes sans publicité.
+
+RELEASE NOTES (max 500)
+Première version de Ratello : mensualité, mensualités constantes ou amortissement constant, TAEG avec frais, tableau d'amortissement avec graphique et export CSV, versements extra et remboursement anticipé, simulation de taux variable, comparaison jusqu'à 4 offres, combien puis-je emprunter, simulations enregistrées, 16 langues.

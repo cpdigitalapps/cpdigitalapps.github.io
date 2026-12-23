@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Hypotheekcalculator
+
+SHORT DESCRIPTION (max 80)
+Hypotheek en lening berekenen: maandlast, JKP, extra aflossen, vergelijken
+
+FULL DESCRIPTION (max 4000)
+Ratello is een eenvoudige en nauwkeurige rekenhulp voor hypotheken en leningen. Voer bedrag, rente en looptijd in: je ziet direct de maandlast, de totale rente, de totale kosten en de jaarlijkse kosten (JKP). Geen account, geen aanmelding, alles blijft op je telefoon.
+
+DE MAANDLAST IN ÉÉN SECONDE
+• Annuïteiten (de klassieke hypotheek) of lineaire aflossing met dalende maandlasten
+• Totale rente, totaal betaald en tijd tot volledige aflossing
+• Voeg afsluitkosten en maandelijkse kosten zoals verzekering toe om de echte JKP te zien
+
+AFLOSSINGSSCHEMA
+• Jaar voor jaar of maand voor maand: rente, aflossing en restschuld
+• Een duidelijke grafiek van rente en aflossing per jaar
+• Exporteer het volledige schema als CSV-bestand voor Excel of Google Spreadsheets
+
+EXTRA AFLOSSEN EN VOORTIJDIG AFLOSSEN
+• Simuleer een eenmalige extra aflossing in elk jaar
+• Kies: kortere looptijd of lagere maandlast
+• Voeg elke maand een extra bedrag toe
+• Zie hoeveel rente je bespaart en hoeveel eerder je klaar bent
+
+SIMULATIE VAN VARIABELE RENTE
+Probeer wat er gebeurt als de rente na een aantal jaren verandert: Ratello berekent de nieuwe maandlast. Het is alleen een simulatie, want niemand kan toekomstige rentes voorspellen.
+
+VERGELIJK AANBIEDINGEN
+Zet maximaal 4 aanbiedingen naast elkaar met rente, looptijd, kosten en maandelijkse lasten. Ratello toont maandlast, JKP en totale kosten en markeert de goedkoopste.
+
+HOEVEEL KAN IK LENEN?
+Voer de maandlast in die je kunt betalen en zie het leenbedrag dat je zou kunnen bereiken.
+
+MEER
+• Bewaar je simulaties en open ze later opnieuw
+• Kies je valuta
+• Werkt offline
+• 16 talen: Engels, Italiaans, Spaans, Frans, Duits, Portugees, Russisch, Turks, Pools, Nederlands, Oekraïens, Indonesisch, Vietnamees, Japans, Koreaans en Chinees
+
+ALLEEN BEREKENINGEN
+Ratello rekent alleen. Het is geen financieel advies en geen leningaanbod. Echte leningen kunnen andere regels, kosten en afrondingen hebben: controleer altijd de officiële documenten van je bank of geldverstrekker.
+
+Ratello is gratis en toont advertenties. Je kunt een video bekijken om de app 30 minuten zonder advertenties te gebruiken.
+
+RELEASE NOTES (max 500)
+Eerste versie van Ratello: maandlast, annuïteiten of lineaire aflossing, JKP met kosten, aflossingsschema met grafiek en CSV-export, extra aflossingen en voortijdig aflossen, simulatie van variabele rente, vergelijk tot 4 aanbiedingen, hoeveel kan ik lenen, bewaarde simulaties, 16 talen.

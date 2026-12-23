@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Kalkulator Kredytu
+
+SHORT DESCRIPTION (max 80)
+Kalkulator kredytu hipotecznego i pożyczki: rata, RRSO, nadpłata, porównanie
+
+FULL DESCRIPTION (max 4000)
+Ratello to prosty i dokładny kalkulator kredytu hipotecznego i pożyczki. Wpisz kwotę, oprocentowanie i okres: od razu zobaczysz miesięczną ratę, łączne odsetki, całkowity koszt i RRSO. Bez konta, bez rejestracji, wszystko zostaje w Twoim telefonie.
+
+RATA W JEDNĄ SEKUNDĘ
+• Raty równe (klasyczny kredyt) lub raty malejące ze stałą częścią kapitałową
+• Łączne odsetki, suma wpłat i czas spłaty
+• Dodaj prowizję i opłaty miesięczne, na przykład ubezpieczenie, aby zobaczyć prawdziwe RRSO
+
+HARMONOGRAM SPŁAT
+• Rok po roku lub miesiąc po miesiącu: odsetki, kapitał i pozostałe zadłużenie
+• Czytelny wykres odsetek i kapitału dla każdego roku
+• Wyeksportuj pełny harmonogram do pliku CSV dla Excela lub Arkuszy Google
+
+NADPŁATY I WCZEŚNIEJSZA SPŁATA
+• Zasymuluj jednorazową nadpłatę w dowolnym roku
+• Wybierz: krótszy okres lub niższa rata
+• Dodaj dodatkową kwotę co miesiąc
+• Zobacz, ile odsetek oszczędzasz i o ile wcześniej kończysz spłatę
+
+SYMULACJA ZMIENNEJ STOPY
+Sprawdź, co się stanie, jeśli stopa zmieni się po kilku latach: Ratello przeliczy nową ratę. To tylko symulacja, bo nikt nie przewidzi przyszłych stóp.
+
+PORÓWNAJ OFERTY
+Zestaw obok siebie do 4 ofert z oprocentowaniem, okresem, opłatami i kosztami miesięcznymi. Ratello pokaże ratę, RRSO i całkowity koszt oraz oznaczy najtańszą ofertę.
+
+ILE MOGĘ POŻYCZYĆ?
+Wpisz miesięczną ratę, na którą Cię stać, i zobacz kwotę kredytu, jaką możesz uzyskać.
+
+WIĘCEJ
+• Zapisuj symulacje i otwieraj je później
+• Wybierz swoją walutę
+• Działa offline
+• 16 języków: angielski, włoski, hiszpański, francuski, niemiecki, portugalski, rosyjski, turecki, polski, niderlandzki, ukraiński, indonezyjski, wietnamski, japoński, koreański i chiński
+
+TYLKO OBLICZENIA
+Ratello wykonuje wyłącznie obliczenia. To nie jest porada finansowa ani oferta kredytu. Prawdziwe kredyty mogą mieć inne zasady, opłaty i zaokrąglenia: zawsze sprawdzaj oficjalne dokumenty swojego banku lub kredytodawcy.
+
+Ratello jest bezpłatne i wyświetla reklamy. Możesz obejrzeć film, aby korzystać z aplikacji przez 30 minut bez reklam.
+
+RELEASE NOTES (max 500)
+Pierwsza wersja Ratello: miesięczna rata, raty równe lub malejące, RRSO z opłatami, harmonogram spłat z wykresem i eksportem CSV, nadpłaty i wcześniejsza spłata, symulacja zmiennej stopy, porównanie do 4 ofert, ile mogę pożyczyć, zapisane symulacje, 16 języków.

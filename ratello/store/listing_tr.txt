@@ -1,0 +1,47 @@
+TITLE (max 30)
+Ratello: Kredi Hesaplama
+
+SHORT DESCRIPTION (max 80)
+Konut ve ihtiyaç kredisi hesaplama: taksit, ödeme planı, erken kapama
+
+FULL DESCRIPTION (max 4000)
+Ratello basit ve doğru bir konut ve ihtiyaç kredisi hesaplayıcısıdır. Tutarı, faiz oranını ve vadeyi girin: aylık taksiti, toplam faizi, toplam maliyeti ve yıllık maliyet oranını anında görün. Hesap yok, kayıt yok, her şey telefonunuzda kalır.
+
+TAKSİT BİR SANİYEDE
+• Eşit taksitler (klasik kredi) veya eşit anapara ödemeli azalan taksitler
+• Toplam faiz, toplam ödeme ve kapanış süresi
+• Gerçek yıllık maliyet oranını görmek için tahsis ücreti gibi başlangıç masraflarını ve sigorta gibi aylık giderleri ekleyin
+
+ÖDEME PLANI
+• Yıl yıl veya ay ay: faiz, anapara ve kalan borç
+• Her yıl için faiz ve anaparanın net bir grafiği
+• Tüm planı Excel veya Google E-Tablolar için CSV dosyası olarak dışa aktarın
+
+EK ÖDEME VE ERKEN KAPAMA
+• İstediğiniz yılda tek seferlik bir ödemeyi simüle edin
+• Seçin: daha kısa vade veya daha düşük taksit
+• Her ay ek bir tutar ekleyin
+• Ne kadar faiz tasarruf ettiğinizi ve ne kadar erken bitirdiğinizi görün
+
+DEĞİŞKEN FAİZ SİMÜLASYONU
+Faiz birkaç yıl sonra değişirse ne olacağını deneyin: Ratello yeni taksiti yeniden hesaplar. Bu yalnızca bir simülasyondur, çünkü gelecekteki faizleri kimse tahmin edemez.
+
+TEKLİFLERİ KARŞILAŞTIRIN
+En fazla 4 teklifi faiz, vade, masraf ve aylık giderlerle yan yana koyun. Ratello taksiti, yıllık maliyet oranını ve toplam maliyeti gösterir, en ucuz olanı işaretler.
+
+NE KADAR KREDİ ÇEKEBİLİRİM?
+Karşılayabileceğiniz aylık taksiti girin ve ulaşabileceğiniz kredi tutarını görün.
+
+DAHA FAZLASI
+• Simülasyonlarınızı kaydedin ve daha sonra tekrar açın
+• Para biriminizi seçin
+• Çevrimdışı çalışır
+• 16 dil: İngilizce, İtalyanca, İspanyolca, Fransızca, Almanca, Portekizce, Rusça, Türkçe, Lehçe, Felemenkçe, Ukraynaca, Endonezce, Vietnamca, Japonca, Korece ve Çince
+
+SADECE HESAPLAMA
+Ratello yalnızca hesaplama yapar. Finansal tavsiye değildir ve kredi teklifi değildir. Gerçek kredilerin kuralları, masrafları ve yuvarlamaları farklı olabilir: her zaman bankanızın veya kredi verenin resmi belgelerini kontrol edin.
+
+Ratello ücretsizdir ve reklam gösterir. Bir video izleyerek uygulamayı 30 dakika reklamsız kullanabilirsiniz.
+
+RELEASE NOTES (max 500)
+Ratello ilk sürüm: aylık taksit, eşit taksit veya eşit anapara, masraflarla yıllık maliyet oranı, grafikli ve CSV dışa aktarmalı ödeme planı, ek ödemeler ve erken kapama, değişken faiz simülasyonu, 4 teklife kadar karşılaştırma, ne kadar kredi çekebilirim, kayıtlı simülasyonlar, 16 dil.
