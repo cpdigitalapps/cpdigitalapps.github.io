@@ -1,0 +1,44 @@
+TITLE:
+Tubetto: Boru Bulmaca Oyunu
+
+SHORT:
+Boruları çevir, suyu evlere ulaştır: 2000 rahat bulmaca, çevrimdışı, can yok
+
+FULL:
+Tubetto sakin ve keyifli bir boru bulmacasıdır. Bir boruya dokunup çevir, su kulesini bütün evlere bağla ve hiç sızıntı olmasın. Öğrenmesi kolay, çözmesi çok keyifli: son boru yerine oturduğunda su bütün mahalleye akar.
+
+20 MAHALLEDE 2000 BÖLÜM
+Küçük 3x4 ızgaralardan büyük 8x11 tahtalara kadar. Zorluk yavaş yavaş artar; arada bir daha zor bir bölüm, hemen ardından kolay bir bölüm gelir. Her bölümü robotumuz çözdü: imkansız bulmaca yok. En az dokunuşla çöz ve 3 yıldız kazan.
+
+BİRÇOK YENİ FİKİR
+- Asla karışmaması gereken 5 renge kadar su
+- Dönmeyen cıvatalı borular
+- Sadece iki konumu olan yarım tur borular
+- Su gelene kadar tahtayı gizleyen sis
+- İki akışın yan yana geçtiği kavşaklar
+Her yenilik ilk karşılaştığında oyunun içinde anlatılır.
+
+MAHALLENİ ONAR
+Sevimli tesisatçı su samuru Tubetto'nun her sokağı yeniden canlandırmasına yardım et. Kazandığın damlalarla çeşmeleri, evleri, bahçeleri, sokak lambalarını, dükkanları ve anıtları onar: mahallenin görünüşünü değiştiren 120 onarım.
+
+HER GÜN OYNA
+- Günün bulmacası: herkes için aynı ızgara, ödül ve gün serisi
+- Her gün 3 yeni görev ve 7 günlük hediye takvimi
+- Zamana karşı, Sayılı dokunuş ve sonsuz ızgaralı Zen modu
+
+TOPLA VE AÇ
+- Tubetto için 10 şapka
+- Yıldızlarınla açılan 8 boru stili
+- Kazanılacak 48 madalya
+
+RAHATLAMAK İÇİN
+- Can yok, bekleme yok, acele yok
+- Geri al, yeniden başla ve takılınca ipucu
+- Tamamen çevrimdışı oynanır, telefonu ve pili yormaz
+- Oyun için yapılmış neşeli müzik ve sesler, kapatılabilir
+- 16 dilde
+
+ADİL REKLAM
+Tubetto ücretsizdir. Küçük bir afiş menülerde ve sonuç ekranında görünür, oynarken asla. Kısa reklamlar sadece bölümler arasında ve ilk oyunlarında asla çıkmaz. Videolar her zaman senin seçimindir, "Reklam izle" düğmeleri daha fazla ipucu veya iki kat damla gibi gerçek ödüller verir.
+
+Tubetto ile çevir, bağla ve suyu eve ulaştır!

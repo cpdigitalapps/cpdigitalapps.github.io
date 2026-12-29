@@ -1,0 +1,48 @@
+<en-US>
+First release of Tubetto! Turn the pipes and bring the water home: 2000 levels in 20 neighbourhoods, daily puzzle, missions, 10 hats for Tubetto and a whole town to repair. No lives, fully offline.
+</en-US>
+<it-IT>
+Prima versione di Tubetto! Gira i tubi e porta l'acqua a casa: 2000 livelli in 20 quartieri, rompicapo del giorno, missioni, 10 cappelli per Tubetto e un quartiere intero da riparare. Niente vite, tutto offline.
+</it-IT>
+<es-ES>
+¡Primera versión de Tubetto! Gira las tuberías y lleva el agua a casa: 2000 niveles en 20 barrios, puzle del día, misiones, 10 sombreros para Tubetto y un barrio entero por reparar. Sin vidas, totalmente sin conexión.
+</es-ES>
+<pt-BR>
+Primeira versão de Tubetto! Gire os canos e leve a água para casa: 2000 níveis em 20 bairros, desafio do dia, missões, 10 chapéus para Tubetto e um bairro inteiro para consertar. Sem vidas, totalmente offline.
+</pt-BR>
+<fr-FR>
+Première version de Tubetto ! Tourne les tuyaux et apporte l'eau aux maisons : 2000 niveaux dans 20 quartiers, puzzle du jour, missions, 10 chapeaux pour Tubetto et tout un quartier à réparer. Pas de vies, entièrement hors ligne.
+</fr-FR>
+<de-DE>
+Erste Version von Tubetto! Dreh die Rohre und bring das Wasser nach Hause: 2000 Level in 20 Vierteln, Tagesrätsel, Missionen, 10 Hüte für Tubetto und ein ganzes Viertel zum Reparieren. Keine Leben, komplett offline.
+</de-DE>
+<ru-RU>
+Первая версия Tubetto! Крути трубы и неси воду в дома: 2000 уровней в 20 кварталах, головоломка дня, задания, 10 шляп для Тубетто и целый квартал для ремонта. Без жизней, полностью офлайн.
+</ru-RU>
+<tr-TR>
+Tubetto'nun ilk sürümü! Boruları çevir, suyu evlere ulaştır: 20 mahallede 2000 bölüm, günün bulmacası, görevler, Tubetto için 10 şapka ve onarılacak koca bir mahalle. Can yok, tamamen çevrimdışı.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Tubetto! Obracaj rury i doprowadź wodę do domów: 2000 poziomów w 20 dzielnicach, zagadka dnia, misje, 10 kapeluszy dla Tubetto i cała dzielnica do naprawy. Bez żyć, w pełni offline.
+</pl-PL>
+<nl-NL>
+Eerste versie van Tubetto! Draai de buizen en breng het water thuis: 2000 levels in 20 wijken, dagpuzzel, missies, 10 hoeden voor Tubetto en een hele wijk om te herstellen. Geen levens, volledig offline.
+</nl-NL>
+<uk>
+Перша версія Tubetto! Крути труби й неси воду додому: 2000 рівнів у 20 кварталах, головоломка дня, завдання, 10 капелюхів для Тубетто й цілий квартал для ремонту. Без життів, повністю офлайн.
+</uk>
+<id>
+Versi pertama Tubetto! Putar pipa dan alirkan air ke rumah: 2000 level di 20 lingkungan, puzzle harian, misi, 10 topi untuk Tubetto, dan satu lingkungan untuk diperbaiki. Tanpa nyawa, sepenuhnya offline.
+</id>
+<vi>
+Phiên bản đầu tiên của Tubetto! Xoay ống và đưa nước về nhà: 2000 màn trong 20 khu phố, câu đố hằng ngày, nhiệm vụ, 10 chiếc mũ cho Tubetto và cả một khu phố để sửa. Không mạng sống, chơi hoàn toàn offline.
+</vi>
+<ja-JP>
+Tubetto 最初のバージョンです!パイプを回して家に水を届けよう。20の街に2000ステージ、今日のパズル、ミッション、トゥベットの帽子10種類、そして修理する街。ライフなし、完全オフライン。
+</ja-JP>
+<ko-KR>
+Tubetto 첫 버전! 파이프를 돌려 집에 물을 보내요. 20개 동네의 2000개 레벨, 오늘의 퍼즐, 미션, 투베토의 모자 10종, 고칠 동네까지. 생명 없음, 완전 오프라인.
+</ko-KR>
+<zh-CN>
+Tubetto 首个版本!转动水管把水送回家:20个街区2000个关卡、每日谜题、任务、Tubetto 的10顶帽子,还有整个街区等你修好。没有体力限制,完全离线。
+</zh-CN>
