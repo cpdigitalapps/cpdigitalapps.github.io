@@ -1,0 +1,33 @@
+TITLE:
+Lanternide: Ateş Böceği
+
+SHORT:
+Küçük bir ateş böceğiyle parlayan mağaraları keşfet: piksel metroidvania, cansız
+
+FULL:
+Lanternide, derin ve parlayan mağaralarda geçen bir piksel sanat macerası. Fenerli küçük bir ateş böceğisin ve karanlığı yalnızca senin ışığın uzaklaştırıyor. Uç, zıpla, keşfet ve her yeni gücün daha önce ulaşamadığın yolları açtığı dev bir yeraltı dünyasını keşfet.
+
+DEV BİR DÜNYA
+- Yosunlu mağaralardan kristal salonlara, lav nehirlerinden donmuş derinliklere 10 bağlantılı mağara
+- Hepsi robotumuz tarafından doğrulanmış 258 oda: imkânsız atlayış yok
+- Keşfettikçe dolan bir harita, dinlenip kaydedebileceğin tapınaklar
+
+YENİ YOLLAR AÇAN 9 GÜÇ
+Kanat çırpma, atılma, duvara tutunma, ışık patlaması, yere çakılma, baloncuk, ısı kabuğu, gölge adımı ve süzülme.
+
+10 MUHAFIZ
+Her mağarayı kendine özgü saldırıları olan bir muhafız korur. Hareketlerini öğren, kaç ve karşılık ver.
+
+ATEŞ BÖCEKLERİNİ KURTAR
+Mağaralarda 157 kayıp ateş böceği seni bekliyor. Daha fazla ışık için fener parçaları topla, tapınaklarda közleri 4 geliştirmeye harca. 10 fener rengi ve 21 madalya aç.
+
+HERKES İÇİN
+- 3 zorluk seviyesi, can yok, süre yok
+- Dokunmatik, klavye ve oyun kumandası
+- Özgün müzik ve sesler
+- Tamamen çevrimdışı, pil dostu, 16 dil
+
+ADİL REKLAMLAR
+Lanternide ücretsizdir. Küçük bir afiş yalnızca menülerde görünür, oynarken asla. Kısa reklamlar yalnızca bir dinlenmeden veya muhafızdan sonra gelir. Videolar her zaman senin seçimindir, "Reklam izle" düğmeleriyle, ve gerçek ödüller verir.
+
+Fenerini yak ve mağaraları keşfet!

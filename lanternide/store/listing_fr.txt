@@ -1,0 +1,33 @@
+TITLE:
+Lanternide: Aventure Luciole
+
+SHORT:
+Explore des grottes lumineuses avec une luciole : metroidvania pixel sans vies
+
+FULL:
+Lanternide est une aventure en pixel art dans des grottes profondes et lumineuses. Tu es une petite luciole avec une lanterne, et ta lumière est la seule chose qui repousse l'obscurité. Vole, saute, explore et découvre un immense monde souterrain où chaque nouveau pouvoir ouvre des chemins inaccessibles.
+
+UN MONDE IMMENSE
+- 10 grottes reliées, des cavernes moussues aux salles de cristal, rivières de lave et abîmes gelés
+- 258 salles, toutes vérifiées par notre robot : aucun saut impossible
+- Une carte qui se remplit au fil de l'exploration, avec des sanctuaires pour se reposer et sauvegarder
+
+9 POUVOIRS QUI OUVRENT DE NOUVELLES ROUTES
+Battement d'ailes, élan, prise au mur, éclat de lumière, écrasement, bulle, carapace contre la chaleur, pas d'ombre et vol plané.
+
+10 GARDIENS
+Chaque grotte est protégée par un gardien aux attaques uniques. Apprends ses mouvements, esquive et riposte.
+
+SAUVE LES LUCIOLES
+157 lucioles perdues sont cachées dans les grottes. Récupère des morceaux de lanterne pour plus de lumière et dépense les braises aux sanctuaires pour 4 améliorations. Débloque 10 couleurs de lanterne et 21 médailles.
+
+PENSÉ POUR TOUS
+- 3 niveaux de difficulté, pas de vies, pas de chrono
+- Commandes tactiles, clavier et manette
+- Musique et sons originaux
+- Entièrement hors ligne, léger pour la batterie, 16 langues
+
+PUBLICITÉ HONNÊTE
+Lanternide est gratuit. Une petite bannière apparaît seulement dans les menus, jamais pendant le jeu. Les courtes pubs arrivent seulement après un repos ou un gardien. Les vidéos sont toujours ton choix, avec les boutons « Regarder une pub », et donnent de vraies récompenses.
+
+Allume ta lanterne et explore les grottes !

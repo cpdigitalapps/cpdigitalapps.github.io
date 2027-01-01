@@ -1,0 +1,48 @@
+<en-US>
+First release of Lanternide! Explore 10 glowing caves with a little firefly: 258 rooms, 9 powers, 10 guardians, 157 fireflies to save and 10 lantern colours. No lives, fully offline.
+</en-US>
+<it-IT>
+Prima versione di Lanternide! Esplora 10 grotte luminose con una piccola lucciola: 258 stanze, 9 poteri, 10 guardiani, 157 lucciole da salvare e 10 colori della lanterna. Niente vite, tutto offline.
+</it-IT>
+<es-ES>
+¡Primera versión de Lanternide! Explora 10 cuevas brillantes con una pequeña luciérnaga: 258 salas, 9 poderes, 10 guardianes, 157 luciérnagas que salvar y 10 colores de farol. Sin vidas, sin conexión.
+</es-ES>
+<pt-BR>
+Primeira versão de Lanternide! Explore 10 cavernas brilhantes com um pequeno vaga-lume: 258 salas, 9 poderes, 10 guardiões, 157 vaga-lumes para salvar e 10 cores de lanterna. Sem vidas, totalmente offline.
+</pt-BR>
+<fr-FR>
+Première version de Lanternide ! Explore 10 grottes lumineuses avec une petite luciole : 258 salles, 9 pouvoirs, 10 gardiens, 157 lucioles à sauver et 10 couleurs de lanterne. Pas de vies, hors ligne.
+</fr-FR>
+<de-DE>
+Erste Version von Lanternide! Erkunde 10 leuchtende Höhlen mit einem kleinen Glühwürmchen: 258 Räume, 9 Fähigkeiten, 10 Wächter, 157 Glühwürmchen zum Retten und 10 Laternenfarben. Keine Leben, komplett offline.
+</de-DE>
+<ru-RU>
+Первая версия Lanternide! Исследуй 10 светящихся пещер с маленьким светлячком: 258 комнат, 9 способностей, 10 стражей, 157 светлячков для спасения и 10 цветов фонаря. Без жизней, полностью офлайн.
+</ru-RU>
+<tr-TR>
+Lanternide'in ilk sürümü! Küçük bir ateş böceğiyle 10 parlayan mağarayı keşfet: 258 oda, 9 güç, 10 muhafız, kurtarılacak 157 ateş böceği ve 10 fener rengi. Can yok, tamamen çevrimdışı.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Lanternide! Odkrywaj 10 świecących jaskiń z małym świetlikiem: 258 komnat, 9 mocy, 10 strażników, 157 świetlików do uratowania i 10 kolorów latarni. Bez żyć, w pełni offline.
+</pl-PL>
+<nl-NL>
+Eerste versie van Lanternide! Verken 10 gloeiende grotten met een kleine vuurvlieg: 258 kamers, 9 krachten, 10 wachters, 157 vuurvliegjes om te redden en 10 lantaarnkleuren. Geen levens, volledig offline.
+</nl-NL>
+<uk>
+Перша версія Lanternide! Досліджуй 10 сяючих печер із маленьким світлячком: 258 кімнат, 9 здібностей, 10 вартових, 157 світлячків для порятунку й 10 кольорів ліхтаря. Без життів, повністю офлайн.
+</uk>
+<id>
+Versi pertama Lanternide! Jelajahi 10 gua bercahaya bersama kunang-kunang kecil: 258 ruangan, 9 kekuatan, 10 penjaga, 157 kunang-kunang untuk diselamatkan, dan 10 warna lentera. Tanpa nyawa, sepenuhnya offline.
+</id>
+<vi>
+Phiên bản đầu tiên của Lanternide! Khám phá 10 hang động rực sáng cùng chú đom đóm nhỏ: 258 phòng, 9 sức mạnh, 10 hộ vệ, 157 đom đóm cần giải cứu và 10 màu đèn lồng. Không mạng sống, chơi hoàn toàn offline.
+</vi>
+<ja-JP>
+Lanternide 最初のバージョンです!小さなホタルと10の光る洞窟を探検しよう。258の部屋、9つの力、10体の守護者、救うべきホタル157匹、ランタンの色10種類。ライフなし、完全オフライン。
+</ja-JP>
+<ko-KR>
+Lanternide 첫 버전! 작은 반딧불이와 빛나는 동굴 10곳을 탐험하세요. 방 258개, 능력 9가지, 수호자 10명, 구할 반딧불이 157마리, 등불 색 10가지. 생명 없음, 완전 오프라인.
+</ko-KR>
+<zh-CN>
+Lanternide 首个版本!和小萤火虫一起探索10个发光的洞穴:258个房间、9种能力、10位守护者、157只等待拯救的萤火虫和10种灯笼颜色。没有体力限制,完全离线。
+</zh-CN>
