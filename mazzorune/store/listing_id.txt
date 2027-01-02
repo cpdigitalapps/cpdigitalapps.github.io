@@ -1,0 +1,32 @@
+TITLE:
+Mazzorune: Petualangan Kartu
+
+SHORT:
+Roguelike kartu yang hangat: 6 pahlawan, 236 kartu, offline dan tanpa nyawa
+
+FULL:
+Mazzorune adalah petualangan kartu yang hangat. Pilih pahlawan hewan kecil, susun dek di peta penuh persimpangan, dan kalahkan monster dari delapan negeri ajaib, satu pertarungan demi satu. Setiap permainan berbeda: kartu baru, relik baru, jalan baru.
+
+ENAM PAHLAWAN, ENAM CARA BERMAIN
+Brina si rubah es membekukan musuh. Tuono si beruang batu menahan semuanya dan membalas. Pepita si landak berduri meracuni. Lumo si burung hantu cahaya menyembuhkan dan bersinar. Zappo si katak meracik ramuan. Tilda si kelinci memainkan melodi yang tumbuh di setiap kartu. Setiap pahlawan punya kartu sendiri dan naik level saat kamu bermain.
+
+236 KARTU, 58 RELIK, 12 RAMUAN
+Serangan, keahlian, dan kekuatan untuk digabungkan. Tingkatkan kartu di api unggun, buang kartu lemah di toko, dan temukan relik yang mengubah aturan.
+
+PETA PENUH PILIHAN
+Pertarungan, elit tangguh, api unggun untuk istirahat, toko, peti harta, dan 15 kejadian kejutan. Di akhir setiap babak menunggu bos besar.
+
+EMPAT BABAK DAN JURANG TANPA AKHIR
+56 monster di 8 wilayah. Menangkan babak keempat untuk membuka Jurang Bintang, pendakian tanpa akhir dengan rekormu.
+
+TANTANGAN UNTUK WAKTU LAMA
+20 tingkat ascension, tantangan harian yang sama untuk semua, 30 pencapaian, dan koleksi kartu, relik, serta monster.
+
+MUDAH DAN JELAS
+Ikon di atas musuh menunjukkan apa yang akan mereka lakukan. Ketuk kartu atau monster untuk membaca setiap aturan. Panduan singkat menjelaskan pertarungan pertama.
+
+- Bisa dimainkan offline
+- Tanpa nyawa, tanpa menunggu, tanpa energi untuk dibeli
+- 16 bahasa
+- Gratis, iklan hanya di menu dan di antara pertarungan, tidak pernah saat bertarung
+- Musik dan suara digubah khusus untuk game ini

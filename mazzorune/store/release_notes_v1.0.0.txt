@@ -1,0 +1,48 @@
+<en-US>
+First release of Mazzorune: a cozy roguelike card adventure with 6 animal heroes, 236 cards, 58 relics, 4 acts with bosses, the endless Starry Abyss, 20 ascensions, a daily challenge and 30 achievements.
+</en-US>
+<it-IT>
+Prima versione di Mazzorune: un'avventura di carte roguelike tutta coccole con 6 eroi animali, 236 carte, 58 reliquie, 4 atti con i boss, l'Abisso Stellare infinito, 20 ascensioni, la sfida del giorno e 30 imprese.
+</it-IT>
+<es-ES>
+Primera versión de Mazzorune: una tierna aventura roguelike de cartas con 6 héroes animales, 236 cartas, 58 reliquias, 4 actos con jefes, el Abismo Estrellado sin fin, 20 ascensiones, reto diario y 30 logros.
+</es-ES>
+<fr-FR>
+Première version de Mazzorune : une douce aventure roguelike de cartes avec 6 héros animaux, 236 cartes, 58 reliques, 4 actes avec boss, l'Abîme Étoilé sans fin, 20 ascensions, un défi du jour et 30 exploits.
+</fr-FR>
+<de-DE>
+Erste Version von Mazzorune: ein gemütliches Roguelike-Kartenabenteuer mit 6 Tierhelden, 236 Karten, 58 Relikten, 4 Akten mit Bossen, dem endlosen Sternenabgrund, 20 Aufstiegen, Tagesherausforderung und 30 Erfolgen.
+</de-DE>
+<pt-BR>
+Primeira versão de Mazzorune: uma aventura roguelike de cartas aconchegante com 6 heróis animais, 236 cartas, 58 relíquias, 4 atos com chefes, o Abismo Estelar sem fim, 20 ascensões, desafio diário e 30 conquistas.
+</pt-BR>
+<ru-RU>
+Первая версия Mazzorune: уютный карточный рогалик с 6 героями-зверьками, 236 картами, 58 реликвиями, 4 актами с боссами, бесконечной Звёздной бездной, 20 восхождениями, ежедневным испытанием и 30 достижениями.
+</ru-RU>
+<tr-TR>
+Mazzorune'un ilk sürümü: 6 hayvan kahraman, 236 kart, 58 emanet, patronlu 4 perde, sonsuz Yıldız Uçurumu, 20 yükseliş, günlük meydan okuma ve 30 başarıyla sıcacık bir roguelike kart macerası.
+</tr-TR>
+<pl-PL>
+Pierwsza wersja Mazzorune: przytulna karciana przygoda roguelike z 6 zwierzęcymi bohaterami, 236 kartami, 58 reliktami, 4 aktami z bossami, bezkresną Gwiezdną Otchłanią, 20 wzniesieniami, wyzwaniem dnia i 30 osiągnięciami.
+</pl-PL>
+<nl-NL>
+Eerste versie van Mazzorune: een gezellig roguelike kaartavontuur met 6 dierenhelden, 236 kaarten, 58 relikwieën, 4 aktes met bazen, de eindeloze Sterrenafgrond, 20 ascensies, een dagelijkse uitdaging en 30 prestaties.
+</nl-NL>
+<uk>
+Перша версія Mazzorune: затишна карткова пригода-рогалик із 6 героями-звірятками, 236 картами, 58 реліквіями, 4 актами з босами, нескінченною Зоряною безоднею, 20 сходженнями, щоденним випробуванням і 30 досягненнями.
+</uk>
+<id>
+Versi pertama Mazzorune: petualangan kartu roguelike yang hangat dengan 6 pahlawan hewan, 236 kartu, 58 relik, 4 babak dengan bos, Jurang Bintang tanpa akhir, 20 ascension, tantangan harian, dan 30 pencapaian.
+</id>
+<vi>
+Phiên bản đầu tiên của Mazzorune: cuộc phiêu lưu thẻ bài roguelike ấm áp với 6 anh hùng thú, 236 lá bài, 58 cổ vật, 4 màn có trùm, Vực Sao vô tận, 20 cấp thăng hoa, thử thách mỗi ngày và 30 thành tích.
+</vi>
+<ja-JP>
+Mazzorune 最初のバージョン：6人の動物ヒーロー、236枚のカード、58個のレリック、ボスのいる4つの章、終わりのない星の深淵、20段階のアセンション、デイリーチャレンジ、30の実績を楽しめるほっこりカードローグライク。
+</ja-JP>
+<ko-KR>
+Mazzorune 첫 버전: 동물 영웅 6명, 카드 236장, 유물 58개, 보스가 있는 4개의 막, 끝없는 별의 심연, 승천 20단계, 일일 도전, 업적 30개가 담긴 아늑한 카드 로그라이크.
+</ko-KR>
+<zh-CN>
+Mazzorune 首个版本：温馨的卡牌肉鸽冒险，拥有 6 位动物英雄、236 张卡牌、58 件遗物、4 幕首领战、无尽的星辰深渊、20 级进阶、每日挑战和 30 项成就。
+</zh-CN>

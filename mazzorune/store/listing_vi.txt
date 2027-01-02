@@ -1,0 +1,32 @@
+TITLE:
+Mazzorune: Phiêu Lưu Thẻ Bài
+
+SHORT:
+Roguelike thẻ bài ấm áp: 6 anh hùng, 236 lá bài, chơi offline, không phải chờ
+
+FULL:
+Mazzorune là cuộc phiêu lưu thẻ bài ấm áp. Chọn một anh hùng thú nhỏ, xây bộ bài trên tấm bản đồ nhiều ngã rẽ và đánh bại quái vật của tám vùng đất phép thuật, từng trận một. Mỗi lượt chơi đều khác: lá bài mới, cổ vật mới, con đường mới.
+
+SÁU ANH HÙNG, SÁU CÁCH CHƠI
+Cáo băng Brina đóng băng kẻ thù. Gấu đá Tuono chặn mọi đòn và phản công. Nhím gai Pepita gây độc. Cú ánh sáng Lumo hồi máu và tỏa sáng. Ếch Zappo pha thuốc. Thỏ Tilda chơi giai điệu mạnh dần sau mỗi lá bài. Mỗi anh hùng có bài riêng và lên cấp khi bạn chơi.
+
+236 LÁ BÀI, 58 CỔ VẬT, 12 LỌ THUỐC
+Tấn công, kỹ năng và sức mạnh để kết hợp. Nâng cấp bài bên lửa trại, bỏ bài yếu ở cửa hàng và tìm cổ vật thay đổi luật chơi.
+
+BẢN ĐỒ ĐẦY LỰA CHỌN
+Trận đấu, kẻ thù tinh nhuệ, lửa trại để nghỉ, cửa hàng, rương báu và 15 sự kiện bất ngờ. Cuối mỗi màn là một trùm lớn.
+
+BỐN MÀN VÀ VỰC SÂU VÔ TẬN
+56 quái vật trong 8 vùng. Thắng màn thứ tư để mở Vực Sao, hành trình leo vô tận với kỷ lục của bạn.
+
+THỬ THÁCH LÂU DÀI
+20 cấp thăng hoa, thử thách mỗi ngày giống nhau cho mọi người, 30 thành tích và bộ sưu tập bài, cổ vật, quái vật.
+
+ĐƠN GIẢN VÀ RÕ RÀNG
+Biểu tượng trên đầu kẻ thù cho biết chúng sẽ làm gì. Chạm vào lá bài hoặc quái vật để đọc luật. Hướng dẫn ngắn giải thích trận đầu tiên.
+
+- Chơi offline
+- Không mạng sống, không chờ đợi, không mua năng lượng
+- 16 ngôn ngữ
+- Miễn phí, quảng cáo chỉ ở menu và giữa các trận, không bao giờ trong trận
+- Nhạc và âm thanh sáng tác riêng cho trò chơi

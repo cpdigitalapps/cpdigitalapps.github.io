@@ -1,0 +1,32 @@
+TITLE:
+Mazzorune: Karten-Abenteuer
+
+SHORT:
+Gemütliches Roguelike mit Karten: 6 Helden, 236 Karten, offline und ohne Leben
+
+FULL:
+Mazzorune ist ein gemütliches Kartenabenteuer. Wähle einen kleinen Tierhelden, baue dein Deck auf einer Karte voller Abzweigungen und besiege die Monster von acht magischen Ländern, einen Kampf nach dem anderen. Jede Runde ist anders: neue Karten, neue Relikte, neue Wege.
+
+SECHS HELDEN, SECHS SPIELWEISEN
+Brina, die Frostfüchsin, lässt Gegner einfrieren. Tuono, der Steinbär, blockt alles und schlägt zurück. Pepita, der stachelige Igel, vergiftet. Lumo, die Lichteule, heilt und strahlt. Zappo, der Frosch, braut Tränke. Tilda, die Häsin, spielt Melodien, die mit jeder Karte wachsen. Jeder Held hat eigene Karten und steigt beim Spielen im Level auf.
+
+236 KARTEN, 58 RELIKTE, 12 TRÄNKE
+Angriffe, Fertigkeiten und Kräfte zum Kombinieren. Verbessere Karten am Lagerfeuer, entferne schwache im Laden und finde Relikte, die die Regeln ändern.
+
+EINE KARTE VOLLER ENTSCHEIDUNGEN
+Kämpfe, starke Eliten, Lagerfeuer zum Ausruhen, Läden, Truhen und 15 Überraschungsereignisse. Am Ende jedes Akts wartet ein großer Boss.
+
+VIER AKTE UND EIN ENDLOSER ABGRUND
+56 Monster in 8 Regionen. Gewinne den vierten Akt, um den Sternenabgrund zu öffnen, einen endlosen Aufstieg mit deinem Rekord.
+
+HERAUSFORDERUNGEN FÜR LANGE ZEIT
+20 Aufstiegsstufen, eine tägliche Herausforderung für alle gleich, 30 Erfolge und eine Sammlung aus Karten, Relikten und Monstern.
+
+EINFACH UND KLAR
+Die Symbole über den Gegnern zeigen, was sie vorhaben. Tippe auf eine Karte oder ein Monster, um jede Regel zu lesen. Eine kurze Anleitung erklärt den ersten Kampf.
+
+- Funktioniert offline
+- Keine Leben, kein Warten, keine Energie zum Kaufen
+- 16 Sprachen
+- Kostenlos, mit Werbung nur in den Menüs und zwischen den Kämpfen, nie während eines Kampfes
+- Musik und Klänge eigens für das Spiel komponiert

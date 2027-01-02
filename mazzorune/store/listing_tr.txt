@@ -1,0 +1,32 @@
+TITLE:
+Mazzorune: Kart Macerası
+
+SHORT:
+Sıcacık roguelike kart oyunu: 6 kahraman, 236 kart, çevrimdışı, can sınırı yok
+
+FULL:
+Mazzorune sıcacık bir kart macerasıdır. Küçük bir hayvan kahraman seç, yolları ayrılan bir haritada destini kur ve sekiz büyülü diyarın canavarlarını savaş savaş yen. Her oyun farklıdır: yeni kartlar, yeni emanetler, yeni yollar.
+
+ALTI KAHRAMAN, ALTI OYUN TARZI
+Ayaz tilkisi Brina düşmanlarını dondurur. Taş ayı Tuono her şeyi engeller ve karşılık verir. Dikenli kirpi Pepita zehirler. Işık baykuşu Lumo iyileştirir ve parlar. Kurbağa Zappo iksir hazırlar. Tavşan Tilda her kartla büyüyen melodiler çalar. Her kahramanın kendi kartları vardır ve oynadıkça seviye atlar.
+
+236 KART, 58 EMANET, 12 İKSİR
+Birleştirilecek saldırılar, beceriler ve güçler. Kartları kamp ateşinde güçlendir, zayıfları dükkânda çıkar ve kuralları değiştiren emanetler bul.
+
+SEÇİMLERLE DOLU BİR HARİTA
+Savaşlar, zorlu seçkin düşmanlar, dinlenmek için kamp ateşleri, dükkânlar, sandıklar ve 15 sürpriz olay. Her perdenin sonunda büyük bir patron bekler.
+
+DÖRT PERDE VE SONSUZ BİR UÇURUM
+8 bölgede 56 canavar. Dördüncü perdeyi kazanarak Yıldız Uçurumu'nu aç: rekorunla sonsuz bir tırmanış.
+
+UZUN SÜRE MEYDAN OKUMA
+20 yükseliş seviyesi, herkes için aynı günlük meydan okuma, 30 başarı ve kart, emanet ve canavar koleksiyonu.
+
+BASİT VE ANLAŞILIR
+Düşmanların üstündeki simgeler ne yapacaklarını gösterir. Her kuralı okumak için bir karta ya da canavara dokun. Kısa bir rehber ilk savaşı anlatır.
+
+- Çevrimdışı çalışır
+- Can yok, bekleme yok, satın alınacak enerji yok
+- 16 dil
+- Ücretsiz, reklamlar yalnızca menülerde ve savaşlar arasında, savaş sırasında asla
+- Oyun için bestelenmiş müzik ve sesler
