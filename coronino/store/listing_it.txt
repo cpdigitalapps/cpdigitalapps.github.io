@@ -2,7 +2,7 @@ TITLE:
 Coronino: Re Gatto a Carte
 
 SHORT:
-Governa un regno di gatti: scorri le carte a destra o sinistra e tieni l'equilibrio
+Governa un regno di gatti: scorri le carte e tieni in equilibrio i quattro segni
 
 FULL:
 Coronino è un gioco di regno tranquillo e divertente con un piccolo re gatto. Ogni giorno qualcuno arriva al trono con una richiesta: scorri la carta a destra o a sinistra per decidere. Ogni scelta muove i quattro segni del regno: Popolo, Esercito, Tesoro e Tempio. Se uno si svuota o trabocca il regno finisce... e la corona passa al tuo erede!
